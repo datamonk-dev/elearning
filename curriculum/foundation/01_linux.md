@@ -1,6 +1,40 @@
+# Why Linux ?
+If you are like me, you may have used windows in your school classroom, for personal projects, entertainment and even for your coding assignments. You may have had no problem with it so far. So, why suddenly throw away what is working and move to linux, you may ask!
+
+The answer is very simple. We are engineers, not a casual user of the operating system. As an engineer resposnsible for architecting complex distributed systems like google's search engine, facebook's feed server, we need to know all bout the machine, that is running the code. More we know about the machine and operating system, better we can use it to solve our problem effeciently and effectively. Linux is one of the very few free and open-source operating systems available today. 
+
+``` Note
+What is FOSS(Free and Open-source software)?
+
+Foss software is a software that is 
+- Open-source: Source code is available for anyone to look at and inspect. windows and macos are not open-source 
+- Free (as in libre): User is free to modify as they wish. If you want to change the code of software, you can. There is no legal consequences for doing so.
+- Free (No cost): You don't have to pay anything to use the software. As a user, you don't even have to buy the license.
+
+```
+And, because of this unique nature of linux, It is 
+- Used in android operating sysetem.
+- Used in most non-apple consumer devices (e.g. routers, setup box etc,.)
+- 98 % of all servers use linux operating system. 
+
+So, as a developer, it becomes very important to be intimately familiar with linux operating system. You never know, when you will have to fix a software running on a linux server. (Hopefully, very soon :) )
+
+Linux in 100 seconds: https://www.youtube.com/watch?v=rrB13utjYV4
+
+
 # Linux and Bash Fundamentals
+With that, Let's dive into some useful commands and utilities we will be using on a daily basis when using linux.
 
 ## 1. Command-Line Navigation
+
+Linux follows convention for storing different kinds of files (such as system binary, logs, configuration, user files ) in different places. The diagram below outlines some of the folders used by linux for these purposes.
+
+![Linux Directories](./img/linux_directories.png)
+
+Watch the full video here: https://www.youtube.com/watch?v=42iQKuQodW4
+
+
+In this chapter, we will dig into commands related to folder structure and   file navigation in a linux operating system. 
 
 ### Command Explanations:
 
@@ -89,6 +123,9 @@ ls file?.txt
 Expected output: matched files listed
 
 ## 2. Process Management & Environment
+Every program running on the linux machine spawns a process. Sometime a program will spawn multiple procesees. Each chrome tab you open, will create a new process with its own allocated RAM and CPU threads. Each extension running will have its own process(es). Optimizing resource allocation requires a good understanding of these processes. 
+
+In the section below, we will look into some coomands that allow us to view and manage process running on the system. Think of it as a linux alternative of windows Task manager.
 
 ### Command Explanations:
 
@@ -170,6 +207,10 @@ lscpu
 Expected output: disk usage and CPU information
 
 ## 3. File & Directory Management
+In linux, an operating system can be used by multiple users with different roles and permissions. Certain system file can only be accessed by superadmin, while u 
+ser file can be accessed by the user. These security features allows administrator to make the operating system secure and safe.
+
+In this section, we will look at more utilities to find a file, finding a pattern in file etc.
 
 ### Command Explanations:
 
@@ -242,6 +283,9 @@ ssh user@remote_host
 Expected output: remote login (if host available)
 
 ## 4. Text Editors: Vim & Nano
+Linux comes pre-installed with command line editor such as nano and vi. They are 
+very useful in managing the system files. You maybe using some GUI based editors such as VS Code, Notepad, or sublime. Knowing a command line editor is very useful. Some use it for productivity boost, while others have no choice. often on servers GUI based editiors are not availble. While debugging on development/testing servers, you cann't install any tools.
+
 
 ### Command Explanations:
 
@@ -284,6 +328,9 @@ vimtutor
 Expected output: guided vim tutorial
 
 ## 5. Redirection & Piping
+As per the [Unix/Linux philosphy](https://en.wikipedia.org/wiki/Unix_philosophy), there are a lot of small programs written and they were expected to work well with each other. To solve a somplex problem, the user is expected to combine these tasks with each other through redirection and piping. 
+
+for example to find unique names in file of name, you will need to combine `sort` and `uniq` commands.
 
 ### Command Explanations:
 
@@ -351,11 +398,15 @@ b
 ```
 
 ## 6. Help & Docs
+Linux was created in 1990s, before internet was mainstream. A user was expected to use the system by itself. So, The operating shipped a manual with itself. So, you  could ideally develop a sofwtare and navigate througj the operating system without an internet connection. 
+
+The section below will talk about `man` and `help` command that you can use on any command to pull up the manual.
 
 ### Command Explanations:
 
 * `man`: Displays manual for commands.
 * `help`: Displays help for shell builtins.
+* `--help`: display help for third party tools like python, sqlite3 etc.
 
 ### Examples
 
@@ -384,7 +435,12 @@ help history
 
 Expected output: history usage info
 
----
+
+3. Try `--help`
+```bash
+python3 --help 
+sqlite3 --help
+```
 
 ## Resources
 
