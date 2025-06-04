@@ -7,3 +7,8 @@
 ### Visual Editors
 - Sublime Text
 - Visual Studio Code 
+
+## Integrated Development Environment (IDE)
+- Jetbrains 
+- Eclipse 
+
