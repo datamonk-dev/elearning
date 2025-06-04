@@ -8,7 +8,7 @@ The Odin project(created in 2015-ish) is a great platform for teaching full-stac
 - Frugally-run. Not corporate sponsored. No VC funding. Only donor-supported. 
 - People contribute to it voluntarily.
 - Supported help - its community driven. 
-- It covers materials in depth. 
+- It covers materials in depth.
 - Begineer friendly: Assumes no background in Computer or programming. 
 - External links at the end for people to go study in depth. 
 - Knowledge check questions at the end. 
@@ -23,4 +23,13 @@ The Odin project operates in a unique environment. Free, donor-supported, no sal
 - Office Hours: We will hold office hours every week, where students can join the session anytime and ask questions about any difficulty they are facing. 
 - Career services: Resume Review, mock interview, Networking, Job search, Resume referrals.
 
+# Business Plan 
+- Youtube channel to do a walk-through. Market the Youtube channel through Instagram/Linkedin.
+- Add more niche specializations
+  - Data Engineering: Python, sqlite, postgresql, airflow, dbt, duckdb, kafka, Kubernetes, dagster
+  - Machine Learning and AI: Different problems and solutions. NLP, Computer vision, tabular data processing, OCR, Recommendation System.
+  - Ruby on Rails: Gentle introduction to Ruby on Rails.
+
+# Side Projects 
+- Saturday Trivia 
 
