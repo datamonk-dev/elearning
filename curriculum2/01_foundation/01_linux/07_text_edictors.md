@@ -1,6 +1,9 @@
 ## text Editors 
+
+### Command line editors 
 - vi/vim 
-- Sublime Text
-- Visual Studio Code 
 - Neovim 
 
+### Visual Editors
+- Sublime Text
+- Visual Studio Code 
