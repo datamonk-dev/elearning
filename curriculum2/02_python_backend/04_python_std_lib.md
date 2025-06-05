@@ -13,3 +13,8 @@ Std libraries
 - functools 
 - dataclasses 
 
+Third party libraries 
+- uv 
+- ruff 
+- pytest 
+- 
