@@ -24,11 +24,12 @@ The Odin project operates in a unique environment. Free, donor-supported, no sal
 - Career services: Resume Review, mock interview, Networking, Job search, Resume referrals.
 
 # Execution Plan 
-Linux - R Gothwal 
-Git - Aryan Samaria 
-Sqlite - Aryan Samaria 
-Docker - Krish 
-Cloud Computing - Krish
+
+- Linux - R Gothwal 
+- Git - Aryan Samaria 
+- Sqlite - Aryan Samaria 
+- Docker - Krish 
+- Cloud Computing - Krish
 
 # Business Plan 
 - Youtube channel to do a walk-through. Market the Youtube channel through Instagram/Linkedin.
@@ -36,7 +37,4 @@ Cloud Computing - Krish
   - Data Engineering: Python, sqlite, postgresql, airflow, dbt, duckdb, kafka, Kubernetes, dagster
   - Machine Learning and AI: Different problems and solutions. NLP, Computer vision, tabular data processing, OCR, Recommendation System.
   - Ruby on Rails: Gentle introduction to Ruby on Rails.
-
-# Side Projects 
-- Saturday Trivia 
 
