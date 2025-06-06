@@ -1,0 +1,1 @@
+adds pydantic for validation.
