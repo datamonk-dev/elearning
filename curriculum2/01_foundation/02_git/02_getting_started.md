@@ -1,6 +1,6 @@
 ## Git Workflow Your Practical Journey with Your First Project
 
-Imagine you're building your **personal portfolio website** — a simple project that showcases your name, photo, skills, and a few projects.
+When you're building your **personal portfolio website** — a simple project that showcases your name, photo, skills, and a few projects.
 You want to keep track of your progress, avoid tears, and look professional.
 
 **Enter Git Workflow — your organized roadmap from idea to polished code.**
@@ -9,8 +9,8 @@ You want to keep track of your progress, avoid tears, and look professional.
 
 ## Step 1: `git init` Kickstart Your Project’s Timeline
 
-**Scenario:** You just created a folder called `my-portfolio`. You’re excited to build your homepage. But first…
-You tell Git: “Hey, start watching this folder!”
+**Before:** Git can help, you need to tell it, “Hey, start watching this project.”
+Inside your project folder, run:
 
 ```bash
 git init
@@ -23,7 +23,7 @@ git init
 
 ## Step 2: Add a File like `index.html`
 
-You add your first file: `index.html`. It has a simple `Hello, I’m Aryan!` text.
+You add your first file: `index.html`.
 
 But Git doesn’t *automatically* track new files.
 So you have to **add it to the staging area**:
@@ -38,8 +38,6 @@ git add index.html
 
 The staging area is like a waiting room.
 You’ve told Git what files you *want* to save, but haven’t officially saved them yet.
-
-> “Here’s what I want to commit — take a look.”
 
 If you change your mind, you can remove it from staging or add more files before committing.
 
@@ -147,6 +145,12 @@ By the time your portfolio is complete, your Git workflow will have helped you:
 * Juggle multiple tasks without chaos
 
 > **Git isn’t just a tool it’s your project’s safety net, journal, and time-travel machine.**
+
+## Try this
+
+> Explore your project's `.git` folder.
+> Where is it located? What kind of files or folders does it contain?
+> Try running `ls -a` in your terminal and see what Git is quietly doing behind the scenes.
 
 ---
 

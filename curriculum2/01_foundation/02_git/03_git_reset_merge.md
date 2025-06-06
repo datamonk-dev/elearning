@@ -1,16 +1,12 @@
 # Git Reset — Rewind Time (Responsibly!)
 
-You’ve committed some code to your portfolio site, but now you realize:
+Sometimes you commit too early. Sometimes the commit just isn’t right. And sometimes... it’s a total mess.
 
-> *“Oops… I didn’t mean to commit that yet.”*
-
-Or worse:
-
-> *“This commit is a mess. Let’s pretend it never happened.”*
+> *“I wish I could just undo that last commit…”*
 
 Good news: **`git reset`** lets you rewind your Git history.
 
-But be careful — some resets are gentle, others are brutal.
+But heads up — not all resets are created equal. Some let you keep your work, others wipe it out completely.
 
 Let’s walk through them with real examples from your project.
 
@@ -120,5 +116,15 @@ This helps you reset to exactly the point you want — no surprises.
 
 > **Soft reset** = Director’s cut (edit before publishing)
 > **Hard reset** = Delete the whole scene and start over
+
+---
+
+## Try this
+
+> Open any project where you've made at least two commits.
+> Run git log --oneline and pick a commit to reset to using git reset --soft.
+> What changed? What stayed the same?
+> Then try the same using git reset --hard — but only if you're okay losing those changes.
+> Try running `ls -a` in your terminal and see what Git is quietly doing behind the scenes.
 
 ---

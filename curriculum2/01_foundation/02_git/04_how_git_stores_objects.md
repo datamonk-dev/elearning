@@ -33,7 +33,7 @@ For example:
 
 In your portfolio project, if you connect to GitHub with `git remote add origin`, that info gets saved here.
 
-This is like your project’s personal preferences.
+This is like your project’s personal preferences. Try to look into your config files because you never know until you do it and dont forget to drink water (but save water, drink beer).
 
 ---
 
@@ -150,4 +150,24 @@ The `.git` directory may seem mysterious, but it's just a well-organized system 
 * Ensure your history is accurate
 
 And thanks to hashing and objects, Git is more than just a version control tool and t’s a powerful, trustable engine for your entire development journey.
+
+---
+
+## Try this
+
+> Open a Git project and locate the hidden .git directory.
+
+> List all files and folders inside .git and write what you think each does.
+
+> Open the .git/config file and note any user info, remotes, or branch settings.
+
+> Add and commit a new file to your repo and check if anything changed in .git/objects.
+
+> Reflect on which part of Git internals surprised you and why.
+
+> Pick a Git project with commits, make a small change, commit it, and observe how the commit hash changes.
+
+> Look inside .git/objects before and after the commit and note what changed.
+
+> Write in your own words why Git uses hashes and how that helps with tracking and integrity.
 

@@ -151,7 +151,6 @@ Before merging your changes, open a **Pull Request** on GitHub.
 
 It says:
 
-> “Here’s what I did, why I did it, and I’m ready for feedback.”
 
 This is where real team collaboration happens:
 
@@ -187,3 +186,20 @@ Git and GitHub aren’t just about code — they’re about **people working tog
 Once you learn to collaborate with Git, you're not just becoming a better coder — you're becoming a better teammate.
 
 Want to try simulating a full workflow with branches, PRs, and reviews next? Let’s go!
+
+---
+
+## Try This
+
+>    Clone any GitHub repo you own or contribute to.
+
+>    Add a new branch and make a small change (fix a typo, update a line).
+
+>    Commit it and push to your branch.
+
+>    Open a pull request and write a proper message.
+
+>    Ask a friend to review — or review it yourself.
+
+>    Merge the PR and delete the branch.
+

@@ -3,14 +3,9 @@
 
 # Git Branching  Your Personal Time Machine for Code Experiments
 
-Imagine you’re working on your portfolio website and you get a sudden idea:
+Working on your portfolio? Midway through polishing your homepage, you decide to add a dark mode. But you don't want to mess up what’s already working.
 
-> “What if I added a dark mode?”
-
-You want to try it out, but don’t want to risk breaking your current homepage.
-
-Here’s where Git branching becomes your best friend.
-
+This is where Git branches come in — isolated lines of development that let you build, test, break, and refine — without impacting your main work.
 ---
 
 ## What Happens When You Create a Branch?
@@ -141,3 +136,24 @@ It lets you:
 You don’t need to fear Git branching. It’s fast, safe, and designed to help you think and build freely.
 
 Ready to learn about **pull requests**, **rebasing**, or **working with remote branches**? Let me know and we’ll keep building!
+
+---
+
+## Try This
+
+> Create a new Git branch called experiment-layout.
+
+> Switch to the branch and make two commits with any changes.
+
+> Create another branch from main called add-license and add a LICENSE.txt file with a commit.
+
+> Switch to main and merge both branches one by one.
+
+> If there are any conflicts, resolve them manually.
+
+> Rename one of the merged branches to something more meaningful.
+
+> Delete both merged branches to clean up your repo.
+
+> Run git log --oneline and review the commit history.
+---
