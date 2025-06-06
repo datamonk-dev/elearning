@@ -1,4 +1,5 @@
 
+<!-- markdownlint-disable MD024 TOP004 -->
 
 ## getting help 
 - help 
@@ -351,3 +352,4 @@ lscpu
 **Expected output:** `df -h` will show a table of file system sizes, used space, available space, and mount points. `lscpu` will output detailed CPU specifications like architecture, cores, threads, and cache sizes.
 
 ### To be continued…
+<!-- end list -->
