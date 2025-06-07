@@ -106,6 +106,14 @@ Supporting local cloud providers can boost the economy and offer tailored servic
 
 * **Utho:** Indian cloud platform focusing on affordable, scalable solutions for startups.
 * **Serverbasket:** Provides easy cloud server setups, emphasizing data sovereignty and customer support within India.
+* **E2E Networks:** Homegrown cloud company offering low-cost, developer-friendly servers with GPU and AI support — perfect for Indian startups and indie developers.
+
+* **NxtGen:** Delivers powerful hybrid cloud solutions with data centers across India, helping local enterprises scale securely and affordably.
+
+* **ESDS:** Specializes in community cloud services for Indian industries like banking, healthcare, and government — fully compliant with national data laws.
+
+* **Sify Cloud:** One of India’s early digital pioneers, providing secure cloud services backed by a strong local telecom and data center backbone.
+
 
 Local providers help businesses comply with regional regulations and offer localized support.
 
