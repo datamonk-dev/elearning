@@ -1,5 +1,5 @@
 
-Std libraries 
+## Std libraries 
 - os
 - re 
 - urllib 
@@ -13,8 +13,20 @@ Std libraries
 - functools 
 - dataclasses 
 
-Third party libraries 
+Standard library references:
+https://docs.python.org/3/library/index.html
+
+You can pull up the manual for a specific python std lib by running 
+```bash 
+
+
+```
+```
+pydoc3 <lib>
+```
+
+## Third party libraries 
 - uv 
 - ruff 
 - pytest 
-- 
+ 
