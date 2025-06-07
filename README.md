@@ -38,3 +38,7 @@ The Odin project operates in a unique environment. Free, donor-supported, no sal
   - Machine Learning and AI: Different problems and solutions. NLP, Computer vision, tabular data processing, OCR, Recommendation System.
   - Ruby on Rails: Gentle introduction to Ruby on Rails.
 
+# More courses 
+- Cybersecurity: Training for the cybersecurity. Kali Linux, 
+- Robotics course: ROS, line following robot, Drones 
+
