@@ -1,17 +1,3 @@
-
-## installations and ppa 
-- installatiion sources 
-- APT 
-- Snap 
-- different package types: debian, flatpack, appImage etc.
-- 
-
-
----
-Chapter 5 starts
----
-
-
 ### Introduction
 
 In your journey as a developer using Linux, installing and managing software efficiently is paramount. Beyond the core commands you've learned, knowing how to acquire new tools, understand different software distribution methods, and maintain your system will streamline your workflow significantly. This lesson dives into these crucial aspects, equipping you with the knowledge to customize your Linux environment with ease.
@@ -138,16 +124,17 @@ Practice using `APT` and `Snap` to manage software on your system.
 
 These commands aren't part of the core navigation but provide powerful ways to interact with and inspect your filesystem.
 
-#### `silversearch-ag` (ag)
+#### `ripgrep` (rg)
 
-Often referred to as `ag`, The Silver Searcher is a code-searching tool similar to `grep` but optimized for programmers. It's significantly faster than `grep` for searching through large codebases because it ignores files specified in `.gitignore` and other common ignored file patterns by default.
+Often referred to as `rg`, `ripgrep` is a line-oriented search tool that recursively searches the current directory for a regex pattern. It's built with Rust and is known for its incredible speed, often outperforming `grep` and `silversearch-ag` for searching through large codebases, especially when combined with a `.gitignore` file.
 
-* **Installation (Ubuntu/Debian):** `sudo apt install silversearch-ag`
-* `ag "search_term"`: Searches for "search\_term" in the current directory and its subdirectories.
-* `ag "function_name" --js`: Searches specifically in JavaScript files.
-* `ag "TODO" -i`: Case-insensitive search for "TODO".
+* **Installation (Ubuntu/Debian):** `sudo apt install ripgrep`
+* `rg "search_term"`: Searches for "search\_term" in the current directory and its subdirectories.
+* `rg "function_name" --type js`: Searches specifically in JavaScript files.
+* `rg "TODO" -i`: Case-insensitive search for "TODO".
 
-* [Further Reading: The Silver Searcher (GitHub Repo)](https://github.com/ggreer/the_silver_searcher)
+* [Further Reading: `ripgrep` (GitHub Repo)](https://github.com/BurntSushi/ripgrep)
+* [Video: `ripgrep` Tutorial (YouTube)](https://www.youtube.com/watch?v=1gywe0ILrvw&pp=ygUfd2h5IHVzZSByaXBncmVwIGluc3RlYWQgb2YgZ3JlcA%3D%3D)
 
 #### `tree`
 

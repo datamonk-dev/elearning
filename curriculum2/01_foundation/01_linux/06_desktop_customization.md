@@ -1,15 +1,3 @@
-## Custom Controls 
-- light and dark mode
-- workspace configuration 
-
-
-## Pre configured environment (Omakube)
-- Omakube 
-
----
-Chapter 9 Starts
----
-
 ### Introduction
 
 As you embark on your coding journey, choosing the right tools for writing and managing your code is as crucial as understanding the languages themselves. This lesson will introduce you to various types of text editors and Integrated Development Environments (IDEs), empowering you to select the best fit for your workflow. Beyond just coding, we'll also explore how customizing your development environment can significantly enhance your comfort and productivity.

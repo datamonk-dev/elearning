@@ -1,25 +1,3 @@
-
-## Linux filesystems 
-- /etc 
-- /media 
-- /mnt 
-- /home/
-- /usr/ 
-- /sys
-
-## Permissions 
-- File modes: read, write, executable 
-- ls -l 
-- chmod 
-- chown 
-- sudo 
-- useradd 
-
-
----
-chapter 4 start
----
-
 ## Introduction
 
 In the previous lesson, you gained crucial skills for navigating the Linux command line. Now, let's deepen your understanding of how Linux organizes and protects its information. Filesystems and permissions are fundamental concepts that empower you to manage your data securely and understand how applications interact with your system.
