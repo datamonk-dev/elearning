@@ -1,19 +1,15 @@
-Absolutely! Here's a warm, beginner-friendly guide for the **“SQLite Getting Started”** section—this time with a practical hands-on task using the **Sakila database**, plus links and step-by-step approaches. Tone remains supportive and mentor-like, with extra focus on guiding the learner through their first real experience with SQLite commands.
 
 ---
 
 # SQLite Getting Started – Let’s Play with Real Data 🎬
 
-Hey there, explorer! 👋
 Ready to roll up your sleeves and *actually use* SQLite? This time, we’re going beyond just reading—we’re going to **run commands**, **inspect a real database**, and **get hands-on**.
-
-Don't worry—you won’t break anything. In fact, this is the perfect little sandbox to learn in. Let's jump in!
 
 ---
 
 ## Meet Sakila – Your First Real-World Database
 
-You’re going to work with a sample database called **Sakila**. Think of it like a miniature movie rental store—complete with tables for films, actors, customers, payments, and more.
+A sample database called **Sakila**. Think of it like a miniature movie rental store—complete with tables for films, actors, customers, payments, and more.
 
 It’s small, fun, and realistic—just right for learning how databases really work.
 
