@@ -1,5 +1,3 @@
-
-
 ## **Lesson 1: Why Tabular Data Matters**
 
 You’ve probably seen or worked with tables before—whether it’s a list of students in class, your monthly expenses in a spreadsheet, or a basic contact list. All of these are examples of tabular data.
@@ -49,4 +47,4 @@ Check the size of an SQLite database file once you've created a small table. How
 
 ---
 
-Let me know when you're ready for the next one!
+
