@@ -56,9 +56,9 @@ git hash-object docs/jarvis.txt
 # e.g., => 9daeafb9864cf43055ae93beb0afd6c7d144bfa4
 ```
 
-You can aslo view file content using this hash
+You can also view file content using this hash
 ```bash
-git cat-file -p #thehash 9daeafb9864cf43055ae93beb0afd6c7d144bfa4
+git cat-file -p 9daeafb9864cf43055ae93beb0afd6c7d144bfa4
 ```
 
 These are **blobs**, the raw contents of your files, compressed and stored in `.git/objects`.

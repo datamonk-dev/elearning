@@ -125,6 +125,6 @@ This helps you reset to exactly the point you want — no surprises.
 > Run git log --oneline and pick a commit to reset to using git reset --soft.
 > What changed? What stayed the same?
 > Then try the same using git reset --hard — but only if you're okay losing those changes.
-> Try running `ls -a` in your terminal and see what Git is quietly doing behind the scenes.
+> Try running `ls -a` inside `.git` folder in your terminal and see what Git is quietly doing behind the scenes.
 
 ---
