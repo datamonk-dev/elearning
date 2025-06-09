@@ -226,18 +226,15 @@ Sometimes, setting up a development environment from scratch can be challenging,
 
 ### [Omakube](https://omakub.org/)
 
-Omakube is a specific example of such a pre-configured environment. While the exact details might vary (it could be a custom Virtual Machine image, a Docker container setup, or a cloud-based development environment), its core purpose is to provide users with a consistent, functional Linux-based development workspace with minimal manual configuration.
+Omakube is a specific example of such a pre-configured environment. It's core purpose is to provide users with a consistent, functional Linux-based development workspace with minimal manual configuration.
 
-* **Overview:** Omakube typically bundles an operating system (likely Ubuntu/Xubuntu, given The Odin Project's recommendations), a pre-installed text editor (like VS Code), common development tools (Git, Node.js, Ruby, Python, etc.), and often includes basic setup like Git configurations and SSH keys. It aims to reduce the "setup friction" that new learners often face, allowing them to jump straight into coding.
+* **Overview:** Omakube typically bundles an operating system a pre-installed text editor (Neo Vim), common development tools (Git, Node.js, Ruby, Python, etc.), and often includes basic setup like Git configurations. It aims to reduce the "setup friction" that new learners often face, allowing them to jump straight into coding.
 * **Benefits:**
     * **Ease of Setup:** Reduces complex installation steps.
     * **Consistency:** Ensures everyone has the same environment, simplifying troubleshooting.
     * **Ready-to-Code:** Minimizes time spent configuring, maximizing time spent learning.
-    * **Isolation:** Often runs in a virtualized or containerized environment, keeping your host system clean.
 
-* **Installation Process (General Concept):**
-    * **For The Odin Project learners:** The installation process for Omakube, if it is a specific offering of the curriculum, would be provided directly within the relevant Odin Project course materials. It would typically involve downloading a specialized image (e.g., a `.ova` file for VirtualBox) and importing it, or running a set of scripts to provision a local or cloud environment. This process is designed to be as straightforward as possible, guiding you step-by-step through setting up the pre-configured system.
-    * [Further Reading: (As Omakube appears to be a specific internal or custom project for The Odin Project, verifiable public documentation or generic installation guides are generally not available outside of the curriculum itself.)]
+* [Read the Omakube manual](https://manual.omakub.org/1/read#leaf_41) for more details on which tools it installs and how to use those.
 
 #### Exercises: Pre-configured Environment
 
