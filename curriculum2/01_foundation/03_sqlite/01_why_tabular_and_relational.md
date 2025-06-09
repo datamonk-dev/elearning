@@ -1,94 +1,52 @@
-## Why tabular data?
-
-Many kind of important data is stored in spreadsheets
-- Balance sheet: debit and credit
-- Financial data
-- transactions
-- employee list
-- student list
 
 
-## Why relational ??
-For example, a bank stores customer's static data in a table and transactions data in another table. These tables are related through `customer_id` column present in both the tables.
+## **Lesson 1: Why Tabular Data Matters**
 
-## Different RDMS systems
+You’ve probably seen or worked with tables before—whether it’s a list of students in class, your monthly expenses in a spreadsheet, or a basic contact list. All of these are examples of tabular data.
 
-Sqlite: <1MB. started in 2001. Written by Dr. Richard hipp. In-process embeddable database. Good first database.
-mysql: popular, client server database. open-source. owned by Oracle.
-postgresql: most advanced open-source database. written in C. oldest open-source database. Initial release in 1996
+In simple terms, tabular data means information organized in rows and columns. It’s neat, readable, and makes searching or updating things much easier.
+
+Why do we care about this? Because most useful information in real life fits naturally into tables. Whether it’s tracking sales, keeping employee records, or managing transactions—tabular data is often the cleanest way to store and handle it.
+
+###  Exercise:
+
+Try to open any spreadsheet on your system and ask yourself: what’s stored in the rows and columns? Can you think of a way this kind of data might grow if the business scales?
 
 ---
 
-## **Course Module: Introduction to Relational Databases with SQLite**
+## **Lesson 2: Why We Use Relational Databases**
+
+Let’s say you’re working with a lot of data—maybe a list of customers, plus another list showing their purchases. If you try to store everything in one giant table, it becomes a mess fast. You’ll have repeated info all over the place, and small changes (like a phone number update) will become a pain.
+
+This is where *relational* databases come in. Instead of cramming everything into one place, you split your data into separate tables and link them together using a common value (like a customer ID).
+
+So your customer details stay in one table, and their transactions go in another. Want to know which customer made which purchase? Just connect the dots using that ID. Clean, simple, and easy to maintain.
+
+###  Exercise:
+
+Look up how SQLite connects two tables using a common column like `customer_id`. You don’t have to write code—just focus on understanding how they “relate.”
 
 ---
 
-### **Lesson 1: Why Tabular Data Matters (and You Already Use It!)**
+## **Lesson 3: A Quick Tour of Relational Database Systems**
 
-#### Concepts:
+There are many tools out there that help you store and manage tabular data using this relational model. Some are big and powerful, used by large companies. Others are lightweight and perfect for beginners or small projects.
 
-* Understanding structured data
-* Familiarity with rows, columns, and tables
-* Real-world examples: spreadsheets, CSVs, and online forms
+Here are a few popular ones:
 
-#### Friendly Narrative:
+* **SQLite**: Tiny, simple, and doesn’t need a server to run. Ideal for learning and small apps.
+* **MySQL**: A go-to for many websites and apps. Requires setup but offers more power.
+* **PostgreSQL**: Very reliable and packed with advanced features. Great if you’re building something more complex.
+* **SQL Server**: Microsoft’s offering—popular in large enterprise systems.
 
-"Ever used Microsoft Excel or Google Sheets? Then congrats—you’ve already worked with tabular data! From your college attendance sheet to a Netflix watchlist, tables are everywhere. But while spreadsheets are awesome for small tasks, what happens when your data grows… a lot?"
+If you’re just getting started, **SQLite is your best friend**. It’s just a file on your computer—no extra configuration or tools needed. You can start practicing SQL right away and build real apps.
 
-### **Lesson 2: Why We Need Relational Databases**
+Think of it as training wheels for databases—but ones that are good enough for real-world apps too (it’s used in browsers, phones, and even operating systems).
 
-#### Concepts:
+###  Exercise:
 
-* Introduction to data relationships
-* The problem of redundancy and data inconsistency
-* Relational thinking: customers, orders, products
-
-#### Real-Life Story:
-
-"Imagine you work at a bank. You have customers, each with multiple accounts and thousands of transactions. Storing all of this in one giant spreadsheet? Yikes! What if a customer changes their name—you’d need to update it in hundreds of rows!"
-
-#### Practical Examples:
-
-* Banks: Customers ↔ Accounts ↔ Transactions
-* E-commerce: Users ↔ Orders ↔ Products
-* Universities: Students ↔ Courses ↔ Grades
-
-#### Takeaway:
-
-Relational databases *link* your data in logical ways—saving space, reducing errors, and making your applications much smarter.
+Check the size of an SQLite database file once you've created a small table. How big is it? Can you find where the file is saved?
 
 ---
 
-### **Lesson 3: Comparing Relational Database Systems (RDBMS)**
-
-#### Key Concepts:
-
-* Overview of popular RDBMS: MySQL, PostgreSQL, SQL Server, SQLite
-* When and why to use each
-* Emphasis on trade-offs, performance, and ease of setup
-
-#### Comparison Table:
-
-| Feature             | MySQL    | PostgreSQL     | SQL Server | **SQLite**                            |
-| ------------------- | -------- | -------------- | ---------- | ------------------------------------- |
-| Open Source         | ✅        | ✅              | ❌          | ✅                                     |
-| Server Setup Needed | ✅        | ✅              | ✅          | ❌ (Zero-config)                       |
-| Beginner Friendly   | 🤷‍♂️    | 🤷‍♀️          | ❌          | ✅                                     |
-| File-based Storage  | ❌        | ❌              | ❌          | ✅                                     |
-| Ideal Use Case      | Web apps | Data analytics | Enterprise | **Learning, small apps, prototyping** |
-
-#### Special Focus: **Why SQLite is a Great Starting Point**
-
-> “SQLite is like the bicycle of databases—simple, lightweight, and perfect for learning how to ride before jumping into a car.”
-
-* No installation hassles—just one file and you’re up and running!
-* Used in mobile apps (yes, even your iPhone and Android apps!)
-* Great for building projects and learning SQL without needing a server
-* Perfect stepping stone before you graduate to MySQL or PostgreSQL
-
-#### Why You'll Love It:
-
-* You don’t need to be a DevOps guru to use it
-* You’ll see results instantly—write queries, get answers!
-* It's beginner-friendly *without* dumbing things down
-
+Let me know when you're ready for the next one!
