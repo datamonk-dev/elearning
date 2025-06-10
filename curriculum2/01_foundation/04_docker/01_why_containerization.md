@@ -52,4 +52,4 @@ Perfect for modern distributed architectures
 
 ---
 
-*Ready to containerize your applications? Docker makes deployment as simple as `docker run`!*
+*Ready to containerize your applications? Docker makes deployment as simple as `docker run`
