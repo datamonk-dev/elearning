@@ -58,8 +58,9 @@ Here are some major cloud providers and what they’re known for:
 * **Azure:** Tight integration with Microsoft tools. Big with enterprises.
 * **DigitalOcean:** Friendly for developers and small projects.
 * **Hetzner:** Affordable, strong European presence.
-* **IBM Cloud, Dell, Hostinger:** Focus on enterprises, hybrids, and beginners.
-
+* **IBM Cloud:** Focused on enterprises and hybrid cloud solutions. Popular with industries like finance and healthcare.
+* **Dell:** More of an enterprise hardware giant offering cloud-like infrastructure on-premise — great for companies needing control over data.
+* **Hostinger:** Beginner-friendly with budget pricing — solid for simple websites, not meant for heavy-duty applications.
 ---
 
 ## 4. Hosting for Special Needs
