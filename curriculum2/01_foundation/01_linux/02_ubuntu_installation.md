@@ -8,6 +8,8 @@
 > * Make sure BitLocker is **disabled**.
 > * Disable RAID in BIOS (use AHCI instead).
 
+Also, Check out this [installation video](https://www.youtube.com/watch?v=Bf_vqCvcWKQ) to understand the process end to end.  
+
 ---
 
  >#### What is BitLocker and Why Disable It?
