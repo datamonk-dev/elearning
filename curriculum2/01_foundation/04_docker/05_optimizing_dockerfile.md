@@ -166,6 +166,6 @@ Then, when you’re ready, explore multi-stage builds!
   Create a two-stage Dockerfile: one for building, and one for running. Use a builder stage to install dependencies and copy only what’s needed into the final image.
 
 * **Compare Image Sizes**
-  After optimizing, run `docker images` and compare the sizes of your original and optimized images. Celebrate the savings! 🎉
+  After optimizing, run `docker images` and compare the sizes of your original and optimized images.
 
 ---
