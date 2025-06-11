@@ -233,3 +233,31 @@ And when you're working with real-world systems (microservices, APIs, background
 * [Compose File Reference](https://docs.docker.com/compose/compose-file/)
 
 ---
+
+## Try This!
+
+* **Spin Up a Simple Web App**
+  Create a `docker-compose.yml` that runs a basic Flask app on port 8000 using the `python:3.11-slim` image.
+
+* **Add a Database**
+  Add a PostgreSQL container with a custom user, password, and database. Make sure your web app can talk to it.
+
+* **Mount a Local Volume**
+  Mount your current project folder inside the container so changes you make on your machine reflect live.
+
+* **Use a `.env` File**
+  Store environment variables (like credentials) in a `.env` file and make Docker Compose use them.
+
+* **Persist Database Data**
+  Use Docker volumes to ensure your PostgreSQL data isn’t lost if the container restarts.
+
+* **Expose a Custom Port**
+  Make your app available on a different port (like 8080) and test it in your browser.
+
+* **Run in Detached Mode**
+  Start everything in the background and check that all services are up.
+
+* **Check Container Logs**
+  Use `docker-compose logs` to inspect logs from your containers and see what's going on inside.
+
+---

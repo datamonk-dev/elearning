@@ -8,7 +8,7 @@
 > [Install Docker Desktop](https://docs.docker.com/get-docker/)
 > It supports Windows, macOS, and Linux!
 
-Once Docker is installed, open your terminal (or PowerShell), and we’re ready to roll.
+Once Docker is installed, open your terminal, and we’re ready to roll.
 
 ---
 
@@ -196,5 +196,32 @@ If it still feels like a lot — don’t worry! You’ll repeat this workflow of
 * [Docker Run Docs](https://docs.docker.com/engine/reference/commandline/run/)
 * [Dockerfile Reference](https://docs.docker.com/engine/reference/builder/)
 * [Docker Cheat Sheet](https://dockerlabs.collabnix.com/docker/cheatsheet/)
+
+---
+
+## Try This: Docker Workflow Exercises
+
+---
+
+* **Run the Classic `hello-world` Container**
+  Confirm your Docker setup works by running the built-in `hello-world` container.
+
+* **Write a Dockerfile for a Simple Python App**
+  Use the example provided to write your own Dockerfile for a basic Flask or CLI Python script.
+
+* **Build and Tag Your Image**
+  Build the image from your Dockerfile and give it a custom name like `my-first-app`.
+
+* **Run Your App on a Specific Port**
+  Run the container using `-p` to expose the correct port and make sure it’s accessible in the browser.
+
+* **List Your Local Images**
+  Check which Docker images are saved on your machine and inspect their sizes.
+
+* **Inspect Running Containers**
+  Use `docker ps` to see what's running — then try `docker logs` or `docker exec` to explore inside.
+
+* **Stop and Clean Up**
+  Stop a running container and remove it. Try also deleting an image with `docker rmi`.
 
 ---

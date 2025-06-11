@@ -145,3 +145,27 @@ Then, when you’re ready, explore multi-stage builds!
 * [Dockerignore file reference](https://docs.docker.com/engine/reference/builder/#dockerignore-file)
 
 ---
+
+## Try This: Image Optimization Tasks
+
+---
+
+* **Swap to a Slim Base Image**
+  Take any of your previous Dockerfiles and change the base image to a `-slim` or `alpine` version. Compare the image size before and after.
+
+* **Combine `RUN` Commands**
+  Refactor a Dockerfile that uses multiple `RUN` commands into a single one using `&&`.
+
+* **Clean Temporary Files**
+  Add cleanup commands to delete unnecessary temp files and reduce the image size even more.
+
+* **Create a `.dockerignore` File**
+  Add a `.dockerignore` to your project and list at least 4 files or folders that shouldn’t go into your image.
+
+* **Build with Multi-Stage Setup**
+  Create a two-stage Dockerfile: one for building, and one for running. Use a builder stage to install dependencies and copy only what’s needed into the final image.
+
+* **Compare Image Sizes**
+  After optimizing, run `docker images` and compare the sizes of your original and optimized images. Celebrate the savings! 🎉
+
+---
