@@ -25,20 +25,5 @@ Here are a few gems I recommend exploring step by step. Trust me, they’ll make
 ## Final Words
 Hey, learning to code is not a race. Everyone struggles at first, and that’s okay. Take breaks. Ask questions. Google things (yes, even professionals do this daily).
 
-You’re doing great — and I’m cheering you on!
-
 Now go on, write your first line of Python and see the magic happen.
 
-
-
-
-
-
-
-<!-- ## Resources for learning python
-- Solve python on hackerrank: https://www.hackerrank.com/domains/python
-- Solve Neetcode extercises in python to learn DSA. https://neetcode.io/practice
-- Official python tutorial: https://docs.python.org/3/tutorial/index.html
-
-
- -->
