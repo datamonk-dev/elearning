@@ -94,34 +94,31 @@ Learning isn’t just reading — it’s doing! Try building these on your own. 
 - Time It Decorator
 Write a decorator to measure execution time of any function.
 
-- Bank Account Class
-With deposit(), withdraw(), and get_balance().
+- Design a BankAccount class in Python with methods to deposit money, withdraw money (with a balance check), and get the current balance.
 
 - Vector Class With + Overload
 Let Vector(1,2) + Vector(2,1) return Vector(3,3).
 
-- Singleton Logger Class
-Only one logger instance throughout your app.
+- Implement a Logger class using the Singleton pattern, so that only one instance of the logger exists and is shared throughout your entire application.
 
-- Observer Pattern
-Notify subscribers when a NewsAgency publishes news.
+- Create an Observer pattern where multiple subscriber objects get notified automatically whenever a NewsAgency publishes a new piece of news.
 
 - Even Numbers Iterator
 Custom iterator that yields even numbers up to a limit.
 
 
 ## Intermediate Exercises
-- Build a mini DataFrame class (like Pandas Lite)
+- Build a simplified version of a Pandas-like DataFrame class in Python that lets you store tabular data, and access rows and columns in a readable way.
 
-- Design a Tic Tac Toe game using classes
+- Design a command-line Tic Tac Toe game using classes and methods to manage the board, players, and game logic.
 
-- Create a full Library management system
+- Create a Library system using object-oriented programming that can manage books, users, issuing and returning of books.
 
-- Design an ATM Simulation
+- Simulate a basic ATM using classes where users can insert a card, enter a PIN, and perform operations like checking balance, withdrawing, or depositing money.
 
-- Implement a Least Recently Used (LRU) Cache
+- Implement a Least Recently Used (LRU) Cache class that stores key-value pairs and removes the least recently used item when the cache limit is exceeded.
 
-- Expand your Bank System to multiple users and accounts
+- Expand your basic BankAccount system to support multiple users and accounts, allowing each user to manage their own balances independently.
 
 These are great for learning how to design full systems.
 
@@ -196,52 +193,3 @@ The goal isn’t to become a master of everything overnight. Instead:
 - [Python Docs – Techniques & Standard Library](https://docs.python.org/3/library/)
 
 - [Codecrafters Challenges](https://codecrafters.io/)
-
-
-<!--
-# Techniques
-- decorators
-- designing classes
-- dunders
-- Object oriented programming
-- Design patterns i.e. MVC, Factory, Observer patterns, singleton, Iterator
-- Metaprograming
-
-
-## Exercises
-### Beginner
-- Build a timeit decorator for function which measures time for the function's execution.
-- Design a Bank Account class with deposit, withdraw and get_balance function
-- Implement Vector python class with overloading the '+' operator. e.g. Vector(1, 2) + Vector(2, 1)  = Vector(3, 3)
-- Implement a singleton Logger class which logs the message for the application
-- Create an observer pattern where multiple subscribers (observers) get notified when a NewsAgency publishes news.
-- Create an iterator class EvenNumbers that generates even numbers up to a given limit.
-
-Solutions
-https://chatgpt.com/share/67c9954e-b020-8009-96c2-bf122a85b7fe
-
-
-### Intermediate
-- Implement a dataframe like class
-- implement the Tic Tac Toe Game in OOP fashion.
-- Design a Library class
-- Design a Bank Account system
-- Design a Simple ATM simulation
-- Design a LRU(Least Recently Used) Cache
-
-### Advanced
-- E commerce
-- Hotel Booking
-- Chess Game
-
-- Event Management System
-- Ride Sharing system
-- Social Media
-- Stock Trading system
-- Codecrafters Exercises: Free for 7 days
-
-Reference
-- https://chatgpt.com/share/67c997f5-4810-8009-b583-2069621025dd
-- https://codecrafters.io/ -->
-
-
