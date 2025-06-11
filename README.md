@@ -9,7 +9,7 @@ The Odin project(created in 2015-ish) is a great platform for teaching full-stac
 - People contribute to it voluntarily.
 - Supported help - its community driven. 
 - It covers materials in depth.
-- Begineer friendly: Assumes no background in Computer or programming. 
+- Beginner friendly: Assumes no background in Computer or programming. 
 - External links at the end for people to go study in depth. 
 - Knowledge check questions at the end. 
 - Laser Focussed on teaching full-stack development. 
@@ -25,11 +25,12 @@ The Odin project operates in a unique environment. Free, donor-supported, no sal
 
 # Execution Plan 
 
-- Linux - R Gothwal 
-- Git - Aryan Samaria 
-- Sqlite - Aryan Samaria 
-- Docker - Krish 
-- Cloud Computing - Krish
+- Foundation: Almost complete 
+- Python Backend: Keshav 
+- Data Engineering: Aryan 
+- Gen AI: Ishank Panwar 
+- Career Services: Om Khorwal
+
 
 # Business Plan 
 - Youtube channel to do a walk-through. Market the Youtube channel through Instagram/Linkedin.

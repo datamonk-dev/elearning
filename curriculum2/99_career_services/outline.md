@@ -1,7 +1,8 @@
 ## Understanding the software industry and job demand in Indian market
 - Full-stack web developer 
 - Data Engineer 
-- Game Developer 
+- Game Developer
+- Cybersecurity
 - System Engineer (C/C++)
 - IOT engineer 
 - Robotics Engineer
