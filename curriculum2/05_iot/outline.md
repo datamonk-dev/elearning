@@ -104,6 +104,16 @@
 - Secure firmware updates
 - Auth with JWT, OAuth
 
+### 🔹 16. ASICs and Chip Design
+- Intro to Semiconductor Manufacturing [Ted-Ed](https://www.youtube.com/watch?v=IkRXpFIRUl4) [Home Chip Lab](https://sam.zeloof.xyz/category/semiconductor/)
+- Learn OpenSource Chip Design Nodes. [GlobalFoundry]
+- Design Verilog and 
+- Submit design for [TinyTapeout](https://tinytapeout.com/) or SCL India / Samsung's 
+
+### 🔹 17. Avionics and Drones
+- Learn avionics systems.
+- Off-the shelf flight computers
+- Deploy IoT devices on Autonomus Drones
 ---
 
 ## 🧰 Tools & Software
