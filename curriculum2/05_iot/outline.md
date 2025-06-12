@@ -5,7 +5,8 @@
 ### 🔹 1. Introduction to IoT
 - What is IoT?
 - Real-world use cases: Smart home, agriculture, health, industry
-- Key components: Sensors, Actuators, Microcontrollers, Cloud
+- Key components: Sensors, Actuators, Microcontrollers, Cloud, Event based systems
+- Inner Beauty of Electronic Components: [Open Circuits](https://archive.org/details/open-circuits/mode/2up)
 
 ### 🔹 2. Basic Electronics
 - Concepts: Voltage, current, resistance
@@ -14,14 +15,14 @@
 
 ### 🔹 3. Programming Foundations
 - **C/C++** for embedded devices
-- **Python** for edge/cloud scripting
+- **MicroPython** for edge/cloud scripting
+- Validate on Sim before Deploying to Device [Wowki for MircoControllers](https://wokwi.com/) or [Fritzing](https://github.com/fritzing/fritzing-app)
 - Arduino IDE basics
-
 ---
 
 ## 🧭 Phase 2: Microcontrollers and Sensors
 
-### 🔹 4. Microcontroller Platforms
+### 🔹 4. Deep Dive into Microcontroller Platforms
 - Arduino UNO / Nano
 - ESP8266 / ESP32
 - Raspberry Pi
@@ -56,6 +57,7 @@
 - MQTT (Mosquitto broker, Node-RED)
 - CoAP
 - REST APIs
+- Device to Device communication
 
 ---
 
@@ -82,11 +84,13 @@
 - Smart Agriculture: Soil sensor + water pump
 - Security Camera: Raspberry Pi + motion detection + alerts
 - Energy Monitor: Current sensor + cloud dashboard
+- Self-Hosted: Media Server/Photos Storage/WireShark Sniffer
 
 ### 🔹 13. DIY Mobile Apps
 - Use **Blynk**
 - Use **MIT App Inventor**
-
+- AI on Android Devices (TFLite or [ExecuTorch](https://docs.pytorch.org/executorch/stable/using-executorch-android.html))
+- In Browser AI
 ---
 
 ## 🧭 Phase 6: Advanced Topics
@@ -100,6 +104,16 @@
 - Secure firmware updates
 - Auth with JWT, OAuth
 
+### 🔹 16. ASICs and Chip Design
+- Intro to Semiconductor Manufacturing [Ted-Ed](https://www.youtube.com/watch?v=IkRXpFIRUl4) [Home Chip Lab](https://sam.zeloof.xyz/category/semiconductor/)
+- Learn OpenSource Chip Design Nodes. (https://developers.google.com/silicon)
+- Design Verilog and Working with HDLs
+- Submit design for [TinyTapeout](https://tinytapeout.com/) or SCL India / Samsung's affordable Multi-Project Wafer (MPW) services
+
+### 🔹 17. Avionics and Drones
+- Learn avionics systems.
+- Off-the shelf flight computers
+- Deploy IoT devices on Autonomus Drones
 ---
 
 ## 🧰 Tools & Software
@@ -110,6 +124,8 @@
 - Node-RED (Flow-based programming)
 - Fritzing (Circuit diagrams)
 - KiCad (PCB design)
+- Simulators
+- Azure IoT Platform
 
 ---
 
@@ -118,6 +134,7 @@
 ### Books
 - *Internet of Things for Beginners* – Theodor Richardson
 - *Getting Started with the Internet of Things* – Cuno Pfister
+- [*Open Circuits*](https://archive.org/details/open-circuits/mode/2up)
 
 :a
 ### YouTube Channels
@@ -127,5 +144,6 @@
 
 ### Online Courses
 - Coursera, Udemy, edX (Search: "IoT with ESP32" or "IoT projects")
+- (Circuit Basics)[https://www.circuitbasics.com/home/raspberry-pi/]
 
 
