@@ -57,6 +57,7 @@
 - MQTT (Mosquitto broker, Node-RED)
 - CoAP
 - REST APIs
+- Device to Device communication
 
 ---
 
@@ -83,11 +84,12 @@
 - Smart Agriculture: Soil sensor + water pump
 - Security Camera: Raspberry Pi + motion detection + alerts
 - Energy Monitor: Current sensor + cloud dashboard
+- Self-Hosted: Media Server/Photos Storage/WireShark Sniffer
 
 ### 🔹 13. DIY Mobile Apps
 - Use **Blynk**
 - Use **MIT App Inventor**
-- Edge AI on Android Devices (TFLite or [ExecuTorch](https://docs.pytorch.org/executorch/stable/using-executorch-android.html))
+- AI on Android Devices (TFLite or [ExecuTorch](https://docs.pytorch.org/executorch/stable/using-executorch-android.html))
 - In Browser AI
 ---
 
