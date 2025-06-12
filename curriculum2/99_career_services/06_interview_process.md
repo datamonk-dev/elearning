@@ -1,5 +1,5 @@
 ## Interviews process 
-For understanding the interview process of various companies, one should read the latest copy of "Cracking the coding interview" by Gayle Lakman. Most of the companies will follow the process of Amazon, google, microsoft, Meta and apple. That is because leadership of the most compamies are alumni of these tech giants. 
+For understanding the interview process of various companies, one should read the latest copy of "Cracking the coding interview" by Gayle Lakman. Most of the companies will follow the process of Amazon, google, microsoft, Meta and apple. That is because leadership of the most companies are alumni of these tech giants. Also check the glassdoor company page to know more about the company's interview process. 
 
 ### DSA
 - Practice the basic data structures like array, list, tree, stack, queue and graph. Practice 10-10 questions from each of these in your language. You should be comfortable with these fundamentals. 

@@ -1,5 +1,5 @@
 ## Resume structure 
-You should follow a standard resume structure to make it eeasy for Technical recruiter to find the relevant info. In particular, you can use the following order. 
+You should follow a standard resume structure to make it easy for Technical recruiter to find the relevant info. In particular, you can use the following order. 
 
 
 ```text
@@ -55,6 +55,7 @@ Most companies use ATS to filter resumes based on job description keywords.
 - Project matter: Include projects that are relevant to the job.
 - Update Regularly: Update the resume every 3-6 months to include new skills, experience and accomplishments. 
 - Test before sending: Upload your resume to free ATS checkers like [Jobscan](jobscan.co) to ensure keyword match.
+- Don't include everything in your resume. Only list things that you are confident about.  
 
 ## Checklist Before Submission
 - Is it 1 page?
