@@ -276,15 +276,15 @@ End-to-end design for a SaaS dashboard
 
 | Role                        | Vacancies (India) | Demand / Supply   | 🔥 How to Stand Out                                          | 🧩 Linked Fields               | 🎓 Skills Needed                                             | 🎯 Ideal for Whom?                          |
 |----------------------------|-------------------|-------------------|-------------------------------------------------------------|-------------------------------|-------------------------------------------------------------|--------------------------------------------|
+| ML Engineer                | 160k           | High              | Publish models, win Kaggle, build real-world pipelines      | Data Eng, AI, Backend         | Python, ML libraries, Statistics, Deep Learning             | Curious minds who love patterns            |
 | Full‑Stack Web Developer   | 100k       | Moderate          | Build full-stack apps, contribute to open-source, MERN      | UI/UX, Backend Dev, DevOps    | JS, React, Node, APIs, Git, SQL/NoSQL                       | Creative builders, fast learners           |
 | Data Engineer              | 65k             | High              | Master Spark/Kafka, AWS pipelines, build scalable ETL flows | ML, Cloud, Backend            | Python, SQL, Big Data tools, cloud platforms                | Analytical minds who love data infrastructure |
+| System Engineer (C/C++)    | 45k            | High              | Contribute to OSS, master low-level memory and optimization | Embedded, OS Dev, IoT         | C/C++, DSA, OS, Compilers, Assembly                         | Problem solvers, performance geeks         |
+| UI/UX Designer & Developer | 30k           | Moderate          | Build strong portfolio, Figma + HTML/CSS/JS skills          | Web Dev, Front-End, Product Design | Figma, Adobe XD, HTML/CSS, JS, Design principles        | Visual thinkers, detail-oriented creatives |
 | Game Developer            | 11k             | Moderate–High     | Create indie games, win game jams, master Unity/Unreal      | Graphics, AI, Animation       | C#, Unity, 3D engines, Game physics                         | Passionate gamers, creatives               |
 | Cybersecurity Specialist   | 9k      | Very High         | Certs (CEH, OSCP), practical hacking labs                   | DevSecOps, Cloud, Networking  | Networking, Linux, Python, Security tools                   | Investigative minds, defenders             |
-| System Engineer (C/C++)    | 45k            | High              | Contribute to OSS, master low-level memory and optimization | Embedded, OS Dev, IoT         | C/C++, DSA, OS, Compilers, Assembly                         | Problem solvers, performance geeks         |
 | IoT Engineer               | 9k         | High              | Arduino/Raspberry Pi projects, protocol integration         | Embedded, Robotics, Cloud     | Embedded C, MQTT, Microcontrollers                          | Tinkerers, hardware lovers                 |
 | Robotics Engineer          | 3k        | High              | ROS projects, hardware/software integration                 | ML, IoT, Mechanical Engineering| C++, Python, ROS, Control Systems, Sensors                  | Builders who love physical systems         |
-| ML Engineer                | 160k           | High              | Publish models, win Kaggle, build real-world pipelines      | Data Eng, AI, Backend         | Python, ML libraries, Statistics, Deep Learning             | Curious minds who love patterns            |
-| UI/UX Designer & Developer | 30k           | Moderate          | Build strong portfolio, Figma + HTML/CSS/JS skills          | Web Dev, Front-End, Product Design | Figma, Adobe XD, HTML/CSS, JS, Design principles        | Visual thinkers, detail-oriented creatives |
 
 ## Methodolgy for finding the vacancies data 
 The data is compile from naukri.com job database 
@@ -297,5 +297,4 @@ The data is compile from naukri.com job database
 - Robotics Engineer: Robotic Engineer(197), Robotics(3000). Total: 3000
 - ML Engineer: ML Engineer(113k), AI Engineer(38k), Data scientist(11k). Total: 160k
 - UI/UX Developer: UI developer(4000), UX developer (29000). Total: 30k
-
 
