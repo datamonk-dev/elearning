@@ -106,7 +106,7 @@
 
 ### 🔹 16. ASICs and Chip Design
 - Intro to Semiconductor Manufacturing [Ted-Ed](https://www.youtube.com/watch?v=IkRXpFIRUl4) [Home Chip Lab](https://sam.zeloof.xyz/category/semiconductor/)
-- Learn OpenSource Chip Design Nodes. [GlobalFoundry]
+- Learn OpenSource Chip Design Nodes. (https://developers.google.com/silicon)
 - Design Verilog and Working with HDLs
 - Submit design for [TinyTapeout](https://tinytapeout.com/) or SCL India / Samsung's affordable Multi-Project Wafer (MPW) services
 
