@@ -17,21 +17,6 @@
 -   **Career Growth:** Junior Developer → Full-Stack Developer → Senior Engineer → Tech Lead → Software Architect
 - **Common Job Titles:** Software Engineer, Web Developer, Full-Stack Developer
 
- <!-- ## Active Job Portals
-- Shine.com – ~55,000 listings
-- Indeed India – ~7,000–8,000 openings
-- TimesJobs – Regular weekly updates
-- LinkedIn Jobs – High-quality openings, often with employee referrals
-- Naukri.com – Widely used by recruiters and HR teams
-- Hirist & CutShort – Startup and mid-level tech hiring
-- AngelList – Remote and early-stage startup roles
-- Instahyre – Curated job matches for developers
-- Posting Frequency: Thousands of roles updated daily to weekly across platforms.
-#### On the basis of Naukri.com 
-- ~50,000+ full-stack developer jobs in India
-- Jaipur: ~450–500 jobs
-- ~28,000+ general full-stack developer jobs -->
-
 ## Add-ons
 - **Tech Stack Trends:** Popular stacks include MERN, MEAN, Java + Spring Boot, .NET + React, Python + Django/Flask.
 - **Global Opportunities:** High, with demand in remote, freelance, and overseas roles
@@ -57,17 +42,6 @@
 - **Remote Friendliness:** Medium–High
 - **Career Growth: Junior** → Data Engineer → Senior → Lead/Architect
 - **Common Job Titles:** Data Engineer, Big Data Engineer, ETL Developer
-
-<!-- Active Job Portals:
-Naukri.com – Widely used for data and IT hiring; filters for experience and tech stack; 5,000+ active listings for data roles
-LinkedIn Jobs – High-quality listings from product companies, MNCs, and startups; strong for networking and referrals
-Instahyre – Curated job matching, especially for mid- to senior-level data roles in top startups and SaaS companies
-AngelList (Wellfound) – Ideal for early-stage and remote-friendly startup opportunities
-CutShort – Great for data roles in new-age product startups and scaleups
-Shine.com – Moderate listing volume but useful for entry-level or tier-2 city roles
-TimesJobs – Lower volume, mostly service sector and fresher-oriented listings
-Hirect – Mobile-first platform focusing on direct recruiter-to-candidate communication; strong presence among emerging startups
-Posting Frequency: 100s of data engineering roles posted or refreshed weekly across these platforms. -->
 
 ## Ad-ons
 - **Tech Stack Trends:** Python + SQL + Spark + Airflow + Snowflake/BigQuery
@@ -101,15 +75,6 @@ Popular Tools/Technologies: Unity, Unreal Engine, Blender, Git, Visual Studio, F
 - **Community/Resources:** Unity Forums, GameDev.net, Brackeys (YT), Indie Hackers
 
 
-`<!-- Active Job Portals:
-LinkedIn Jobs – Best for studio and international roles
-Naukri.com – Broad listings for Unity/Unreal roles
-AngelList – Great for gaming startups and early-stage projects
-CutShort – Startup-focused hiring for game devs
-Hitmarker.net – Global game industry jobs (remote & studio)
-Hirect – Quick hiring from indie studios and mobile game companies
-Posting Frequency: 50–200 new roles/month across platforms, higher during Q1 & Q3 hiring cycles. -->
-
 # 4. Cybersecurity Engineer
 - **Job Overview:** Safeguards systems, networks, and applications from unauthorized access, breaches, and attacks.
 - **Key Responsibilities:** Conducting vulnerability assessments, penetration testing, configuring firewalls, monitoring logs, responding to incidents.
@@ -132,17 +97,6 @@ Posting Frequency: 50–200 new roles/month across platforms, higher during Q1 &
 - **Certifications (Optional):** CEH, CompTIA Security+, OSCP, CISSP (senior roles)
 - **Recommended Projects:** Build a personal lab for pen-testing, Simulate attack-defense scenarios
 - **Community/Resources:** TryHackMe, Hack The Box, Reddit /r/netsec, OWASP, InfoSec Twitter
-
-
-<!-- Active Job Portals:
-LinkedIn Jobs – High-quality openings in MNCs and cyber firms
-Naukri.com – Most frequently updated roles for freshers & analysts
-CutShort – Startups and mid-level cybersecurity hiring
-Hirist – Niche roles including SOC, penetration testing, and red teaming
-Indeed India – Good for entry-level listings and walk-ins
-JobsForHer – Inclusive tech jobs including cyber roles
-Hirect – Fast hiring for startups looking for cyber specialists
-Posting Frequency: 100–300+ new jobs/month; spikes near audit seasons and financial quarters (Q2, Q4) -->
 
 
 
@@ -169,17 +123,6 @@ Posting Frequency: 100–300+ new jobs/month; spikes near audit seasons and fina
 - **Certifications (Optional):** NPTEL System Programming, Linux Foundation Embedded Development
 - **Recommended Projects:** OS-level utilities (like malloc), Custom Scheduler, Basic RTOS prototype
 - **Community/Resources:** GeeksforGeeks (C/DSA), Embedded.com, Stack Overflow Embedded, OSDev.org
-
-<!-- Active Job Portals:
-Naukri.com – Best for embedded roles and C/C++ openings in MNCs
-LinkedIn Jobs – Used for R&D roles, freshers to senior engineers
-Hirist – High-end C++/System Programming positions
-CutShort – Niche embedded roles at mid-size companies
-Indeed India – Consistent demand, good for fresher R&D roles
-Instahyre – Curated openings, often for product-based firms
-Monster India – Some specialized listings in embedded and system design
-Posting Frequency: 150–300 active roles/month; steady demand, higher around hardware cycles and hiring sprints. -->
-
 
 
 # 6. IoT Engineer
@@ -213,16 +156,6 @@ Arduino Forum – Help with microcontroller coding
 Reddit r/IOT, r/esp32 – Active IoT discussions
 YouTube: Andreas Spiess, Techiesms
 
-
-<!-- Active Job Portals:
-LinkedIn Jobs – Strong for IoT startups and corporate roles
-Naukri.com – Listings from embedded tech and industrial firms
-CutShort – Startup-focused hardware-software jobs
-Indeed India – Entry to mid-level roles in IoT & automation
-Hirist – Curated hardware and embedded jobs
-Monster India – Manufacturing/industrial IoT roles
-AngelList Talent – Early-stage IoT startup roles
-Posting Frequency: 100–200 monthly listings. More active in cities like Bengaluru, Pune, Noida. -->
 
 
 # 7. Robotics Engineer
@@ -262,16 +195,6 @@ Reddit r/robotics – Community support, project help
 GitHub – Open-source robotics codebases
 
 
-<!-- Active Job Portals:
-LinkedIn Jobs – Strong for robotics research and global roles
-Naukri.com – Roles in industrial automation and embedded systems
-CutShort – Robotics and automation-focused startup jobs
-Indeed India – Academic labs and automation companies
-Hirist – R&D or deep-tech companies
-Monster India – Manufacturing automation job listings
-AngelList Talent – Robotics startup hiring
-Posting Frequency: 100–300 monthly roles (India). More common in cities like Bengaluru, Pune, Chennai, Hyderabad. -->
-
 
 
 # 8. Machine Learning Engineer
@@ -309,18 +232,6 @@ Kaggle – Competitions and datasets
 GitHub ML Repos – Codebases to learn from
 Medium – Towards Data Science – Learning + project inspiration
 Reddit r/MachineLearning – Discussion and trends
-
-<!-- Active Job Portals:
-LinkedIn Jobs – Highly active with verified ML roles and research jobs
-Naukri.com – Roles across service, product, and startup sectors
-Kaggle Jobs Board – Project-based ML and data roles
-CutShort & Instahyre – Curated tech job listings for ML & data roles
-AngelList Talent – AI startup hiring (remote + equity-based roles)
-Hirist – Mid to senior-level ML/AI jobs
-Indeed India – Consistent ML openings across India
-AIJobs.io – Global AI & ML jobs in research and engineering
-
-Posting Frequency: 800–1,500 new ML-related roles posted weekly across platforms (India & global hybrid jobs included). -->
 
 
 # 9. UI/UX Designer & Developer
@@ -363,29 +274,28 @@ End-to-end design for a SaaS dashboard
 <br>
 <br>
 
-<!-- Active Job Portals:
-LinkedIn Jobs – Design-led product hiring + creative agencies
-Naukri.com – Large listing base for UI/UX roles (junior to lead)
-AngelList Talent – UI/UX roles in early and mid-stage startups
-Hirist & CutShort – Curated tech and product design openings
-
-Design-specific Boards:
-Remote Design Jobs
-Dribbble Jobs
-DesignJobsBoard
-
-Freelance Platforms: Upwork, Toptal (for experienced designers), Fiverr
-
-Posting Frequency: 1,000+ UI/UX listings added weekly across major portals, especially in metro cities and remote-first companies. -->
-
 | Role                        | Vacancies (India) | Demand / Supply   | 🔥 How to Stand Out                                          | 🧩 Linked Fields               | 🎓 Skills Needed                                             | 🎯 Ideal for Whom?                          |
 |----------------------------|-------------------|-------------------|-------------------------------------------------------------|-------------------------------|-------------------------------------------------------------|--------------------------------------------|
-| Full‑Stack Web Developer   | ~3,300–3,400       | Moderate          | Build full-stack apps, contribute to open-source, MERN      | UI/UX, Backend Dev, DevOps    | JS, React, Node, APIs, Git, SQL/NoSQL                       | Creative builders, fast learners           |
-| Data Engineer              | ~1,580             | High              | Master Spark/Kafka, AWS pipelines, build scalable ETL flows | ML, Cloud, Backend            | Python, SQL, Big Data tools, cloud platforms                | Analytical minds who love data infrastructure |
-| Game Developer            | ~1,456             | Moderate–High     | Create indie games, win game jams, master Unity/Unreal      | Graphics, AI, Animation       | C#, Unity, 3D engines, Game physics                         | Passionate gamers, creatives               |
-| Cybersecurity Specialist   | ~8,500–15,000      | Very High         | Certs (CEH, OSCP), practical hacking labs                   | DevSecOps, Cloud, Networking  | Networking, Linux, Python, Security tools                   | Investigative minds, defenders             |
-| System Engineer (C/C++)    | ~67,000+           | High              | Contribute to OSS, master low-level memory and optimization | Embedded, OS Dev, IoT         | C/C++, DSA, OS, Compilers, Assembly                         | Problem solvers, performance geeks         |
-| IoT Engineer               | ~932–1,790         | High              | Arduino/Raspberry Pi projects, protocol integration         | Embedded, Robotics, Cloud     | Embedded C, MQTT, Microcontrollers                          | Tinkerers, hardware lovers                 |
-| Robotics Engineer          | ~500–72,000        | High              | ROS projects, hardware/software integration                 | ML, IoT, Mechanical Engineering| C++, Python, ROS, Control Systems, Sensors                  | Builders who love physical systems         |
-| ML Engineer                | ~400–450           | High              | Publish models, win Kaggle, build real-world pipelines      | Data Eng, AI, Backend         | Python, ML libraries, Statistics, Deep Learning             | Curious minds who love patterns            |
-| UI/UX Designer & Developer | ~600–650           | Moderate          | Build strong portfolio, Figma + HTML/CSS/JS skills          | Web Dev, Front-End, Product Design | Figma, Adobe XD, HTML/CSS, JS, Design principles        | Visual thinkers, detail-oriented creatives |
+| Full‑Stack Web Developer   | 100k       | Moderate          | Build full-stack apps, contribute to open-source, MERN      | UI/UX, Backend Dev, DevOps    | JS, React, Node, APIs, Git, SQL/NoSQL                       | Creative builders, fast learners           |
+| Data Engineer              | 65k             | High              | Master Spark/Kafka, AWS pipelines, build scalable ETL flows | ML, Cloud, Backend            | Python, SQL, Big Data tools, cloud platforms                | Analytical minds who love data infrastructure |
+| Game Developer            | 11k             | Moderate–High     | Create indie games, win game jams, master Unity/Unreal      | Graphics, AI, Animation       | C#, Unity, 3D engines, Game physics                         | Passionate gamers, creatives               |
+| Cybersecurity Specialist   | 9k      | Very High         | Certs (CEH, OSCP), practical hacking labs                   | DevSecOps, Cloud, Networking  | Networking, Linux, Python, Security tools                   | Investigative minds, defenders             |
+| System Engineer (C/C++)    | 45k            | High              | Contribute to OSS, master low-level memory and optimization | Embedded, OS Dev, IoT         | C/C++, DSA, OS, Compilers, Assembly                         | Problem solvers, performance geeks         |
+| IoT Engineer               | 9k         | High              | Arduino/Raspberry Pi projects, protocol integration         | Embedded, Robotics, Cloud     | Embedded C, MQTT, Microcontrollers                          | Tinkerers, hardware lovers                 |
+| Robotics Engineer          | 3k        | High              | ROS projects, hardware/software integration                 | ML, IoT, Mechanical Engineering| C++, Python, ROS, Control Systems, Sensors                  | Builders who love physical systems         |
+| ML Engineer                | 160k           | High              | Publish models, win Kaggle, build real-world pipelines      | Data Eng, AI, Backend         | Python, ML libraries, Statistics, Deep Learning             | Curious minds who love patterns            |
+| UI/UX Designer & Developer | 30k           | Moderate          | Build strong portfolio, Figma + HTML/CSS/JS skills          | Web Dev, Front-End, Product Design | Figma, Adobe XD, HTML/CSS, JS, Design principles        | Visual thinkers, detail-oriented creatives |
+
+## Methodolgy for finding the vacancies data 
+The data is compile from naukri.com job database 
+- Full-stack web develpoer: web developer(5100), front end developer(11000), backend developer(9000), backend engineer(28000), front end engineer( 48000). Total: 100k
+- Data Engineer: Data Engineer(10000), Big data engineer(6000), DBA( 17000), Data Analyst(38000). Total: 65k
+- Game Developer: Game developer(655), Game designer(11000)
+- Cybersecurity Engineer: Security Engineer(6000), cybersecurity analyst(1700), Security Analyst(1123). Total: 9000
+- System Engineer: System Engineer(4600), C developer (27000), c++ developer(12000), Rust Developer(90). Total: 45k 
+- IOT Engineer: IOT Engineer(1600), Firmware engineer(6000), Embedded engineer(1300). Total: 9000
+- Robotics Engineer: Robotic Engineer(197), Robotics(3000). Total: 3000
+- ML Engineer: ML Engineer(113k), AI Engineer(38k), Data scientist(11k). Total: 160k
+- UI/UX Developer: UI developer(4000), UX developer (29000). Total: 30k
+
+
