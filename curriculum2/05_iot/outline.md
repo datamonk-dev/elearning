@@ -108,7 +108,7 @@
 - Intro to Semiconductor Manufacturing [Ted-Ed](https://www.youtube.com/watch?v=IkRXpFIRUl4) [Home Chip Lab](https://sam.zeloof.xyz/category/semiconductor/)
 - Learn OpenSource Chip Design Nodes. [GlobalFoundry]
 - Design Verilog and Working with HDLs
-- Submit design for [TinyTapeout](https://tinytapeout.com/) or SCL India / Samsung's 
+- Submit design for [TinyTapeout](https://tinytapeout.com/) or SCL India / Samsung's affordable Multi-Project Wafer (MPW) services
 
 ### 🔹 17. Avionics and Drones
 - Learn avionics systems.
