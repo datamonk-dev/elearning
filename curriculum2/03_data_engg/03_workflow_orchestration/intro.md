@@ -1,27 +1,26 @@
-# Intro 
-- why workflow orchestration 
+# Intro
+- why workflow orchestration
 - different models: DAG, asset based
 - jobs and scheduled jobs
-- recovery on failure 
-- incremental updates 
+- recovery on failure
+- incremental updates
 
 
-# Airflow 
+# Airflow
 - DAG based workflow
-- Metadata database 
+- Metadata database
 - Webserver UI
-- Roles and permissions 
-- DockerOperator 
-- Sensors 
+- Roles and permissions
+- DockerOperator
+- Sensors
 
-# Dagster 
-- Asset based workflow 
-- more transparency 
-- limitation 
+# Dagster
+- Asset based workflow
+- more transparency
+- limitation
 
 
-# Flyte 
-- container based workflow 
-- Linux foundation backed 
+# Flyte
+- container based workflow
+- Linux foundation backed
 - use cases
-
