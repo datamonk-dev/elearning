@@ -122,27 +122,10 @@ Custom iterator that yields even numbers up to a limit.
 
 These are great for learning how to design full systems.
 
-## Advanced Projects
-Ready to challenge yourself?
-
-- E-Commerce Platform
-
-- Hotel Booking System
-
-- Chess Game
-
-- Event Management System
-
-- Ride Sharing (like Uber)
-
-- Social Media App
-
-- Stock Trading System
-
-Pro Tip: Check out the hands-on platform Codecrafters — great for real-world style exercises!
+>Pro Tip: Check out the hands-on platform Codecrafters — great for real-world style exercises!
 (Free for 7 days)
 
-Another solid reference:
+>Another solid reference:
 [I Can Help!](https://chatgpt.com/share/67c997f5-4810-8009-b583-2069621025dd)
 
 ## Environments Matter — A Lot!
