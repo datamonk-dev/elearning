@@ -87,6 +87,17 @@ A newer extension that combines full-text search and analytics—like a **lightw
 
 ---
 
+### `barman` – Remote Backup & Recovery Manager
+
+A production-grade tool for automating PostgreSQL backups and disaster recovery.
+
+* Supports **full/incremental backups**, **WAL archiving**, and **Point-In-Time Recovery (PITR)**
+* Stores backups **remotely** (local disk, NFS, or cloud like S3)
+* Enables **automated recovery** of failed or corrupted databases
+* Ideal for **mission-critical systems** with high uptime needs
+
+> Use case: Centralized backup system for multiple PostgreSQL instances—recover any server to any point in time.
+
 ##  Analytics-Focused Extensions
 
 Some extensions are built specifically for analytical workloads—turning Postgres into a more powerful BI tool.

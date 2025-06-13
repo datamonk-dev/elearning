@@ -22,8 +22,6 @@ These are quick navigational shortcuts in the `psql` terminal:
 * `\l` → List all databases
 * `\?` → Show all commands
 
-These come in handy when you’re working on a terminal or headless server—no GUI needed, just instant schema exploration.
-
 ---
 
 ### `pg_dump` & `pg_restore` – Backup and Restore Tools

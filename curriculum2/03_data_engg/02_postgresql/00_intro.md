@@ -69,17 +69,6 @@ As you move forward in your data journey, you’ll probably hear about:
 
 ---
 
-### `barman` – Remote Backup & Recovery Manager
-
-A production-grade tool for automating PostgreSQL backups and disaster recovery.
-
-* Supports **full/incremental backups**, **WAL archiving**, and **Point-In-Time Recovery (PITR)**
-* Stores backups **remotely** (local disk, NFS, or cloud like S3)
-* Enables **automated recovery** of failed or corrupted databases
-* Ideal for **mission-critical systems** with high uptime needs
-
-> Use case: Centralized backup system for multiple PostgreSQL instances—recover any server to any point in time.
-
 ## Try This Out!
 
 Ready to flex your Postgres muscles? Here are a few beginner-friendly tasks to help you practice:
