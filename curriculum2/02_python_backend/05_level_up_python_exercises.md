@@ -68,17 +68,121 @@ Bonus: It makes your code cleaner, more modular, and easier to debug!
 ### [Design Patterns](https://www.geeksforgeeks.org/python-design-patterns/)
 Design patterns are like battle-tested solutions to common software problems. They help you write better, scalable, and maintainable code.
 
-- MVC (Model-View-Controller): Great for web apps.
+#### MVC (Model-View-Controller)
+What it is: A design pattern that separates your application into three components:
+- Model – Handles data and business logic
+- View – Deals with how data is displayed (UI).
+- Controller – Connects the Model and View, processing user input.
 
-- Factory Pattern: Useful when creating objects flexibly.
+Why use it: Keeps your code organized, especially in web apps.
 
-- Observer Pattern: Want your app to notify users of updates? This is for you!
+```python
+# Model
+class Product:
+    def get(self): return {"name": "Pen", "price": 10}
 
-- Singleton: Ensure only one instance exists (e.g. a Logger).
+# View
+def show(product): print(f"{product['name']} - ₹{product['price']}")
 
-- Iterator: Loop through custom objects in a Pythonic way.
+# Controller
+p = Product()
+show(p.get())
+```
+#### Factory Pattern:
+It is a way to create objects without specifying the exact class of object that will be created.
+Why use it:
+Imagine you're building an app that creates animals based on user input. Instead of writing many if-else statements throughout your code, you use a central factory function to handle object creation.
 
+Good for:
+- Managing complex object creation
+- educing duplicate code
+- Decoupling object creation from implementation
+
+```python
+class Dog: pass
+class Cat: pass
+
+def factory(animal):
+    return Dog() if animal == "dog" else Cat()
+
+pet = factory("dog")
+print(type(pet))  # <class '__main__.Dog'>
+```
+
+#### Observer Pattern:
+This pattern creates a "subscription" system so that when one object (the subject) changes, multiple other objects (observers) are notified automatically.
+
+Useful in real-time applications like:
+
+- Messaging apps (e.g., WhatsApp status updates)
+- UI frameworks (button click listeners)
+- Event systems (user joins, leaves, likes)
+
+Benefits:
+- Loose coupling between components
+- Easy to scale when more observers are added
+
+```python
+class Subject:
+    def __init__(self): self.listeners = []
+    def subscribe(self, fn): self.listeners.append(fn)
+    def notify(self, msg): [fn(msg) for fn in self.listeners]
+
+def alert(msg): print(f"Alert: {msg}")
+
+s = Subject()
+s.subscribe(alert)
+s.notify("New email!")
+```
+#### Singleton:
+Singleton Pattern is a design pattern that restricts the instantiation of a class to a single object. It ensures that only one instance of the class exists throughout the application and provides a global point of access to that instance.
+
+Why use it:
+
+- Only one logging system
+- One configuration manager
+- One database connection pool
+
+Benefits:
+
+- Saves memory
+- Centralized control over access
+
+Note:
+Be cautious with Singletons in large apps, as they can lead to hidden dependencies if overused.
+
+```python
+class Singleton:
+    _instance = None
+    def __new__(cls):
+        if not cls._instance: cls._instance = super().__new__(cls)
+        return cls._instance
+
+a = Singleton()
+b = Singleton()
+print(a is b)  # True
+```
+#### Iterator:
+Iterator Pattern is a design pattern that allows you to define a custom way to access the elements of an object sequentially without exposing its internal structure. It enables your objects to be looped over using Python’s for loop, just like built-in types such as lists and tuples.
+
+Great for:
+- Streaming data (large files, database records)
+- Paginated APIs
+- Custom sequences or data structures
+
+```python
+class MyRange:
+    def __init__(self, end): self.i, self.end = 0, end
+    def __iter__(self): return self
+    def __next__(self):
+        if self.i >= self.end: raise StopIteration
+        self.i += 1; return self.i - 1
+
+for x in MyRange(3): print(x)  # 0 1 2
+```
 Don’t worry if the names sound a bit abstract now — they’ll make more sense when you apply them.
+
+<br>
 
 ### [Metaprogramming](https://dev.to/karishmashukla/a-practical-guide-to-metaprogramming-in-python-691)
 This is Python's mind-bending ability to modify itself at runtime — writing code that manipulates other code.
@@ -86,6 +190,8 @@ This is Python's mind-bending ability to modify itself at runtime — writing co
 It sounds complex, but even @decorators are metaprogramming!
 
 Use cases: ORM systems, frameworks like Django or FastAPI rely heavily on this.
+
+<br>
 
 ## Practice Makes Pythonic: Exercises You’ll Love
 Learning isn’t just reading — it’s doing! Try building these on your own. If you get stuck, that's okay. That’s where the real learning begins.
@@ -108,7 +214,7 @@ Custom iterator that yields even numbers up to a limit.
 
 
 ## Intermediate Exercises
-- Build a simplified version of a Pandas-like DataFrame class in Python that lets you store tabular data, and access rows and columns in a readable way.
+- Build a simplified version of a Pandas-like DataFrame class in Python that lets you store ,tabular data, and access rows and columns in a readable way.
 
 - Design a command-line Tic Tac Toe game using classes and methods to manage the board, players, and game logic.
 
