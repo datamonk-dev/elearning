@@ -69,14 +69,16 @@ As you move forward in your data journey, you’ll probably hear about:
 
 ---
 
-## A Few Tips Before You Dive In
+### `barman` – Remote Backup & Recovery Manager
 
-* **Use meaningful table and column names** – your future self will thank you.
-* **Index your columns wisely** – they can make queries *much* faster.
-* **Practice joins early** – they’re the magic sauce in relational databases.
-* **Back it up** – Postgres has powerful tools for data backups and replication.
+A production-grade tool for automating PostgreSQL backups and disaster recovery.
 
----
+* Supports **full/incremental backups**, **WAL archiving**, and **Point-In-Time Recovery (PITR)**
+* Stores backups **remotely** (local disk, NFS, or cloud like S3)
+* Enables **automated recovery** of failed or corrupted databases
+* Ideal for **mission-critical systems** with high uptime needs
+
+> Use case: Centralized backup system for multiple PostgreSQL instances—recover any server to any point in time.
 
 ## Try This Out!
 
