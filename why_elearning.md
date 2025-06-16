@@ -63,3 +63,13 @@ In addition to being an alternative to universities, we can also work with unive
 - Onboarding the employees: If we need to onboard a new employee, we have the training program ready for them. 
 - Solid pipeline for hiring freshers: From the students batch, we can hire the top-performing students. They will be all trained, before they join. This way we can execute faster and better. 
 
+## Practioner make good teacher 
+Kind of off-topic here. But, real teaching can only come from someone who practices it day and night. Unfortunately, in undergraduate teaching salary has been quite low. Also, universities don't hire the industry expert, they hire the product of universities themselves. 
+
+Recently interesting trends have emerged in niche areas, experts have started teaching on youtube.
+- Doctors teaching anatomy 
+- Pilots teaching inner workings of aviation industry.
+- Navy seals teaching exercise
+
+And so on. 
+
