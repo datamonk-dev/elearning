@@ -6,7 +6,7 @@ You—our data detective—were tasked with running some analysis on a dataset o
 
 But like all good mysteries, things were about to get interesting.
 
-## The Calm Before the Storm
+## Act 1: The Calm Before the Storm
 
 **The Dataset:** A neat little CSV file—`people_small.csv`—containing around 1,000 rows. Basic info: name, age, country, gender, job title.
 
@@ -40,7 +40,7 @@ Everything works. Fast. Smooth. Effortless. Case closed?
 
 Not quite.
 
-## The Plot Thickens
+## Act 2: The Plot Thickens
 
 A new dataset arrives. Same structure, but ten times larger. Then a hundred times.
 
@@ -79,7 +79,7 @@ It runs... eventually. But you feel it. SQLite is working hard.
 
 You're not even doing anything fancy. No dashboards. No joins. Just counting and grouping.
 
-## The Unexpected Visitor
+## Act 3: The Unexpected Visitor
 
 You add a second table. A CSV with salary data—`jobs_large.csv`.
 
@@ -109,7 +109,7 @@ You wait. And wait. Your machine warms up. And you start asking:
 
 SQLite hasn't failed you—it's just showing you where the boundaries are. It's not broken. It's just... out of its depth.
 
-## Debrief
+## Act 4: Debrief
 
 You've uncovered something important:
 
@@ -139,3 +139,7 @@ This is where many data professionals find themselves—facing questions SQLite 
 In the next chapter, we meet a tool designed for this scale.
 
 ---
+
+**Ready to see how PostgreSQL steps in?**
+
+*Let me know when you'd like to move into PostgreSQL: Scaling the Investigation—where we'll rerun the exact same tasks and compare how things change.*

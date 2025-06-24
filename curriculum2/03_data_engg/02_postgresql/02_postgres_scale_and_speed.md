@@ -6,7 +6,7 @@ PostgreSQL doesn't just handle data—it understands it. It's built for complex 
 
 Let's reopen the same case files—but this time, with more firepower.
 
-## Replaying the Same Case – But with PostgreSQL
+## Scene 1: Replaying the Same Case – But with PostgreSQL
 
 You'll use the exact same dataset (`people_large.csv`) and repeat the same tasks. But you're no longer guessing what's going on behind the scenes. PostgreSQL gives you tools to see, optimize, and scale.
 
@@ -31,23 +31,23 @@ You'll notice the import might still take time—it's a large file. But PostgreS
 ### Step 2: Run the Same Queries – Observe the Difference
 
 ```sql
-SELECT country, COUNT(*)
-FROM people
-GROUP BY country
+SELECT country, COUNT(*) 
+FROM people 
+GROUP BY country 
 ORDER BY COUNT(*) DESC;
 ```
 
 ```sql
-SELECT gender, AVG(age)
-FROM people
+SELECT gender, AVG(age) 
+FROM people 
 GROUP BY gender;
 ```
 
 ```sql
-SELECT job_title, COUNT(*)
-FROM people
-GROUP BY job_title
-ORDER BY COUNT(*) DESC
+SELECT job_title, COUNT(*) 
+FROM people 
+GROUP BY job_title 
+ORDER BY COUNT(*) DESC 
 LIMIT 10;
 ```
 
@@ -67,8 +67,8 @@ CREATE INDEX idx_job_title ON people(job_title);
 Now re-run this:
 
 ```sql
-SELECT country, COUNT(*)
-FROM people
+SELECT country, COUNT(*) 
+FROM people 
 WHERE country = 'United States'
 GROUP BY country;
 ```
@@ -76,8 +76,8 @@ GROUP BY country;
 Or:
 
 ```sql
-SELECT job_title, COUNT(*)
-FROM people
+SELECT job_title, COUNT(*) 
+FROM people 
 WHERE job_title = 'Software Engineer'
 GROUP BY job_title;
 ```
@@ -150,3 +150,5 @@ What if you didn't want to manage infrastructure? What if you had billions of ro
 That's where our next stop begins.
 
 ---
+
+*Let me know when you're ready for **Chapter 3: Enter DuckDB – The Lightning-Fast Analyst***
