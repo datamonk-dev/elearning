@@ -100,9 +100,22 @@ It’s like having a Ferrari for your data engine.
 
 ---
 
-### Lazy Execution
+### Lazy Execution — Work Smarter, Not Harder
 
-Instead of running commands step-by-step, Polars can “remember” your plan and **optimize everything** before actually running it. This makes it super efficient.
+Instead of running commands step-by-step, **Polars can “remember” your plan** and **optimize everything** before actually running it. This makes it super efficient.
+
+In contrast, **eager execution** (the default in many other tools) means that every operation is performed immediately—no matter how small or redundant. That can lead to unnecessary computation and slowdowns.
+
+But with **lazy execution**, Polars:
+
+* Gathers all your transformation steps
+* Analyzes the entire chain
+* Removes any redundant work
+* Then runs one efficient job when you call `.collect()`
+
+Think of it like this:
+ *Eager is like stopping at every shop along the way, even if you don’t need anything.*
+*Lazy is like writing a smart shopping list, finding the best route, and finishing everything in one trip.*
 
 ```python
 import polars as pl
@@ -283,31 +296,44 @@ df_new = pl.read_parquet("cleaned.parquet")
 Create a small CSV with event timestamps and convert them to datetime.
 
 ---
+Perfect! Here's the **Mini Project** section rewritten to **only give students the tasks**, without showing the code—so they can try solving it themselves.
 
-## Mini Project: Build a Regional Sales Summary Tool
+---
+
+##  Mini Project: Clean and Explore the Titanic Dataset
 
 **Scenario:**
-You're building a backend system for a small company to help them summarize their sales by region and product category.
+You’ve just been handed the Titanic passenger dataset. Your job is to **clean the data** and make it ready for analysis.
 
-### Step 1: Create a sample `sales.csv` file like this:
+Download the dataset from here:
+[Titanic CSV (GitHub)](https://github.com/datasciencedojo/datasets/blob/master/titanic.csv)
 
-```
-date,region,category,amount
-2024-06-01,North,Books,100
-2024-06-01,South,Electronics,400
-2024-06-02,North,Books,200
-2024-06-02,East,Clothing,300
-```
+Save it as `titanic.csv` in your working directory.
 
-### Step 2: Your goals
+---
 
- Load the CSV file
- Filter sales over ₹150
- Group by `region` and `category`
- Calculate total sales per group
- Save the final summary as `sales_summary.parquet`
+### Your Tasks:
 
-You can even schedule this as a daily batch job!
+1. **Load the Dataset**
+   Read the `titanic.csv` file using Polars.
+
+2. **Remove Messy Data**
+   Drop rows with missing values in the columns `Age`, `Fare`, and `Embarked`.
+
+3. **Create a New Column**: `Age_Group`
+
+   * If `Age` < 18 → label as `"Child"`
+   * If `Age` is between 18 and 60 → label as `"Adult"`
+   * If `Age` > 60 → label as `"Senior"`
+
+4. **Filter Outliers**
+   Remove rows where `Fare` is zero or negative.
+
+5. **Sort the Data**
+   Sort the passengers by `Fare` in **descending order** (highest to lowest).
+
+6. **Save the Cleaned Dataset**
+   Write the cleaned and transformed data to a **Parquet file** named `titanic_cleaned.parquet`.
 
 ---
 
