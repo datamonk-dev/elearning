@@ -239,7 +239,7 @@ Polars only needs about **2–4× the size of your dataset in RAM**, while still
 
 ---
 
-## Try This Out! \:test\_tube:
+## Try This Out!
 
 Ready to get hands-on? Let’s explore some easy exercises!
 
