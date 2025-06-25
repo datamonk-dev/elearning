@@ -1,4 +1,5 @@
-# Lakehouse 
+
+-# Lakehouse 
 - database -> data warehouse -> lake house 
 - Why lakehouse is getting popular 
 - pyspark's focus on sql dataframe 
