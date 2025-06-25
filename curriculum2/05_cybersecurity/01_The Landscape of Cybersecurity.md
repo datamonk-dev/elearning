@@ -1,6 +1,5 @@
-```text
-Welcome. The first module of any security program isn't about technology; it's about mindset. Before you write a single line of firewall rules or encrypt a single file, you must understand what you are protecting and why. Failures in security are rarely due to a lack of technology; they are failures of understanding risk and first principles. Here, we establish the foundational mandates that govern every aspect of information security. We will explore these concepts through the lens of "DataMonk", a hypothetical, fast-growing SaaS startup that provides collaboration tools for software developers.
-```
+> Welcome. The first module of any security program isn't about technology; it's about mindset. Before you write a single line of firewall rules or encrypt a single file, you must understand what you are protecting and why. Failures in security are rarely due to a lack of technology; they are failures of understanding risk and first principles. Here, we establish the foundational mandates that govern every aspect of information security. We will explore these concepts through the lens of "DataMonk", a hypothetical, fast-growing SaaS startup that provides collaboration tools for software developers.
+
 
 ## 1. The Core Security Mandates (The CIA Triad)
 Every security control, from a simple password to a complex intrusion detection system, exists to uphold one of three core mandates. This is the CIA Triad: Confidentiality, Integrity, and Availability. For a business like DataMonk, a failure in any one of these three areas is an existential threat.
