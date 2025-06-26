@@ -10,19 +10,19 @@ Don’t worry if things feel a bit advanced here—it’s totally normal. Just l
 
 ## Testing Your FastAPI App with pytest + TestClient
 
-**Testing in software development**
+**Testing in software development:**
 Testing means verifying that your code behaves the way you expect it to. It helps you catch bugs early and ensures your features continue to work as your app grows. Reliable testing gives you the confidence to make changes without breaking things.
 
-**pytest**
+**pytest:**
 pytest is a powerful testing framework for Python that allows you to write simple test functions using plain Python syntax. It automatically discovers test files, runs your tests, and shows results in a clean and readable format. It’s widely used in both small scripts and large applications.
 
-**TestClient**
+**TestClient:**
 TestClient is a FastAPI utility that lets you test your API routes without actually starting the server. It mimics HTTP requests, allowing you to simulate real-world usage scenarios in your tests. This makes it perfect for automated, repeatable tests.
 
-**Real-world analogy**
+**Real-world analogy:**
 If your API were a restaurant, TestClient is like a food critic who tries out the menu behind closed doors before the grand opening.
 
-**Example**
+**Example:**
 Say your app has a home route that returns `{"message": "Hello, world!"}`. You can write a test to check this response:
 
 1. Import `TestClient` from FastAPI
@@ -35,13 +35,13 @@ Then run `pytest` from your terminal to verify that everything works.
 
 ## Managing Environment Variables with .env
 
-**Environment variable**
+**Environment variable:**
 An environment variable is a configurable value stored outside your source code. It allows you to manage secrets or environment-specific settings, like database URLs, without hardcoding them. This makes your code safer and more flexible.
 
-**.env file**
+**.env file:**
 A `.env` file is a simple text file where you store environment variables in key=value pairs. These variables are loaded at runtime, typically using the `python-dotenv` package. Keeping sensitive data in `.env` files helps avoid accidentally leaking them in public code repositories.
 
-**Real-world analogy**
+**Real-world analogy:**
 Think of `.env` like a secret recipe card hidden in your kitchen drawer. Your app can peek at the recipe when needed, but you don’t publish it online.
 
 **How to use it:**
@@ -55,8 +55,7 @@ Think of `.env` like a secret recipe card hidden in your kitchen drawer. Your ap
 
 ##  Deploying to the Cloud (EC2 or Docker)
 
-**Deployment**
-Deployment means hosting your application on a server so others can access it. You’re taking your app from your local machine and making it live on the internet—just like real-world APIs.
+**Deployment** means hosting your application on a server so others can access it. You’re taking your app from your local machine and making it live on the internet—just like real-world APIs.
 
 ---
 ### Option 1: EC2 (with `uv` and FastAPI)
@@ -99,22 +98,33 @@ uvicorn main:app --host 0.0.0.0 --port 8000
 #### 📄 `Dockerfile`
 
 ```Dockerfile
-# Use official Python image
-FROM python:3.11-slim
+# Start from an official Python image
+FROM python:3.12-slim
 
 # Set working directory
 WORKDIR /app
 
-# Copy files
+# Set env vars for uv behavior
+ENV UV_COMPILE_BYTECODE=1
+ENV UV_LINK_MODE=copy
+ENV PATH="/app/.venv/bin:$PATH"
+
+# Install curl and install uv manually
+RUN apt-get update && \
+    apt-get install -y curl && \
+    curl -Ls https://astral.sh/uv/install.sh | bash && \
+    apt-get remove --purge -y curl && \
+    rm -rf /var/lib/apt/lists/*
+
+# Copy project files
 COPY . .
 
-# Install dependencies
-RUN pip install --no-cache-dir fastapi uvicorn
+# Optionally use pyproject.toml + uv.lock (if present)
+RUN --mount=type=cache,target=/root/.cache/uv \
+    uv sync --locked --no-dev || \
+    uv add fastapi uvicorn
 
-# Expose port
-EXPOSE 8000
-
-# Run the app
+# Default command: run the FastAPI app
 CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000"]
 ```
 
@@ -140,7 +150,7 @@ Docker is like putting your app in a **portable suitcase** that has everything i
 
 ## Clean Up: Project Structure & Best Practices
 
-**Cleaning your codebase**
+**Cleaning your codebase:**
 Cleaning means organizing your files and code for readability and maintainability. It ensures your project is easy to understand, debug, and extend. It’s the last polish before sharing your work with the world.
 
 ### Tips
@@ -150,7 +160,7 @@ Cleaning means organizing your files and code for readability and maintainabilit
 - Use a code formatter like `ruff` for consistency
 - Add a clear `README.md` with setup and usage instructions
 
-**Logging over print()**
+**Logging over print():**
 Logging provides structured and flexible ways to monitor your application. You can log information at different levels (info, warning, error) and save logs to files for later analysis. It’s much more powerful than using `print()` for debugging.
 
 ---
