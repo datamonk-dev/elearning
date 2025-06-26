@@ -45,7 +45,7 @@ Think of FastAPI as the Python equivalent of a smart assistant. You give it inst
 
 <br>
 
-##  Installation: FastAPI + Uvicorn
+##  Installation: FastAPI + Uvicorn (Ubuntu with uv)
 
 We’ll install two packages:
 
@@ -55,16 +55,10 @@ We’ll install two packages:
 ### Installation Steps
 
 ```bash
-pip install fastapi uvicorn
+uv venv
+source .venv/bin.activate
+pip install fastapi  uvicorn
 ```
-
-> 💡 Pro tip: Use a [virtual environment](https://www.w3schools.com/python/python_virtualenv.asp) to avoid dependency issues
-
-```bash
-python -m venv venv
-source venv/bin/activate  # On Windows: venv\Scripts\activate
-```
-
 <br>
 
 ## Create Your First API (GET & POST)
@@ -88,7 +82,7 @@ Try visiting: http://localhost:8000/greet?name=Rahul
 It returns:
 
 ```json
-{"message": "Hello, Keshav!"}
+{"message": "Hello, Rahul!"}
 ```
 ### What is a POST Request?
 A POST request is used to send data to the server (usually to create something new).
@@ -309,7 +303,40 @@ Pydantic is a Python library that helps you define and validate data using Pytho
 And the best part? FastAPI is built to work seamlessly with it.
 Think of Pydantic as a super-smart gatekeeper for your API—only allowing clean, valid data through.
 
-### How Pydantic Works in FastAPI
+## Pydantic vs Dataclasses
+
+### pydantic
+
+```python
+from pydantic import BaseModel, Field
+
+class User(BaseModel):
+    id: int
+    name: str = Field(min_length=3)
+    age: int
+
+user = User(id="1", name="Alice", age="30")
+print(user)
+```
+✔️ Automatically parses strings to correct types and validates fields.
+
+### Dataclasses
+
+```python
+from dataclasses import dataclass
+
+@dataclass
+class User:
+    id: int
+    name: str
+    age: int
+
+user = User(id="1", name="Alice", age="30")  # ❌ TypeError in strict use
+```
+❌ No parsing or validation — types are not enforced at runtime.
+
+
+## How Pydantic Works in FastAPI
 Let’s say you’re creating a /register route that accepts JSON data like:
 
 ```python
