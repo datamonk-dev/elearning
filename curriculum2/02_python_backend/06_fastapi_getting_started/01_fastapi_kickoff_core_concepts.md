@@ -55,9 +55,10 @@ We’ll install two packages:
 ### Installation Steps
 
 ```bash
+curl -Ls https://astral.sh/uv/install.sh | sh
 uv venv
 source .venv/bin.activate
-pip install fastapi  uvicorn
+uv add fastapi uvicorn
 ```
 <br>
 

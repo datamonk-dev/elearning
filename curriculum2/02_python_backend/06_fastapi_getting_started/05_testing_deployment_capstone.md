@@ -71,19 +71,18 @@ ssh ubuntu@<your-ec2-ip>
 
 # 2. Install system dependencies
 sudo apt update
-sudo apt install python3-pip python3-venv git -y
+curl -Ls https://astral.sh/uv/install.sh | sh
 
 # 3. Clone your FastAPI app
 git clone https://github.com/yourusername/your-fastapi-app.git
 cd your-fastapi-app
 
 # 4. Use uv to manage virtual environment
-pip install uv
 uv venv
 source .venv/bin/activate
 
 # 5. Install FastAPI + Uvicorn
-pip install fastapi uvicorn
+uv add fastapi uvicorn
 
 # 6. Run your app
 uvicorn main:app --host 0.0.0.0 --port 8000
