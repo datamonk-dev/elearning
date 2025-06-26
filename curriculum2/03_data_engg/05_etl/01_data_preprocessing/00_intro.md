@@ -96,4 +96,12 @@ Want to go deeper?
 [Pandas Official Docs](https://pandas.pydata.org/docs/)
 [Polars Quick Start](https://pola-rs.github.io/polars/py-polars/html/reference/expressions.html)
 
+* **Apache Spark Tutorial (Tutorialspoint)** – learn big data basics ([youtube.com][8], [docs.dagster.io][9], [spark.apache.org][10], [docs.dagster.io][7], [tutorialspoint.com][11])
+* **Spark quick-start guide** – start coding ETL in Spark ([spark.apache.org][10])
+
+[7]: https://docs.dagster.io/etl-pipeline-tutorial/?utm_source=chatgpt.com "Build an ETL Pipeline - Dagster Docs"
+[8]: https://www.youtube.com/playlist?list=PLwFJcsJ61oujAqYpMp1kdUBcPG0sE0QMT&utm_source=chatgpt.com "Apache Airflow Tutorial for Beginners - YouTube"
+[9]: https://docs.dagster.io/guides/labs/components/components-etl-pipeline-tutorial?utm_source=chatgpt.com "Components ETL pipeline tutorial - Dagster Docs"
+[10]: https://spark.apache.org/docs/latest/quick-start.html?utm_source=chatgpt.com "Quick Start - Spark 4.0.0 Documentation - Apache Spark"
+[11]: https://www.tutorialspoint.com/apache_spark/index.htm?utm_source=chatgpt.com "Apache Spark Tutorial - Tutorialspoint"
 ---

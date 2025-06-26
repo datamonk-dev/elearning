@@ -49,12 +49,12 @@ What they all have in common? Turning chaotic, raw records into usable informati
 
 Here’s a peek at tools you’ll likely encounter in ETL pipelines:
 
-| Stage             | Beginner-Friendly                     | Industry-Standard Tools          |
-| ----------------- | ------------------------------------- | -------------------------------- |
-| **Extract**       | Python (`requests`, CSV)              | —                                |
-| **Transform**     | Python (`pandas`, loops), SQL, SQLite | Apache Spark, dbt                |
-| **Load**          | SQLite, matplotlib                    | PostgreSQL, Redshift             |
-| **Orchestration** | —                                     | Apache Airflow, Dagster, Prefect |
+| Stage             | Beginner-Friendly                     | Industry-Standard Tools                    |
+| ----------------- | ------------------------------------- | -------------------------------------------|
+| **Extract**       | Python (`requests`, CSV)              | Kafka, CDC                                 |
+| **Transform**     | Python (`pandas`, loops), SQL, SQLite | Apache Spark, dbt                          |
+| **Load**          | SQLite, matplotlib                    | PostgreSQL, lakehouse(databricks,snowflake)|
+| **Orchestration** | Evergreen Python                      | Apache Airflow, Dagster, Prefect           |
 
 We gonna cover the industry standard tools too, but before the it is important to taste how ETL actually flows.
 
@@ -102,30 +102,4 @@ So now we have built a fully functioning ETL pipeline—**with real data**, runn
 
 ---
 
-## 7. Further Reading & Resources
-
-Explore these resources as you grow your ETL knowledge:
-
-* **Apache Spark Tutorial (Tutorialspoint)** – learn big data basics ([youtube.com][8], [docs.dagster.io][9], [spark.apache.org][10], [docs.dagster.io][7], [tutorialspoint.com][11])
-* **Spark quick-start guide** – start coding ETL in Spark ([spark.apache.org][10])
-* **Airflow 101 tutorial** – my first workflow in Airflow ([airflow.apache.org][12])
-* **Airflow via DataCamp** – understand real-world use cases ([datacamp.com][13])
-* **Dagster ETL tutorial** – create and manage ETL pipelines ([docs.dagster.io][7])
-
-Each of these will complement your foundation with more advanced, scalable tooling.
-
----
-
 [1]: https://dagster.io/glossary/etl-extract-transform-load?utm_source=chatgpt.com "What Is ETL - Dagster"
-[2]: https://en.wikipedia.org/wiki/Apache_Spark?utm_source=chatgpt.com "Apache Spark"
-[3]: https://www.reddit.com/r/SQL/comments/sxofy6/apache_airflow_tutorial_series_for_beginners/?utm_source=chatgpt.com "Apache Airflow Tutorial Series for Beginners : r/SQL - Reddit"
-[4]: https://hevodata.com/learn/create-an-apache-spark-etl/?utm_source=chatgpt.com "2 Easy Methods to Create an Apache Spark ETL - Hevo Data"
-[5]: https://en.wikipedia.org/wiki/Apache_Airflow?utm_source=chatgpt.com "Apache Airflow"
-[6]: https://airflow.apache.org/docs/apache-airflow/stable/tutorial/fundamentals.html?utm_source=chatgpt.com "Airflow 101: Building Your First Workflow"
-[7]: https://docs.dagster.io/etl-pipeline-tutorial/?utm_source=chatgpt.com "Build an ETL Pipeline - Dagster Docs"
-[8]: https://www.youtube.com/playlist?list=PLwFJcsJ61oujAqYpMp1kdUBcPG0sE0QMT&utm_source=chatgpt.com "Apache Airflow Tutorial for Beginners - YouTube"
-[9]: https://docs.dagster.io/guides/labs/components/components-etl-pipeline-tutorial?utm_source=chatgpt.com "Components ETL pipeline tutorial - Dagster Docs"
-[10]: https://spark.apache.org/docs/latest/quick-start.html?utm_source=chatgpt.com "Quick Start - Spark 4.0.0 Documentation - Apache Spark"
-[11]: https://www.tutorialspoint.com/apache_spark/index.htm?utm_source=chatgpt.com "Apache Spark Tutorial - Tutorialspoint"
-[12]: https://airflow.apache.org/docs/apache-airflow/stable/tutorial/index.html?utm_source=chatgpt.com "Tutorials — Airflow 3.0.2 Documentation"
-[13]: https://www.datacamp.com/tutorial/getting-started-with-apache-airflow?utm_source=chatgpt.com "Getting Started with Apache Airflow - DataCamp"
