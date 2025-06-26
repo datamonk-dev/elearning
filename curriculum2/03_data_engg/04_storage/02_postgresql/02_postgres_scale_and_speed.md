@@ -1,4 +1,4 @@
-# Chapter 2: Scaling the Investigation – Enter PostgreSQL
+# Scaling the Investigation – Enter PostgreSQL
 
 The SQLite case gave you clues: growing data, slowing performance, and more questions than answers. It wasn't failure—it was friction. Now, it's time to bring in a more capable investigator.
 
@@ -31,23 +31,24 @@ You'll notice the import might still take time—it's a large file. But PostgreS
 ### Step 2: Run the Same Queries – Observe the Difference
 
 ```sql
-SELECT country, COUNT(*) 
-FROM people 
-GROUP BY country 
+SELECT country, COUNT(*)
+FROM people
+GROUP BY country
 ORDER BY COUNT(*) DESC;
 ```
+*Let me know when you're ready for **Chapter 3: Enter DuckDB – The Lightning-Fast Analyst***
 
 ```sql
-SELECT gender, AVG(age) 
-FROM people 
+SELECT gender, AVG(age)
+FROM people
 GROUP BY gender;
 ```
 
 ```sql
-SELECT job_title, COUNT(*) 
-FROM people 
-GROUP BY job_title 
-ORDER BY COUNT(*) DESC 
+SELECT job_title, COUNT(*)
+FROM people
+GROUP BY job_title
+ORDER BY COUNT(*) DESC
 LIMIT 10;
 ```
 
@@ -67,8 +68,8 @@ CREATE INDEX idx_job_title ON people(job_title);
 Now re-run this:
 
 ```sql
-SELECT country, COUNT(*) 
-FROM people 
+SELECT country, COUNT(*)
+FROM people
 WHERE country = 'United States'
 GROUP BY country;
 ```
@@ -76,8 +77,8 @@ GROUP BY country;
 Or:
 
 ```sql
-SELECT job_title, COUNT(*) 
-FROM people 
+SELECT job_title, COUNT(*)
+FROM people
 WHERE job_title = 'Software Engineer'
 GROUP BY job_title;
 ```
@@ -150,5 +151,3 @@ What if you didn't want to manage infrastructure? What if you had billions of ro
 That's where our next stop begins.
 
 ---
-
-*Let me know when you're ready for **Chapter 3: Enter DuckDB – The Lightning-Fast Analyst***
