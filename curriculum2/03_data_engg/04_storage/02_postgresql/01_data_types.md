@@ -1,7 +1,7 @@
 
 ---
 
-# 🔍 Going Beyond Basics: Advanced PostgreSQL Features & Extensions
+# Going Beyond Basics: Advanced PostgreSQL Features & Extensions
 
 You know your way around tables, joins, and WHERE clauses. That’s a great start!
 
