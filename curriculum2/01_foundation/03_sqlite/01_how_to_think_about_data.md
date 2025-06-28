@@ -5,7 +5,7 @@ Before we dive into the nitty-gritty of SQL commands, We want you to take a step
 So, let's start with a problem you’ll all face: **bugs**. You write code, you create bugs. It’s the circle of life. Now, how do you keep track of them?
 * * *
 
-#### **The "Everything in One Big File" Problem**
+#### **The "Everything in One Big Table" Problem**
 
 Let's imagine you decide to build our bug tracker using a simple spreadsheet. You create columns: `BugDescription`, `Status`, `Priority`, `AssignedTo`, and `ProgrammerEmail`.
 
