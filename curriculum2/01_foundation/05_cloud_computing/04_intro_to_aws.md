@@ -77,6 +77,49 @@ AWS operates a global infrastructure that’s designed for high availability, fa
 
 ---
 
+## Setting Up AWS CLI — Your Gateway to the Cloud
+
+Before you start typing magical `aws s3` commands, you need to set up the AWS CLI (Command Line Interface). Think of it like giving your terminal a passport to access your AWS account.
+
+### Step 1: Install the CLI
+
+Follow the guide for installation:
+🔗 [https://www.geeksforgeeks.org/devops/how-to-install-aws-cli-on-ubuntu/](https://www.geeksforgeeks.org/devops/how-to-install-aws-cli-on-ubuntu/)
+
+
+### Configure with Your AWS Credentials
+
+Once installed, run:
+
+```bash
+aws configure
+```
+
+You’ll be asked for 4 things:
+
+1. **AWS Access Key ID**
+2. **AWS Secret Access Key**
+3. **Default region name** (e.g., `us-east-1`, `ap-south-1`, etc.)
+4. **Default output format** (you can just hit Enter for `json`)
+
+You can get your **Access Key** and **Secret Key** from the AWS Console:
+
+> AWS Console → IAM → Users → Your Username → Security Credentials → Create Access Key
+
+ **Important**: Treat your keys like passwords. Never upload them to GitHub or share them.
+
+### Test If It’s Working
+
+Try:
+
+```bash
+aws s3 ls
+```
+
+If your configuration is correct, you’ll either see your buckets (if any) or an empty list.
+
+---
+
 ## Content Delivery Network (CDN)
 
 * **Amazon CloudFront**: A global content delivery network that caches content at edge locations, reducing latency for users across the world.
