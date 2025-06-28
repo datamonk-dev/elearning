@@ -13,9 +13,6 @@ If you don’t have `uv` installed yet, here’s how:
 # macOS and Linux
 curl -LsSf https://astral.sh/uv/install.sh | sh
 
-# Windows (PowerShell)
-powershell -c "irm https://astral.sh/uv/install.sh | iex"
-```
 
 ### Creating Your First Django Project
 
