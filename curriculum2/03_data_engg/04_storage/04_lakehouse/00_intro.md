@@ -76,16 +76,3 @@ That’s the magic combo.
 
 ---
 
-## Try This Out!:
-
-Here are a few small exercises to get you thinking and applying what you just learned:
-
-1. **In your own words**, explain the difference between a data warehouse and a data lake. Imagine explaining it to a friend who’s not technical.
-2. **Research and write down** two real-life companies that use Delta Lake
-   Hint: [Delta Lake Case Studies](https://delta.io/customers/)
-3. **Open your S3 bucket (or just a folder on your computer)** and imagine storing data from 10 different sources. What problems might you run into if you don’t have rules?
-4. **Sketch (on paper or a whiteboard)** a simple Lakehouse architecture with a table for sales data.
-5. **Optional:** Read the Databricks documentation to understand how Delta Lake works under the hood
-   [Delta Lake Overview](https://docs.databricks.com/en/delta/index.html)
-
----
