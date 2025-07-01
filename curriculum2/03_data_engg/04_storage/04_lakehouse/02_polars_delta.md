@@ -28,10 +28,8 @@ This hands-on project similar to what we have done  walks you through:
 Install these packages first:
 
 ```bash
-pip install polars pandas deltalake
+pip install polars deltalake
 ```
-
-> Note: Delta Lake write support requires Pandas, but Polars is used for everything else.
 
 ---
 
@@ -104,11 +102,9 @@ Now convert to Pandas just for the write:
 ```python
 from deltalake.writer import write_deltalake
 
-df_daily_pd = df_daily.to_pandas()
-
 write_deltalake(
     "/tmp/delta_weather_daily",
-    df_daily_pd
+    df_daily
 )
 ```
 
@@ -121,9 +117,8 @@ write_deltalake(
 Let’s simulate new daily records:
 
 ```python
-import pandas as pd
 
-df_new = pd.DataFrame({
+df_new = pl.DataFrame({
     "location_name": ["Mumbai"],
     "day": ["2025-05-18"],
     "avg_temp": [33.1],
