@@ -1,0 +1,157 @@
+
+---
+
+##  Weather Data Pipeline with Dagster
+
+###  Project Structure Overview
+
+**This is just the Rough idea structure. You are free to explore the documentation and build the better one**
+
+```
+weather_project/
+├── data.db                            # SQLite database (your weather data lives here)
+├── weather_data.db                    # Possibly another DB (used elsewhere or experimental)
+├── pyproject.toml                     # Python package and dependency config
+├── uv.lock                            # Locked dependencies (used by UV or PDM)
+├── src/
+│   └── dagster_quickstart/
+│       ├── assets.py                  # All Dagster assets defined here -- THE BRAHMASTRA
+│       ├── definitions.py             # Dagster Definitions object for loading assets
+│       ├── defs/                      # Placeholder for future repo/config structure
+│       │   └── __init__.py
+│       ├── utils/                     # Custom utility or the resources for your project
+│       │   ├── tables.py
+│       │   ├── weather_utils.py
+│       │   ├── daily_weather.py
+│       │   ├── global_weather.py
+│       │   └── hourly_weather.py
+│       └── __init__.py
+└── tests/
+    └── __init__.py                    # Test scaffolding
+```
+
+> **Do not forget adding the API key into .env file**
+---
+
+### 1. Asset-Centric Design in Dagster
+
+This project uses Dagster’s **software-defined assets** model, which means:
+
+* Each function annotated with `@asset` represents a **data transformation step**.
+* The dependencies between steps are defined using the `deps` argument.
+* You can track each asset's metadata, lineage, logs, and materialization history.
+
+> [Read More about asset-centric approach](https://docs.dagster.io/guides/build/assets/defining-assets)
+
+---
+
+### 2. Breakdown of Assets
+
+#### `setup_database`
+
+```python
+@asset(...)
+def setup_database():
+    create_table()
+```
+* This is the first asset so it do not depends on any other asset.
+* Initializes the necessary database tables (`weather`, `daily_weather`, `global_weather`) using SQLite.
+* Runs first, as all other assets depend on the DB structure.
+
+---
+
+#### `fetch_weather`
+
+```python
+@asset(deps=[setup_database])
+def fetch_weather():
+    weather_data = fetch_and_store_weather(city, date)
+    return MaterializeResult(...)
+```
+
+[Read about 'deps' used above](https://docs.dagster.io/guides/build/assets/defining-assets-with-asset-dependencies)
+
+* Depends on setup_database.
+* Fetches **hourly weather data** for a specific `city` and `date` using an API.
+* Stores the results into the `weather` table.
+* Metadata like number of rows fetched is returned for Dagster UI visibility.
+
+> **NOTE**: You have to return the MaterializeResult in all the assets which is the metadata. You can read more about this from [here](https://docs.dagster.io/api/dagster/assets#dagster.MaterializeResult)
+
+---
+
+#### `fetch_daily_weather`
+
+```python
+@asset(deps=[fetch_weather])
+def fetch_daily_weather():
+    weather_data = fetch_day_average(city)
+    ...
+```
+
+* Depends on fetch_weather.
+* Returns a markdown preview table as asset metadata.
+* Aggregates hourly data into **daily averages** and stores them in the `daily_weather` table.
+* Returns a pretty markdown preview of the inserted row using a Pandas DataFrame.
+
+---
+
+####  `global_weather`
+
+```python
+@asset(deps=[fetch_daily_weather])
+def global_weather():
+    fetch_global_average(city.title())
+```
+
+* Depends on fetch_daily_weather.
+* Computes a global weather summary across all cities from the daily_weather table.
+* Aggregates daily data across multiple cities into a **global weather summary**, stored in `global_weather`.
+
+---
+
+### 3. The `definitions.py` File
+
+This tells Dagster which assets to load:
+
+Read more about [Definitions](https://docs.dagster.io/api/dagster/definitions)
+
+```python
+from dagster import Definitions, load_assets_from_modules
+from . import assets
+
+all_assets = load_assets_from_modules([assets])
+
+defs = Definitions(assets=all_assets)
+```
+
+No boilerplate or decorators needed here — just load and register.
+
+---
+
+### 4. Utils Directory
+
+This is where the heavy lifting happens:
+
+* `weather_utils.py`: fetches raw weather data
+* `daily_weather.py`: aggregates hourly → daily
+* `global_weather.py`: aggregates daily → global
+* `tables.py`: initializes the database schema
+* `hourly_weather.py`: likely handles row-wise inserts
+
+You’ve smartly separated logic from Dagster assets — this makes your pipeline clean and testable.
+
+---
+
+### 5. Why Dagster?
+
+Compared to raw Airflow or manual scripts:
+
+* **Asset Lineage:** You get a full graph of how data flows from API → DB.
+* **Materialization:** Every step’s result is tracked.
+* **UI Visibility:** You can view dataset previews, logs, and status from the web interface.
+* **Modular and Testable:** You’ve separated logic (`utils/`) from orchestration (`assets.py`).
+
+---
+
+

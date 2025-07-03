@@ -148,7 +148,7 @@ You’ll usually find a great working example!
 
 ---
 
-##  Try This Out! \:test\_tube:
+##  Try This Out!:
 
 Let’s get you practicing! Try these beginner-friendly tasks to build your skills:
 
