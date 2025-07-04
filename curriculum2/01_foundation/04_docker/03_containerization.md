@@ -1,7 +1,7 @@
 
 ---
 
-## 🐳 How Does Docker *Actually* Work?
+### How Does Docker Work?
 
 So you’ve heard all the hype about Docker — and maybe even used it to spin up an app — but now you’re wondering:
 **“Wait… how does it *really* work under the hood?”**
@@ -12,11 +12,11 @@ Let’s gently lift the hood and peek inside…
 
 ---
 
-### Docker’s Architecture: A Quick Look
+### Docker’s Architecture
 
 When you use Docker, two main parts are talking to each other:
 
-*  **Docker CLI**: What *you* use in your terminal (like `docker run`, `docker build`)
+*  **Docker CLI**: What *you* use in your terminal (like docker run, docker build)
 *  **Docker Daemon**: A background service that actually does the work — building images, starting containers, managing resources.
 
 Think of it like ordering food on a delivery app:
@@ -26,7 +26,7 @@ You (CLI) place the order, and the kitchen (Daemon) cooks and delivers it.
 
 ---
 
-### Images vs Containers — What’s the Difference?
+### Images vs Containers
 
 This one confuses *a lot* of folks in the beginning (you’re not alone!).
 
@@ -41,19 +41,19 @@ You can run many containers from the same image, just like you can cook multiple
 
 ---
 
-## How Docker Builds Its Magic: The 4 Big Pieces
+### How Docker Builds Its Magic:
 
 Now let’s explore the four Linux features Docker uses to make containers work:
 
 ---
 
-### 1. **Namespaces** – Your Code’s Private Universe
+###  Namespaces
 
 Namespaces are a Linux feature that lets Docker give each container its **own little world**.
 
-* Its own processes (`pid` namespace)
-* Its own network (`net` namespace)
-* Its own filesystem (`mnt` namespace)
+* Its own processes (pid namespace)
+* Its own network (net namespace)
+* Its own filesystem (mnt namespace)
 * Even its own hostname!
 
 Imagine you live in an apartment building. You can’t see what’s happening in your neighbor’s unit — you’ve got your **own space**. That’s exactly what namespaces do for containers.
@@ -62,7 +62,7 @@ Imagine you live in an apartment building. You can’t see what’s happening in
 
 ---
 
-### 2. **Control Groups (cgroups)** – Keeping Containers in Check
+### Control Groups (cgroups)
 
 Cgroups are like the **resource managers** of the container world.
 
@@ -74,7 +74,7 @@ This keeps your system stable and fair — especially when running multiple cont
 
 ---
 
-### 3. **Union File Systems (UFS)** – Layer Cake of Files
+### Union File Systems (UFS)
 
 Here’s where it gets tasty — Docker images are built in **layers**, like a cake.
 
@@ -82,7 +82,7 @@ Here’s where it gets tasty — Docker images are built in **layers**, like a c
 * Another layer installs Python.
 * Another adds your app files.
 
-Union File Systems (like OverlayFS or AUFS) allow Docker to **stack these layers together** while keeping them separate under the hood. That means:
+Union File Systems (like OverlayFS or AUFS) allow Docker to stack these layers together while keeping them separate under the hood. That means:
 
 * Faster builds (because unchanged layers are reused)
 * Smaller image sizes
@@ -94,9 +94,9 @@ It’s super efficient — and deliciously clever.
 
 ---
 
-### 4. Container Runtime — The Actual Runner
+### Container Runtime
 
-When it’s time to launch your container, Docker hands things over to a **container runtime** like `runc` or `containerd`.
+When it’s time to launch your container, Docker hands things over to a **container runtime** like runc or containerd.
 
 This is the part that:
 
@@ -120,7 +120,7 @@ This is super useful in multi-service setups (like a web server + database). Don
 
 ---
 
-### Volumes — Saving Your Work
+### Volumes
 
 By default, anything stored inside a container disappears when it stops.
 
@@ -138,7 +138,7 @@ It’s like a reliable backpack your container carries with it.
 
 ### So in Simple Terms…
 
-Here’s how it all comes together when you run `docker run`:
+Here’s how it all comes together when you run docker run:
 
 1. Docker builds a container image from layers using a Union File System.
 2. It uses **namespaces** to isolate the environment.
@@ -148,7 +148,7 @@ Here’s how it all comes together when you run `docker run`:
 
 ---
 
-### You Don’t Need to Master This Immediately
+**You Don’t Need to Master This Immediately**
 
 Look, this is deeper-level stuff. If it feels like you’re swimming in new terms, **that’s okay**. Let it wash over you for now — the more you build with Docker, the more these things will *click*.
 

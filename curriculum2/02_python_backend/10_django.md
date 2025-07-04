@@ -1,7 +1,7 @@
 
-# Getting Started with Django: Your First Web App Journey
+### Getting Started with Django: Your First Web App Journey
 
-## Setting Up Django with `uv` (The Modern Way!)
+**Setting Up Django with `uv` (The Modern Way!)**
 
 Let’s talk about `uv` for a second. If you’ve used `pip` before, think of `uv` as pip’s faster, cooler cousin. It’s like upgrading from a bicycle to a motorcycle—same destination, way faster!
 
@@ -60,7 +60,7 @@ Think of it like organizing your workspace: clear labels, tidy compartments!
 
 ---
 
-## Running the Server for the First Time
+### Running the Server for the First Time
 
 Let’s make sure everything works:
 
@@ -72,11 +72,11 @@ uv run python manage.py migrate
 uv run python manage.py runserver
 ```
 
-Open your browser to `http://127.0.0.1:8000` and you should see Django’s “Congratulations!” page. 
+Open your browser to `http://127.0.0.1:8000` and you should see Django’s “Congratulations!” page.
 
 ---
 
-## Django’s Admin Panel — Built-In CMS
+### Django’s Admin Panel — Built-In CMS
 
 This is where Django *really* flexes. Its admin panel is like having a full content management system (CMS) included by default.
 
@@ -156,7 +156,7 @@ You can:
 
 ---
 
-## Django vs FastAPI 
+### Django vs FastAPI
 
 You’ve just built something awesome with Django. Now let’s take a step back and compare it with FastAPI, another modern Python web framework.
 
@@ -180,11 +180,11 @@ Think about:
 4. When might *you* use one over the other?
 ---
 
-## Try This Out!
+### Try This Out!
 
 Let’s cement what you’ve learned with some fun challenges:
 
-### 1. Customize Your Admin Interface
+ **1. Customize Your Admin Interface**
 
 **Goal**: Improve admin usability
 **Do**:
@@ -192,7 +192,7 @@ Let’s cement what you’ve learned with some fun challenges:
 * Add `date_hierarchy`, `readonly_fields`, and `list_editable`
 * Add a custom action like “Mark as Published”
 
-### 2. Create a `Category` Model
+**2. Create a `Category` Model**
 
 **Goal**: Practice model relationships
 **Do**:
@@ -201,7 +201,7 @@ Let’s cement what you’ve learned with some fun challenges:
 * Add it as a foreign key to `BlogPost`
 * Register it in admin and use categories in your posts
 
-### 3. Add a Blog View and Template
+**3. Add a Blog View and Template**
 
 **Goal**: Render data on a web page
 **Do**:
@@ -210,7 +210,7 @@ Let’s cement what you’ve learned with some fun challenges:
 * Add a route in `urls.py`
 * Create a basic HTML template to display posts
 
-### 4. Benchmark `uv` vs `pip`
+**4. Benchmark `uv` vs `pip`**
 
 **Goal**: Understand performance
 **Do**:
@@ -219,7 +219,7 @@ Let’s cement what you’ve learned with some fun challenges:
 * Then compare with `pip install django`
 * Try larger packages like `pandas` and compare
 
-### 5. Recreate a Feature in FastAPI
+**5. Recreate a Feature in FastAPI**
 
 **Goal**: Understand framework trade-offs
 **Do**:
@@ -230,7 +230,7 @@ Let’s cement what you’ve learned with some fun challenges:
 
 ---
 
-## Final Words
+### Final Words
 
 You’ve just unlocked the door to the Django world. Keep going! The more you build, the more it’ll all click.
 

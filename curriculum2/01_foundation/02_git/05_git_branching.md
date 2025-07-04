@@ -1,14 +1,15 @@
 
 ---
 
-# Git Branching  Your Personal Time Machine for Code Experiments
+### Git Branching
+Your Personal Time Machine for Code Experiments
 
 Working on your portfolio? Midway through polishing your homepage, you decide to add a dark mode. But you don't want to mess up what’s already working.
 
 This is where Git branches come in — isolated lines of development that let you build, test, break, and refine — without impacting your main work.
 ---
 
-## What Happens When You Create a Branch?
+### Creating a branch?
 
 Let’s say you’ve been working on your `main` branch and everything’s going well.
 You now want to add a new feature like a "Contact Me" form.
@@ -39,11 +40,12 @@ Now you’re in your own little sandbox  totally safe to experiment without affe
 
 ---
 
-## `git merge`  Combine the Best of Both Worlds
+### git merge
+Combine the Best of Both Worlds
 
 Once you’ve finished building and testing your contact form, it’s time to bring it back into your main site.
 
-First, go back to `main`:
+First, go back to main:
 
 ```bash
 git checkout main
@@ -64,9 +66,9 @@ If there are conflicts, Git will pause and let you resolve them manually. You ch
 ---
 
 
-## Renaming a Branch And Give It a Better Name Later
+### Renaming a Branch
 
-Maybe you started a branch called `fix-stuff` and later realized it’s actually adding a feature. You can rename it easily:
+Maybe you started a branch called fix-stuff and later realized it’s actually adding a feature. You can rename it easily:
 
 ```bash
 git branch -m better-name
@@ -82,7 +84,7 @@ No harm, no restart needed  you’re just giving your timeline a clearer label.
 
 ---
 
-## Deleting a Branch Then Clean Up When You’re Done
+### Deleting a Branch
 
 Once your branch is merged and you don’t need it anymore:
 
@@ -102,7 +104,7 @@ This helps you keep your repo clean and avoid cluttered timelines.
 
 ---
 
-## Why Branching is Cheap (in Storage and Time)
+### Why Branching is Cheap
 
 In other tools, branching can be heavy  duplicating folders or creating new project files. Not in Git.
 
@@ -114,15 +116,15 @@ Git branches are just **pointers** to commits. That means:
 
 This is why Git encourages branching. You can make a new branch for:
 
-* Every new feature (`dark-mode`)
-* Every bug fix (`fix-button-color`)
-* Every wild idea (`wild-gradient-animation-test`)
+* Every new feature (dark-mode)
+* Every bug fix (fix-button-color)
+* Every wild idea (wild-gradient-animation-test)
 
 Try it out, commit what works, throw away what doesn’t. Your main project stays safe.
 
 ---
 
-# Wrap-Up
+### Wrap-Up
 
 Branching is one of Git’s most powerful features  and one of the easiest to use once you understand it.
 
@@ -139,7 +141,7 @@ Ready to learn about **pull requests**, **rebasing**, or **working with remote b
 
 ---
 
-## Try This
+### Try This
 
 > Create a new Git branch called experiment-layout.
 

@@ -1,12 +1,12 @@
 
-# Database Integration
+### Database Integration
 So far, you’ve been working with in-memory data—great for learning, but not ideal when you want your app to remember things long-term.
 
 Now it’s time to give your app a memory of its own by connecting it to a real database like SQLite or PostgreSQL. This is a big step toward building real-world apps—don’t worry, we’ll break it down and walk through it together.
 
 > *Let’s turn your simple FastAPI app into something more powerful*
 
-## Why Does Your App Need a Database?
+### Why Does Your App Need a Database?
 Think of it this way:
 Using in-memory storage is like writing notes on a whiteboard—helpful for now, but everything’s gone once the app stops running.
 
@@ -22,8 +22,8 @@ A database makes all that possible.
 >*Also checkout [FastAPI Docs](https://fastapi.tiangolo.com/tutorial/sql-databases/) if you want to know more about databases in FastAPI.*
 
 
-## Choosing the Right Tools
-### Database: SQLite or PostgreSQL
+### Choosing the Right Tools
+**Database: SQLite or PostgreSQL**
 - [**SQLite**](https://www.sqlite.org/docs.html) is a lightweight, file-based relational database system that doesn’t require a separate server to run. It stores all your data in a single .db file, making it perfect for small apps, testing, or learning SQL. Since it comes built into Python, it’s easy to use right out of the box. While it’s not ideal for large-scale apps, it's great for prototypes, local tools, and getting started with databases.
 
 - [**PostgreSQL**](https://www.postgresql.org/docs/) is a powerful, open-source relational database system known for its reliability, speed, and feature-rich support for complex queries and data types. Unlike SQLite, it runs as a separate server and can handle large-scale applications with many users. It supports advanced features like JSON storage, indexing, and transactions. PostgreSQL is widely used in production environments by companies big and small.
@@ -120,7 +120,7 @@ That’s Dependency Injection! FastAPI takes care of creating and cleaning up th
 
 <br>
 
-## Refactoring Your In-Memory App
+### Refactoring Your In-Memory App
 Now that you’ve seen how database models and sessions work, go back to your old in-memory app and refactor it to use SQLModel and SQLite.
 
 Replace:
@@ -133,7 +133,7 @@ This step transforms your app from a demo to a mini real-world product.
 
 <br>
 
-## Mini Task: Convert Your App to Use a Real Database
+### Mini Task: Convert Your App to Use a Real Database
 Take your existing Blog or To-Do app and:
 
 1. Replace the data structures with SQLModel models.
@@ -146,7 +146,7 @@ This is a major upgrade. Bragging rights unlocked.
 
 <br>
 
-## Conclusion: You’re Building Real Apps Now
+### Conclusion: You’re Building Real Apps Now
 Congrats! You’ve just connected your app to a real SQL database and used a modern Python ORM.
 
 This is a skill every serious developer needs—and now, it’s yours.

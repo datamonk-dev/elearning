@@ -1,4 +1,4 @@
-# Leveling Up Your Python: Techniques, Exercises & Real-World Use
+### Leveling Up Your Python: Techniques, Exercises & Real-World Use
 So you've got the Python basics down — maybe a few print() statements here and there, a couple of loops, and some if-else logic? That's awesome!
 
 Now you’re ready to level up and start building things like a real software engineer.
@@ -7,8 +7,8 @@ But wait! Before you run off to build the next big app, let’s talk about how y
 
 Don't worry — we'll walk through it step by step, like learning how to ride a bike (with training wheels, at first!).
 
-## Useful Techniques (You’ll Use These A Lot!)
-### [Decorators](https://www.programiz.com/python-programming/decorator)
+### Useful Techniques (You’ll Use These A Lot!)
+[Decorators](https://www.programiz.com/python-programming/decorator)
 Ever wanted to wrap a function with extra behavior without touching its code? That’s what decorators do!
 Use cases: logging, timing, caching, access control.
 
@@ -30,7 +30,7 @@ def say_hello():
 say_hello()
 ```
 
-### [Designing Classes](https://www.programiz.com/python-programming/decorator)
+[Designing Classes](https://www.programiz.com/python-programming/decorator)
 Classes are like blueprints. You can create objects (real things!) based on them.
 Use cases: Bank accounts, users, orders — anything that has behavior and data.
 
@@ -49,7 +49,7 @@ my_dog = Dog("Buddy")
 
 my_dog.bark()
 ```
-### [Dunder Methods (a.k.a. Magic Methods)](https://www.geeksforgeeks.org/dunder-magic-methods-python/)
+[Dunder Methods (a.k.a. Magic Methods)](https://www.geeksforgeeks.org/dunder-magic-methods-python/)
 These are methods with double underscores like __init__, __str__, __add__.
 
 They help Python classes behave like built-ins.
@@ -58,14 +58,13 @@ Example: Want Vector(1,2) + Vector(3,4) to work? Use __add__.
 
 Don’t be scared — the name just sounds spooky. Once you try them, they’re actually super friendly.
 
-### [Object-Oriented Programming (OOP)](https://www.geeksforgeeks.org/python-oops-concepts/)
+[Object-Oriented Programming (OOP)](https://www.geeksforgeeks.org/python-oops-concepts/)
 This is where Python really starts feeling powerful. You create objects that represent real things and have their own data and behavior.
 
 Use cases: Any non-trivial app — games, web apps, banking systems — all rely on this.
 
 Bonus: It makes your code cleaner, more modular, and easier to debug!
-
-### [Design Patterns](https://www.geeksforgeeks.org/python-design-patterns/)
+[Design Patterns](https://www.geeksforgeeks.org/python-design-patterns/)
 Design patterns are like battle-tested solutions to common software problems. They help you write better, scalable, and maintainable code.
 
 #### MVC (Model-View-Controller)
@@ -184,7 +183,7 @@ Don’t worry if the names sound a bit abstract now — they’ll make more sens
 
 <br>
 
-### [Metaprogramming](https://dev.to/karishmashukla/a-practical-guide-to-metaprogramming-in-python-691)
+ [Metaprogramming](https://dev.to/karishmashukla/a-practical-guide-to-metaprogramming-in-python-691)
 This is Python's mind-bending ability to modify itself at runtime — writing code that manipulates other code.
 
 It sounds complex, but even @decorators are metaprogramming!
@@ -193,7 +192,7 @@ Use cases: ORM systems, frameworks like Django or FastAPI rely heavily on this.
 
 <br>
 
-## Practice Makes Pythonic: Exercises You’ll Love
+### Practice Makes Pythonic: Exercises You’ll Love
 Learning isn’t just reading — it’s doing! Try building these on your own. If you get stuck, that's okay. That’s where the real learning begins.
 
 ### Beginner Exercises
@@ -213,7 +212,7 @@ Let Vector(1,2) + Vector(2,1) return Vector(3,3).
 Custom iterator that yields even numbers up to a limit.
 
 
-## Intermediate Exercises
+### Intermediate Exercises
 - Build a simplified version of a Pandas-like DataFrame class in Python that lets you store ,tabular data, and access rows and columns in a readable way.
 
 - Design a command-line Tic Tac Toe game using classes and methods to manage the board, players, and game logic.
@@ -234,7 +233,7 @@ These are great for learning how to design full systems.
 >Another solid reference:
 [I Can Help!](https://chatgpt.com/share/67c997f5-4810-8009-b583-2069621025dd)
 
-## Environments Matter — A Lot!
+### Environments Matter — A Lot!
 Here’s something many beginners miss: Your code doesn’t run in a vacuum.
 
 Whether your code works — or doesn’t — depends on a lot of things:
@@ -249,7 +248,7 @@ Whether your code works — or doesn’t — depends on a lot of things:
 
 Even things like system memory, internet speed, or terminal behavior can vary.
 
-## Why This Matters in Real Life
+### Why This Matters in Real Life
 Let’s say your app works on your machine but not your teammate’s. Ugh.
 To fix that, developers use tools like:
 
@@ -261,7 +260,7 @@ To fix that, developers use tools like:
 
 These tools help you write code that runs everywhere the same way. Pretty cool, right?
 
-## Wrap Up: You’ve Got This!
+### Wrap Up: You’ve Got This!
 This might feel like a lot — and that’s okay.
 
 The goal isn’t to become a master of everything overnight. Instead:

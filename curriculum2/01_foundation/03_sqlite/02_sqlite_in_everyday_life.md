@@ -1,14 +1,14 @@
 
 ---
 
-# SQLite in Everyday Life – It’s Closer Than You Think!
+### SQLite in Everyday Life
 
 Hey there!
 You’ve probably used SQLite today... and didn’t even know it. Seriously! It's like that behind-the-scenes helper who never asks for credit but makes sure everything runs smoothly. Let’s get into how this little database does big things in your everyday world—and why that matters.
 
 ---
 
-## So... what *is* SQLite?
+### So... what *is* SQLite?
 
 Imagine you need a tiny, trustworthy notebook that lives right inside your app. You can scribble things down (store data), flip through old pages (query data), and carry it around without needing an internet connection. That’s SQLite for you—a lightweight, fast, and embedded database engine.
 
@@ -19,7 +19,7 @@ Unlike big databases that live on servers, SQLite stays with the app—kind of l
 
 ---
 
-## Where have *you* seen SQLite?
+### Where have *you* seen SQLite?
 
 Let’s talk real life. No, not some fancy tech company—**your** life.
 
@@ -34,7 +34,7 @@ See it to believe it:
 
 ---
 
-## Why do developers love it?
+### Why do developers love it?
 
 Well, for starters:
 
@@ -50,7 +50,7 @@ It’s perfect for mobile apps, desktop software, embedded systems—even robots
 
 ---
 
-## Okay, but why should *you* care?
+### Okay, but why should *you* care?
 
 Because even if you’re just starting your tech journey, you *will* build apps someday—maybe a mobile notes app, maybe a game, maybe even an IoT project. And when you do, SQLite will be there, ready to store your data without asking much in return.
 
@@ -58,7 +58,7 @@ Learning SQLite early means you’re already getting hands-on with the **real to
 
 ---
 
-## Go Explore (and Reflect!) 🌱
+### Go Explore (and Reflect!) 🌱
 
 Before you go, check out these pages and ask yourself:
 

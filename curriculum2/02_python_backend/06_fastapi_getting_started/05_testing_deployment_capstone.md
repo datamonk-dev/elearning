@@ -1,4 +1,4 @@
-# Testing, Deployment & Capstone
+### Testing, Deployment & Capstone
 
 Welcome to the final module of your FastAPI journey!
 
@@ -8,7 +8,7 @@ Don’t worry if things feel a bit advanced here—it’s totally normal. Just l
 
 ---
 
-## Testing Your FastAPI App with pytest + TestClient
+### Testing Your FastAPI App with pytest + TestClient
 
 **Testing in software development:**
 Testing means verifying that your code behaves the way you expect it to. It helps you catch bugs early and ensures your features continue to work as your app grows. Reliable testing gives you the confidence to make changes without breaking things.
@@ -33,7 +33,7 @@ Then run `pytest` from your terminal to verify that everything works.
 
 ---
 
-## Managing Environment Variables with .env
+### Managing Environment Variables with .env
 
 **Environment variable:**
 An environment variable is a configurable value stored outside your source code. It allows you to manage secrets or environment-specific settings, like database URLs, without hardcoding them. This makes your code safer and more flexible.
@@ -53,7 +53,7 @@ Think of `.env` like a secret recipe card hidden in your kitchen drawer. Your ap
 
 ---
 
-##  Deploying to the Cloud (EC2 or Docker)
+###  Deploying to the Cloud (EC2 or Docker)
 
 **Deployment** means hosting your application on a server so others can access it. You’re taking your app from your local machine and making it live on the internet—just like real-world APIs.
 
@@ -148,7 +148,7 @@ Docker is like putting your app in a **portable suitcase** that has everything i
 
 ---
 
-## Clean Up: Project Structure & Best Practices
+### Clean Up: Project Structure & Best Practices
 
 **Cleaning your codebase:**
 Cleaning means organizing your files and code for readability and maintainability. It ensures your project is easy to understand, debug, and extend. It’s the last polish before sharing your work with the world.
@@ -165,7 +165,7 @@ Logging provides structured and flexible ways to monitor your application. You c
 
 ---
 
-## Final Capstone Project
+### Final Capstone Project
 
 Time to bring it all together. Build a full project that includes:
 

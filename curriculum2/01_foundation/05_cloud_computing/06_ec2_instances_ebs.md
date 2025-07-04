@@ -1,7 +1,7 @@
 
 ---
 
-# EC2 — Your Personal Computer in the Cloud
+### EC2 — Your Personal Computer in the Cloud
 
 Imagine you need a laptop — just for a few hours — to run a program or host a website.
 
@@ -11,7 +11,7 @@ That’s what **EC2** does.
 
 ---
 
-## What Are EC2 Instances?
+### What Are EC2 Instances?
 
 EC2 stands for **Elastic Compute Cloud** — a service that lets you **run virtual machines on demand**.
 
@@ -26,7 +26,7 @@ But here's the twist — they live in Amazon's data centers, and you can spin th
 
 ---
 
-## Separation of Compute and Storage
+### Separation of Compute and Storage
 
 Let’s break it down:
 
@@ -43,7 +43,7 @@ This separation is what makes cloud computing so powerful.
 
 ---
 
-## Block Storage vs Object Storage
+### Block Storage vs Object Storage
 
 Two types of storage you’ll often use:
 
@@ -58,7 +58,7 @@ While **S3 object storage** is like Google Drive — store anything, retrieve it
 
 ---
 
-##  How to Persist Data After Instance Stops?
+###  How to Persist Data After Instance Stops?
 
 By default, EC2 gives you **ephemeral storage** — like RAM, it’s wiped out when you stop the instance.
 
@@ -77,7 +77,7 @@ So even if the instance dies, **your data lives on**.
 
 ---
 
-##  On-Demand vs Reserved vs Spot Instances
+###  On-Demand vs Reserved vs Spot Instances
 
 You don’t always need the same pricing plan. AWS gives you 3 modes:
 
@@ -91,7 +91,7 @@ You don’t always need the same pricing plan. AWS gives you 3 modes:
 
 ---
 
-## Public IP vs Elastic IP vs Internal IP
+### Public IP vs Elastic IP vs Internal IP
 
 EC2 instances come with 3 kinds of IPs:
 
@@ -105,7 +105,7 @@ Use **Elastic IP** when you want a **permanent domain or address** — like poin
 
 ---
 
-## Monitoring and Alerts (a.k.a "Don’t Let It Burn Down")
+### Monitoring and Alerts (a.k.a "Don’t Let It Burn Down")
 
 You can’t sit and stare at your EC2 24/7.
 
@@ -126,7 +126,7 @@ It’s like having a smoke alarm for your cloud machines.
 
 ---
 
-##  Firewall Rules — Meet the "Security Group"
+###  Firewall Rules — Meet the "Security Group"
 
 In AWS, your EC2 lives inside a **VPC** (a private network), and access is controlled by:
 
@@ -147,9 +147,9 @@ Think of it as giving people a key to a specific door in your house — not acce
 
 ---
 
-##  Using EC2: GUI vs CLI
+###  Using EC2: GUI vs CLI
 
-### GUI (Console):
+ **GUI (Console)**
 
 Easy to launch EC2:
 
@@ -181,7 +181,7 @@ CLI is essential for DevOps, scripting, and real-world automation.
 
 ---
 
-##  Exercise Time
+###  Exercise Time
 
  Launch a new EC2 instance from AWS Console
  SSH into it using your terminal

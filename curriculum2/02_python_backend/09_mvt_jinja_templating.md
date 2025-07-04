@@ -1,6 +1,6 @@
-# MVT Architecture & Templating: A Beginner's Journey
+### MVT Architecture & Templating: A Beginner's Journey
 
-## What Is MVT Architecture?
+### What Is MVT Architecture?
 
 MVT stands for:
 
@@ -16,7 +16,7 @@ Each part focuses on doing *one job well*. That means you can:
 It’s like having a super-organized toolbox where every tool is labeled and easy to reach.
 
 ---
-##  Convention Over Configuration
+###  Convention Over Configuration
 “Convention over configuration” means that instead of making decisions about *everything*, your framework gives you sensible defaults.
 
 Without conventions, every project could look like this:
@@ -48,7 +48,7 @@ This way, you spend *less* time setting things up and *more* time building aweso
 
 ---
 
-## Why Templating Matters
+### Why Templating Matters
 
 In the early days of the web, every page was its own HTML file. It was like handwriting 100 letters instead of using a printer.
 
@@ -79,7 +79,7 @@ Templating changes that game.
 
 Those `{{ }}` are placeholders—automatically filled with real data. One template = unlimited pages.
 
-### Benefits 
+### Benefits
 
 * **DRY Principle**: Don’t Repeat Yourself
 * **Easy Updates**: One change updates *everything*
@@ -88,7 +88,7 @@ Those `{{ }}` are placeholders—automatically filled with real data. One templa
 
 ---
 
-## Meet Jinja: for templating
+### Meet Jinja: for templating
 
 Jinja is the templating engine that powers Django templates. It’s like a translator between Python and HTML.
 
@@ -149,7 +149,7 @@ Jinja is the templating engine that powers Django templates. It’s like a trans
 
 ---
 
-## Why It Matters in Real Projects
+### Why It Matters in Real Projects
 
 * **Speed**: Reuse layouts, work faster
 * **Debugging**: Separate concerns = easier troubleshooting
@@ -158,13 +158,13 @@ Jinja is the templating engine that powers Django templates. It’s like a trans
 
 ---
 
-## Try This Out: Hands-On Practice
+### Try This Out: Hands-On Practice
 
 Let’s put theory into action! Here are fun, hands-on challenges to practice what you’ve learned.
 
 ---
 
-### 1. Set Up Your First Django Project (MVT in Action)
+**1. Set Up Your First Django Project (MVT in Action)**
 
 ```bash
 uv run django-admin startproject my_blog
@@ -176,7 +176,7 @@ Explore the structure. Can you spot where `Models`, `Views`, and `Templates` wil
 
 ---
 
-### 2. Create a Basic Template with Variables and Conditionals
+**2. Create a Basic Template with Variables and Conditionals**
 
 ```html
 <!-- blog/templates/blog/welcome.html -->
@@ -199,7 +199,7 @@ Explore the structure. Can you spot where `Models`, `Views`, and `Templates` wil
 
 ---
 
-### 3. Practice Template Inheritance
+**3. Practice Template Inheritance**
 
 ```html
 <!-- base.html -->
@@ -222,7 +222,7 @@ Explore the structure. Can you spot where `Models`, `Views`, and `Templates` wil
 
 ---
 
-### 4. Explore Django Conventions
+**4. Explore Django Conventions**
 
 ```bash
 uv run python manage.py startapp practice_app
@@ -239,7 +239,7 @@ mkdir -p practice_app/static/practice_app/css
 
 
 ---
-### 5. Build a Mini Blog System with Templates
+**5. Build a Mini Blog System with Templates**
 
 Create:
 

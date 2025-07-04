@@ -28,7 +28,7 @@ This section contains a general overview of topics that you will learn in this l
 
 </div>
 
-## Text Editors
+### Text Editors
 
 At its core, coding involves writing and manipulating text. A text editor is your primary tool for this task, ranging from minimalist command-line interfaces to feature-rich graphical applications.
 
@@ -41,7 +41,7 @@ Command-line editors are text-based interfaces that run directly within your ter
     * [Video: Vim Tutorial for Beginners (YouTube)](https://www.youtube.com/watch?v=I_W_tF2D0YQ)
 * **Neovim**: A modern, extensible Vim-based text editor. Neovim aims to be a more user-friendly and highly customizable fork of Vim, with a focus on modern features, better plugin support, and integration with external tools.
     * [Further Reading: Neovim vs. Vim (Stack Exchange)](https://vi.stackexchange.com/questions/25783/what-are-the-major-differences-between-vim-and-neovim)
-    * [Video: Neovim in 100 Seconds(YouTube)](https://youtu.be/c4OyfL5o7DU) 
+    * [Video: Neovim in 100 Seconds(YouTube)](https://youtu.be/c4OyfL5o7DU)
 
 #### Exercises: Command Line Editors
 
@@ -86,7 +86,7 @@ Visual editors are graphical applications that provide a more intuitive, mouse-f
 * **Sublime Text**: Known for its speed, minimalist interface, and powerful features, Sublime Text is a popular choice for many developers. It's highly customizable with a rich plugin ecosystem. It's a commercial product, but offers an unlimited evaluation period.
     * [Further Reading: Sublime Text Features](https://www.sublimetext.com/features)
 
-* **Visual Studio Code (VS Code)**: Developed by Microsoft, VS Code has rapidly become the most popular text editor among developers. It's free, open-source, highly extensible with a vast marketplace of extensions, and includes built-in Git integration, debugging tools, and an integrated terminal. 
+* **Visual Studio Code (VS Code)**: Developed by Microsoft, VS Code has rapidly become the most popular text editor among developers. It's free, open-source, highly extensible with a vast marketplace of extensions, and includes built-in Git integration, debugging tools, and an integrated terminal.
 
     * [Further Reading: Visual Studio Code Official Website](https://code.visualstudio.com/)
     * [Video: Why VS Code is so Popular (YouTube)](https://www.youtube.com/watch?v=1gED69zV4mM)
@@ -152,7 +152,7 @@ An IDE combines multiple developer tools into a single graphical user interface 
 
 * **JetBrains**: A company renowned for creating a suite of powerful, language-specific commercial IDEs. These include **IntelliJ IDEA** (for Java/JVM languages), **PyCharm** (for Python), **WebStorm** (for JavaScript/web development), and many others. They offer deep integration and advanced features for their target languages.
     * [Further Reading: JetBrains IDEs Overview](https://www.jetbrains.com/products/)
-  
+
 * **Eclipse**: A long-standing open-source IDE, particularly popular for Java development. Eclipse is highly extensible through plugins and is a common choice in enterprise environments. It supports a wide range of programming languages through various plugins.
     * [Further Reading: Eclipse IDE Official Website](https://www.eclipse.org/ide/)
 
@@ -182,9 +182,9 @@ Most modern operating systems, including popular Linux desktop environments, off
 * **Purpose**: These modes affect the global color scheme of your interface – window borders, menus, file managers, and often compatible applications. Dark mode, with its dark background and light text, is often preferred by developers to reduce eye strain, especially during long coding sessions or in low-light environments. Light mode provides high contrast which can be better for readability in brightly lit rooms.
 * **How to Change System-Wide Theme (General Steps for Common Desktop Environments):**
     * **GNOME (Ubuntu default):** Go to `Settings > Appearance`. You'll usually find options for "Dark Style" or "Light Style" under "Window colors" or "Theme."
-     
+
     * **Xfce (Xubuntu default):** Go to `Settings Manager > Appearance`. Here, you can select different "Styles" (themes) for your applications and window manager. You might also find "Window Manager" settings for window decorations.
-     
+
     * **KDE Plasma (Kubuntu):** Go to `System Settings > Appearance > Global Theme`. You'll find options for "Light" and "Dark" themes.
 
 * **Impact**: Choosing a mode that's comfortable for your eyes can reduce fatigue and increase productivity.
@@ -217,14 +217,14 @@ These exercises help you personalize your Linux desktop environment.
     * **KDE Plasma:** Use `Ctrl + F8` for overview, `Ctrl + F2` for grid. `Ctrl + Alt + Arrow Keys` to switch.
 
     Expected Outcome: You should be able to smoothly switch between multiple virtual desktops, each potentially holding different applications or tasks.
-    
+
     ---
 
-## Pre-configured Environment (Omakube)
+### Pre-configured Environment (Omakube)
 
 Sometimes, setting up a development environment from scratch can be challenging, especially for beginners. **Pre-configured environments** aim to simplify this process by providing a ready-to-use setup with many essential tools already installed and configured.
 
-### [Omakube](https://omakub.org/)
+ **[Omakube](https://omakub.org/)**
 
 Omakube is a specific example of such a pre-configured environment. It's core purpose is to provide users with a consistent, functional Linux-based development workspace with minimal manual configuration.
 

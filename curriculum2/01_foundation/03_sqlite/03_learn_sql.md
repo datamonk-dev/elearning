@@ -1,7 +1,7 @@
 
 ---
 
-# Learn SQL – Speak the Language of Data
+### Learn SQL
 
 If you’ve ever wondered how apps pull up your order history or how websites magically find your name when you log in—**SQL is behind the scenes, making it happen**.
 
@@ -9,7 +9,7 @@ Let’s learn this language together. Don’t worry—it’s simpler than you th
 
 ---
 
-## What is SQL anyway?
+### What is SQL anyway?
 
 SQL (pronounced *“ess-que-el”* or *“sequel”*) stands for **Structured Query Language**. It’s like a special way to talk to databases. You use it to:
 
@@ -22,7 +22,6 @@ In other words, SQL helps you interact with the data world like a boss.
 
 ---
 
-## Wait... dialects? Like accents?
 
 Yep! Just like English sounds a bit different in the US, UK, and Australia—SQL has its own *dialects*.
 
@@ -42,7 +41,7 @@ That’s where **ANSI SQL** comes in.
 
 ---
 
-## Learn ANSI SQL First – The Universal Dialect
+### Learn ANSI SQL First
 
 ANSI SQL is like the standard grammar book for the SQL language. Most databases speak this form, even if they have their own accents.
 
@@ -52,7 +51,7 @@ ANSI SQL is like the standard grammar book for the SQL language. Most databases 
 
 ---
 
-## Ready to get your hands dirty (in a good way)?
+**Ready to get your hands dirty (in a good way)?**
 
 Here’s a great place to start learning SQL interactively:
  [W3Schools SQL Tutorial](https://www.w3schools.com/sql/sql_intro.asp)

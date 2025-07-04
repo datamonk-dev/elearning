@@ -1,4 +1,4 @@
-#  Python Testing Capstone Project
+###  Python Testing Capstone Project
 
 
 
@@ -13,22 +13,21 @@ Students will:
 
 ---
 
-## Choose Your Own Adventure 
+**Choose Your Own Adventure**
 
 You can either:
 
-### ➤ **Come up with your own project idea**
+**Come up with your own project idea**
 
 *(Just make sure it has at least 3–5 functions worth testing!)*
 OR
 
-### ➤ **Pick from one of these 10 Unique Capstone Project Ideas:**
+**Pick from one of these 10 Unique Capstone Project Ideas:**
 
 ---
+ ### 10 Unique Project Ideas for Python Testing
 
-## 10 Unique Project Ideas for Python Testing
-
-### 1.  **Smart Calculator**
+1.  **Smart Calculator**
 
 A command-line calculator that supports not just basic math, but also:
 
@@ -40,7 +39,7 @@ A command-line calculator that supports not just basic math, but also:
 
 ---
 
-### 2. **Personal Library Manager**
+2. **Personal Library Manager**
 
 A mini system to:
 
@@ -52,7 +51,7 @@ A mini system to:
 
 ---
 
-### 3. **Shopping Cart Backend**
+3. **Shopping Cart Backend**
 
 Create a cart where you can:
 
@@ -64,7 +63,7 @@ Create a cart where you can:
 
 ---
 
-### 4. **Playlist Manager**
+4. **Playlist Manager**
 
 Manage a playlist:
 
@@ -76,7 +75,7 @@ Manage a playlist:
 
 ---
 
-### 5. **Text Cleaner Utility**
+5. **Text Cleaner Utility**
 
 A tool to:
 
@@ -87,8 +86,7 @@ A tool to:
 > *Test different text scenarios, file inputs, unicode edge cases.*
 
 ---
-
-### 6. **Weather Reporter (Mocked API)**
+6. **Weather Reporter (Mocked API)**
 
 A CLI app that "fetches" weather data for a city (mock API calls):
 
@@ -100,7 +98,7 @@ A CLI app that "fetches" weather data for a city (mock API calls):
 
 ---
 
-### 7. **Markdown to HTML Converter**
+7. **Markdown to HTML Converter**
 
 Build a converter that:
 
@@ -111,7 +109,7 @@ Build a converter that:
 
 ---
 
-### 8. **Pomodoro Timer App**
+8. **Pomodoro Timer App**
 
 A timer with:
 
@@ -123,7 +121,7 @@ A timer with:
 
 ---
 
-### 9. **Goal Tracker**
+9. **Goal Tracker**
 
 Track goals and progress:
 
@@ -135,7 +133,7 @@ Track goals and progress:
 
 ---
 
-### 10. **Unit Converter CLI**
+10. **Unit Converter CLI**
 
 Convert between:
 
@@ -147,7 +145,7 @@ Convert between:
 
 ---
 
-## Project Requirements
+### Project Requirements
 
 1. **Working Project Code**
    A Python file or module with core features implemented.
@@ -172,7 +170,7 @@ Convert between:
 
 ---
 
-## Bonus Challenges
+### Bonus Challenges
 
 *  Turn your project into a Python package
 *  Try Test-Driven Development (TDD)
@@ -181,7 +179,7 @@ Convert between:
 
 ---
 
-## Test Example Snippets (Template)
+### Test Example Snippets (Template)
 
 ```python
 # project_code.py

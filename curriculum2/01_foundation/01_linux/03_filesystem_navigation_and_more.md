@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD024 TOP004 -->
 
-# Introduction
+### Introduction
 
 Welcome to the command line, your new powerful interface to the Linux operating system! If you've primarily used graphical interfaces (like clicking icons and opening menus), the command line might feel a bit intimidating at first. Don't worry! This lesson will introduce you to the fundamental commands you'll use daily, transforming the terminal from a mysterious black box into a familiar and efficient tool.
 
@@ -41,7 +41,7 @@ The command line (often called the terminal, console, or shell) is a text-based 
 * **Version Control:** Git, a fundamental tool for developers, is primarily command-line driven.
 * **Scripting:** Automate repetitive tasks using shell scripts.
 
-## 1. Command-Line Navigation
+### Command-Line Navigation
 
 Imagine your Linux system as a vast forest of files and folders. To find your way around, create new clearings, or prune old paths, you need a map and the right tools. Linux follows a strict convention for storing different kinds of files (such as system binaries, logs, configurations, and user files) in specific places. Understanding this structure is key to navigating efficiently.
 
@@ -54,15 +54,15 @@ Want a more in-depth visual explanation? Watch this excellent video on Linux fil
 
 In this chapter, we will dig into commands related to folder structure and file navigation in a Linux operating system.
 
-#### Command Explanations:
+### Command Explanations:
 
 Here's a breakdown of the essential commands for moving around and managing your files and directories.
 
 * `pwd`: **P**rints the **w**orking **d**irectory. This command tells you exactly where you are in the file system hierarchy. Think of it as "Where am I?"
 * `ls`: **L**i**s**ts files and directories. This is like looking inside a folder.
-    * `ls -l`: Provides a "long listing" format, showing more details like permissions, ownership, size, and modification date. 
+    * `ls -l`: Provides a "long listing" format, showing more details like permissions, ownership, size, and modification date.
     * `ls -a`: Shows "all" files, including hidden ones (those starting with a `.`).
-* `cd`: **C**hanges the **d**irectory. This is how you move between folders. 
+* `cd`: **C**hanges the **d**irectory. This is how you move between folders.
     * `cd ..`: Moves up one directory level.
     * `cd ~`: Moves to your home directory (the default starting point for your user).
     * `cd /path/to/directory`: Changes to an absolute path.
@@ -92,20 +92,20 @@ Here's a breakdown of the essential commands for moving around and managing your
 Practice these commands in your terminal to get a feel for how they work.
 
 ```bash
-pwd                                 # Print current directory 
-ls                                  # List contents of current directory 
-ls -l                               # List contents in long format 
+pwd                                 # Print current directory
+ls                                  # List contents of current directory
+ls -l                               # List contents in long format
 ls -a                               # List all contents, including hidden files
 cd /etc                             # Change to the /etc directory (absolute path)
 pwd                                 # Confirm new directory
-cd ..                               # Change to the parent directory 
+cd ..                               # Change to the parent directory
 pwd                                 # Confirm parent directory
-mkdir notes                         # Create a new directory named 'notes' 
-touch file1.txt file2.txt           # Create two new empty files 
+mkdir notes                         # Create a new directory named 'notes'
+touch file1.txt file2.txt           # Create two new empty files
 mkdir backup                        # Create a 'backup' directory
 cp file1.txt backup/                # Copy file1.txt into the backup directory
-mv file2.txt archive/file_two.txt   # Move file2.txt into 'archive' (if exists) and rename it 
-rm temp.txt                         # Remove a file named temp.txt 
+mv file2.txt archive/file_two.txt   # Move file2.txt into 'archive' (if exists) and rename it
+rm temp.txt                         # Remove a file named temp.txt
 rm -r temp_folder/                  # Remove a folder named temp_folder and its contents (use with caution!)
 cat file.txt                        # Display the entire content of file.txt
 less file.txt                       # View file.txt content page by page (press 'q' to exit)
@@ -114,13 +114,13 @@ tail -n 10 file.txt                 # Display the last 10 lines of file.txt
 echo "My first line" > my_file.txt  # Create or overwrite my_file.txt with "My first line"
 echo "My second line" >> my_file.txt # Append "My second line" to my_file.txt
 cat my_file.txt                     # View the content of my_file.txt
-ls *.txt                            # List all files ending with .txt 
+ls *.txt                            # List all files ending with .txt
 ls doc?.md                          # List files like doc1.md, docA.md, etc.
 ```
 ### Exercises
 Work through these exercises to solidify your understanding of navigation and file management.
 
-## 1. Create a directory and navigate into it:
+**1. Create a directory and navigate into it:**
 
 Create a new directory named my_project, then navigate into it and verify your current location.
 
@@ -166,7 +166,7 @@ echo "Bob,24" >> data.csv
 cat data.csv
 less data.csv
 ```
-**Expected output:** 
+**Expected output:**
 The content of ```data.csv``` should be displayed. When using ```less```, you'll need to press <kbd>&#x21B5; Enter</kbd>+<kbd>q</kbd> to exit.
 
 **5. Practice wildcard matches:**
@@ -191,7 +191,7 @@ ls report?.txt
 
 ---
 
-## 2. Process Management & Environment
+### Process Management & Environment
 Every program running on your Linux machine spawns a process. Sometimes a single program will spawn multiple processes to handle different tasks concurrently. For example, each Chrome tab you open often creates a new process with its own allocated RAM and CPU threads. Similarly, each extension running within Chrome might have its own process(es). Optimizing resource allocation and understanding what's running on your system requires a good grasp of these processes.
 
 In this section, we will look into some commands that allow us to view and manage processes running on the system. Think of this as the Linux alternative to Windows' Task Manager, but far more powerful and granular.
@@ -201,18 +201,18 @@ These commands provide powerful tools for monitoring system activity, managing r
 
 - ```top```: Table of processes. Displays real-time, dynamic information about system processes. It shows CPU usage, memory usage, swap space, and a list of the top consuming processes. Press <kbd>&#x21B5; Enter</kbd>+<kbd>q</kbd>  to quit top.
 - ```htop```: An enhanced, interactive process viewer. ```htop``` provides a more user-friendly interface than ```top```, with color-coding, mouse support, and easier navigation. It's often not installed by default but is highly recommended. To install on Ubuntu/Xubuntu: ```sudo apt install htop```.
-  
+
 - ```ps aux```: Process status. Displays a snapshot of all currently running processes.
   - ```a```: Shows processes for all users.
   - ```u```: Displays user/owner.
   - ```x```: Shows processes not associated with a terminal.
-  
+
 - ```kill```: Terminates processes by their Process ID (PID). This is how you stop a misbehaving program.
   - ```kill 1234```: Sends a termination signal to the process with PID ```1234```.
   - ```kill -9 1234```: Sends a "force kill" signal (SIGKILL). Use this as a last resort, as it doesn't allow the program to clean up gracefully.
 - ```pkill```: Terminates processes by name. More convenient than ```kill``` if you don't know the exact PID.
   - ```pkill chrome```: Attempts to kill all processes with "chrome" in their name.
-  
+
 - ```echo $PATH```: Displays the current ```PATH``` environment variable. The ```PATH``` variable tells your shell where to look for executable commands when you type them.
 - ```export```: Sets environment variables. Environment variables are dynamic named values that can affect the way running processes behave.
   - ```export MY_VARIABLE="hello"```: Creates an environment variable ```MY_VARIABLE```.
@@ -287,7 +287,7 @@ ll
 
 <div class="lesson-note lesson-note--tip" markdown="1">
 
-**What `source` does**  
+**What `source` does**
 *The `source` command (or `.` which is its shorthand) reads and executes commands from the file passed as its argument, in the current shell. This is crucial because if you just run `.bashrc` as a script, the changes would only apply to a new sub-shell created for that script, not your current interactive session. `source` makes the changes effective immediately.*
 
 </div>

@@ -1,7 +1,7 @@
 
 ---
 
-# What Really Happens When You Type a URL in the Address Bar?
+### What Really Happens When You Type a URL in the Address Bar?
 
 When you’re craving pizza. You type **[www.pizzamagic.com](http://www.pizzamagic.com)** in your browser and hit Enter.
 And just like that—boom!—a delicious-looking website pops up. But wait… how does that *actually* happen?
@@ -10,7 +10,7 @@ Let’s break it down. This journey is like sending a letter to a friend and get
 
 ---
 
-## Step 1: The DNS – Finding the Right Address
+### Step 1: The DNS – Finding the Right Address
 
 Imagine typing a web URL like **[www.pizzamagic.com](http://www.pizzamagic.com)** as asking, *“Hey, where does this website live?”*
 
@@ -23,7 +23,7 @@ Learn more:
 
 ---
 
-## Step 2: The Request is Sent to the Server’s IP
+### Step 2: The Request is Sent to the Server’s IP
 
 Now that the browser has the IP address, it’s like sending a letter to a specific house number. It wraps your request (“Hey, send me the homepage of pizzamagic.com”) in an envelope and sends it to that IP.
 
@@ -31,7 +31,7 @@ Think of it like ordering pizza over the phone—your request is now on the way!
 
 ---
 
-## Step 3: Enter the Load Balancer – The Bouncer at the Club
+### Step 3: Enter the Load Balancer – The Bouncer at the Club
 
 Big websites (like pizza chains!) don’t rely on just one computer—they use **multiple servers** to handle lots of users. So, your request first reaches a **load balancer**.
 
@@ -39,7 +39,7 @@ The load balancer is like a traffic cop or a club bouncer: “You go there, you 
 
 ---
 
-## Step 4: Cache Check – Is This Pizza Already Made?
+### Step 4: Cache Check – Is This Pizza Already Made?
 
 Before making a fresh one, the server checks if it already has a copy of what you’re asking for. This is called **caching**.
 
@@ -51,7 +51,7 @@ Learn more:
 
 ---
 
-## Step 5: Router → Controller → Database – The Inner Kitchen
+### Step 5: Router → Controller → Database – The Inner Kitchen
 
 Now comes the real cooking!
 
@@ -68,7 +68,7 @@ Learn more:
 
 ---
 
-## Step 6: The Response Comes Back to You
+### Step 6: The Response Comes Back to You
 
 Once everything’s ready, the server sends the fully prepared page back through the internet, across all those systems, to your browser.
 
@@ -76,7 +76,7 @@ And voilà—you see **[www.pizzamagic.com](http://www.pizzamagic.com)**, comple
 
 ---
 
-## So… Why We Need to Know All This?
+### So… Why We Need to Know All This?
 
 Because *every single time* you use the web, all this is happening in the background. Understanding this helps you:
 
@@ -90,14 +90,14 @@ And hey, now you can flex a little at your next study group:
 
 ---
 
-## 🔍 For Deeper Dives:
+### For Deeper Dives:
 
 * [How the Internet Works (Standford)](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm)
 * [How Web Servers Work (HowStuffWorks)](https://computer.howstuffworks.com/web-server.htm)
 
 ---
 
-## You Made It!
+### You Made It!
 
 Don’t worry if this felt like a lot—this whole system has evolved over decades. It’s totally okay to go slow, rewind, and revisit these ideas. The more you play with web development, the more these things start to click.
 

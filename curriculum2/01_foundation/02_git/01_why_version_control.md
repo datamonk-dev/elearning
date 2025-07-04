@@ -1,11 +1,11 @@
-# Welcome to Version Control. Your Superpower for Coding!
+### Welcome to Version Control.
 
 
 ---
 You've probably been there: you're working on a project, everything's going smoothly, and then you decide to add "just one more feature." Suddenly, nothing works, and you can't remember exactly what you changed to break it. Or maybe you've worked on a team project where everyone's stepping on each other's changes, and it becomes a mess to figure out who changed what.
 
 This is where version control comes in, and honestly, once you start using it, you'll wonder how you ever coded without it.
-## Why Version Control?
+### Why Version Control?
 
 Think of version control as a **time machine for your code** — with some superhero powers thrown in.
 
@@ -41,7 +41,7 @@ Code suddenly breaks? Use Git’s history to:
 
 ---
 
-## Meet the Version Control Players
+### Meet the Version Control Players
 
 Version Control Systems (VCS) are tools built to help with everything you just read about. While Git is the rockstar of the bunch, it’s worth knowing who else exists:
 

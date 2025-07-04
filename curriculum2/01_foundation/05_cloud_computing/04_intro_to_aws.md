@@ -1,7 +1,7 @@
 
 ---
 
-## What is AWS?
+### What is AWS?
 
 Imagine you want to open a restaurant.
 
@@ -15,7 +15,7 @@ Instead of buying servers, setting up storage, networking, power backup, and wor
 
 ---
 
-## Why Cloud? Why Now?
+### Why Cloud? Why Now?
 
 Before the cloud, hosting websites or apps meant:
 
@@ -31,7 +31,7 @@ And AWS isn’t alone here. Google Cloud, Microsoft Azure, Oracle Cloud — they
 
 ---
 
-##  What Exactly Can I Do With AWS?
+###  What Exactly Can I Do With AWS?
 
 Here’s a taste of what AWS offers — it's more than just "hosting a website".
 
@@ -48,7 +48,7 @@ And this is just the tip of the iceberg. AWS offers **over 200 services**, but d
 
 ---
 
-## AWS vs Traditional Hosting
+### AWS vs Traditional Hosting
 
 So why not just use Namecheap, Hostinger, or HostZenix?
 
@@ -65,7 +65,7 @@ Traditional hosts are fine for small websites and blogs. But once you want **sca
 
 ---
 
-## Infrastructure: Data Centers, Regions, and Availability Zones
+### Infrastructure: Data Centers, Regions, and Availability Zones
 
 AWS operates a global infrastructure that’s designed for high availability, fault tolerance, and scalability.
 
@@ -77,11 +77,11 @@ AWS operates a global infrastructure that’s designed for high availability, fa
 
 ---
 
-## Setting Up AWS CLI — Your Gateway to the Cloud
+### Setting Up AWS CLI — Your Gateway to the Cloud
 
 Before you start typing magical `aws s3` commands, you need to set up the AWS CLI (Command Line Interface). Think of it like giving your terminal a passport to access your AWS account.
 
-### Step 1: Install the CLI
+**Install the CLI**
 
 Follow the guide for installation:
 🔗 [https://www.geeksforgeeks.org/devops/how-to-install-aws-cli-on-ubuntu/](https://www.geeksforgeeks.org/devops/how-to-install-aws-cli-on-ubuntu/)
@@ -120,7 +120,7 @@ If your configuration is correct, you’ll either see your buckets (if any) or a
 
 ---
 
-## Content Delivery Network (CDN)
+### Content Delivery Network (CDN)
 
 * **Amazon CloudFront**: A global content delivery network that caches content at edge locations, reducing latency for users across the world.
 * Used for serving static files, streaming video, or delivering secure APIs at scale.
@@ -129,7 +129,7 @@ If your configuration is correct, you’ll either see your buckets (if any) or a
 
 ---
 
-## Compute
+### Compute
 
 * **Amazon EC2 (Elastic Compute Cloud)**: Virtual servers in the cloud. You can choose instance types, operating systems, and manage your own configuration.
 
@@ -137,7 +137,7 @@ If your configuration is correct, you’ll either see your buckets (if any) or a
 
 ---
 
-## Storage Services
+### Storage Services
 
 * **Amazon EBS (Elastic Block Store)**: Block-level storage volumes used with EC2. Acts like a virtual hard disk.
 
@@ -149,7 +149,7 @@ If your configuration is correct, you’ll either see your buckets (if any) or a
 
 ---
 
-## Databases
+### Databases
 
 * **Amazon RDS (Relational Database Service)**: Managed relational databases including MySQL, PostgreSQL, MariaDB, SQL Server, and Oracle. AWS handles backups, patching, scaling, and replication.
 
@@ -161,7 +161,7 @@ If your configuration is correct, you’ll either see your buckets (if any) or a
 
 ---
 
-## Messaging Services
+### Messaging Services
 
 * **Amazon SQS (Simple Queue Service)**: A fully managed message queuing service that decouples components of a distributed system.
 
@@ -177,7 +177,7 @@ If your configuration is correct, you’ll either see your buckets (if any) or a
 
 ---
 
-## Containers & Orchestration
+### Containers & Orchestration
 
 * **Amazon EKS (Elastic Kubernetes Service)**: A managed Kubernetes service for running containerized applications at scale without managing the Kubernetes control plane.
 
@@ -189,7 +189,7 @@ If your configuration is correct, you’ll either see your buckets (if any) or a
 
 ---
 
-## Networking and Domains
+### Networking and Domains
 
 * **Amazon Route 53**: A scalable Domain Name System (DNS) web service. It routes user traffic based on health, latency, and geographic location.
 
@@ -201,7 +201,7 @@ If your configuration is correct, you’ll either see your buckets (if any) or a
 
 ---
 
-## AWS Certification: AWS Cloud Practitioner (CCP)
+### AWS Certification: AWS Cloud Practitioner (CCP)
 
 * **AWS Certified Cloud Practitioner (CCP)** is the foundational level certification.
 * Designed for non-technical stakeholders, beginners, and anyone who wants a general understanding of AWS cloud.
@@ -210,7 +210,7 @@ If your configuration is correct, you’ll either see your buckets (if any) or a
 [More on AWS CCP Certification](https://aws.amazon.com/certification/certified-cloud-practitioner/)
 
 ---
-## Cloud Isn’t a Trend – It’s the Future
+### Cloud Isn’t a Trend – It’s the Future
 
 From tiny side projects to billion-dollar startups—**everyone’s going cloud-native**.
 

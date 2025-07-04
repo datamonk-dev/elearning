@@ -8,10 +8,10 @@ Use APIRouter to split routes
 Setup folder structure (routes/, models/, main.py)
 🛠️ Mini Project: To-Do / Blog app using in-memory list -->
 
-# Basic API Features + Project Structure
+### Basic API Features + Project Structure
 Build full CRUD functionality, structure your project like a real developer, and understand what’s happening under the hood.
 
-## Why This Module Matters
+### Why This Module Matters
 
 In Last Module, you created your first FastAPI endpoint. That’s huge!
 
@@ -25,7 +25,7 @@ We’ll also help you answer questions like:
 You’ll not only build — you’ll understand *why* things work the way they do.
 
 
-## What is a CRUD API?
+### What is a CRUD API?
 
 **CRUD** stands for:
 - **C**reate → Add new data (`POST`)
@@ -39,7 +39,7 @@ These are the basic building blocks of most modern APIs — from Instagram posts
 
 In this module, you'll build routes for all four.
 
-## A Quick Look at HTTP Methods
+### A Quick Look at HTTP Methods
 
 When you interact with an API, you’re really sending a message over the internet — an HTTP request. Each request has a **method** that tells the server what you want to do.
 
@@ -54,7 +54,7 @@ Here are the four methods you'll use in this module:
 
 <br>
 
-## What is APIRouter and Why Use It?
+### What is APIRouter and Why Use It?
 
 Imagine trying to build an entire house in a single room. That’s what it’s like to write all your API routes in one file.
 
@@ -65,7 +65,7 @@ FastAPI gives you a handy tool called [`APIRouter`](https://fastapi.tiangolo.com
 
 
 
-## How things work?
+### How things work?
 
 Folder Structure:
 ```yaml
@@ -119,7 +119,7 @@ app.include_router(user.router)
 - .include_router() connects the sub-routers to the main FastAPI() app
 - You can set prefixes (/user) and tags for grouping in docs
 - This mimics real project structure — modular and clean
-### Run It
+ **Run It**
 ```bash
 uvicorn main:app --reload
 ```
@@ -136,7 +136,7 @@ Also visit http://localhost:8000/docs to see how the routes are grouped.
 
 <br>
 
-## Folder Structure — What Goes Where?
+### Folder Structure — What Goes Where?
 We’ll use `APIRouter` to keep your project clean and organized — just like professional apps do.
 Professional-grade FastAPI apps don’t live in a single file. Here’s a basic folder layout that balances simplicity and structure:
 ```yaml
@@ -154,7 +154,7 @@ If your app grows later — maybe it includes login, users, blogs, etc. — you 
 
 
 
-## What You'll Build: In-Memory To-Do App
+### What You'll Build: In-Memory To-Do App
 
 You’ll build a small app that lets you:
 - Add a task
@@ -168,7 +168,7 @@ This keeps it simple while helping you understand how **routing**, **models**, a
 
 
 
-## Try This Out!
+### Try This Out!
 
 Here are some small challenges to reinforce what you’ve learned:
 
@@ -177,7 +177,7 @@ Here are some small challenges to reinforce what you’ve learned:
 3. Try changing the `PUT` route to update only the title or completed status — not both.
 4. Move your `todo_list` into a separate `data.py` file and import it into the route file.
 
-## You're Doing Great
+### You're Doing Great
 
 You just learned how to:
 

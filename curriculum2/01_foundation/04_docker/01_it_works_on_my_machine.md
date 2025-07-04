@@ -1,7 +1,7 @@
 
 ---
 
-## All Environments Aren’t the Same — And That’s Okay!
+### All Environments Aren’t the Same
 
 Hey! If you’ve ever written code that worked perfectly on your laptop but completely broke when you ran it somewhere else (like your friend’s machine or on a server)… you’re not alone.
 
@@ -17,26 +17,26 @@ The way your software runs **depends on the environment** it’s in. Think of it
 
 Let’s look at some of the main reasons why the same code can behave differently:
 
-* ** Operating System (OS)**
+* **Operating System (OS)**
   Are you running Windows? macOS? Linux? These systems handle files, permissions, and commands differently.
   → [Intro to Operating Systems](https://www.geeksforgeeks.org/operating-systems/)
 
-* ** Processor Architecture**
+* **Processor Architecture**
   Is the computer using an Intel chip? AMD? Maybe it’s an ARM processor like on Apple M1 or Raspberry Pi. Different chips = different behaviors in some cases.
 
-* ** Runtime or Compiler Version**
+* **Runtime or Compiler Version**
   Python 2 vs Python 3? Java 8 vs Java 21? C++11 vs C++20? These versions can affect syntax, features, and performance.
   → [Why Python 2 vs Python 3 matters](https://realpython.com/python2-python3/)
 
-* ** Lightweight and Fast Startup**
+* **Lightweight and Fast Startup**
   In modern development, we aim for tools and systems that start quickly and don’t hog resources — especially for cloud deployments or microservices.
 
-* ** CI/CD Pipelines (Continuous Integration / Deployment)**
+* **CI/CD Pipelines (Continuous Integration / Deployment)**
   Teams use automated pipelines to test and deploy code. Consistency is *everything* here — flaky environments can ruin deployments.
 
 ---
 
-### So... Why Is This a Big Deal?
+### Why Is This a Big Deal?
 
 Well, software engineers work on all kinds of machines:
 
@@ -49,7 +49,7 @@ Even a tiny difference — like a missing library or a slightly older runtime ve
 
 ---
 
-### The Goal: Reproducibility & Consistency
+### The Goal:
 
 To fix this mess, we need a way to **package everything** your software needs — like the OS, the runtime, the dependencies — into a neat little box.
 

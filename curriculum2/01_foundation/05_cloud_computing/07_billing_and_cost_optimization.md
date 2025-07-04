@@ -1,13 +1,13 @@
 
 ---
 
-# AWS Billing—Avoiding Expensive Surprises
+### AWS Billing—Avoiding Expensive Surprises
 
 Welcome to the “rookies world” of cloud billing—yes, things can get expensive if you’re not careful.
 
 ---
 
-## Horror Stories & Wise Moves by Big Names
+### Horror Stories & Wise Moves by Big Names
 
 Plenty of developers accidentally leave resources running, only to return from vacation and find massive bills. Even big companies have had their learning moments:
 
@@ -18,7 +18,7 @@ The lesson? Even at scale, cloud costs can escalate fast—and real savings can 
 
 ---
 
-## AWS’S Pay–Per–Use Model is Tricky
+### AWS’S Pay–Per–Use Model is Tricky
 
 Your cloud bill could include separate charges for:
 
@@ -33,7 +33,7 @@ One service could explode into **10+ line items**, and you’re billed not just 
 
 ---
 
-## Always Shut Down Unused Resources
+### Always Shut Down Unused Resources
 
 Here’s your golden rule:
 
@@ -49,7 +49,7 @@ Pro tips:
 
 ---
 
-## Billing Alerts—Your Cloud Watchdog
+### Billing Alerts—Your Cloud Watchdog
 
 Never blindly trust your dashboard. Instead:
 
@@ -61,7 +61,7 @@ This simple step can save you from those dreaded ₹50,000 wake-up calls.
 
 ---
 
-## Quick Exercise
+### Quick Exercise
 
 Try this: (and do not worry it will not cost more than your cold coffee)
 

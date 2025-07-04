@@ -1,15 +1,15 @@
-# FastAPI Kickoff + Core Concepts
+### FastAPI Kickoff + Core Concepts
 
 Hey there! Welcome to your very first module on FastAPI! If you’ve ever wondered *how APIs actually work* behind the scenes or wanted to create one yourself from scratch—this is where the magic begins.
 FastAPI is like your friendly, super-efficient Python buddy that *loves* clean code, smart features, and doing things fast. And don’t worry if you’ve never worked with APIs before—we’ll take it slow, step-by-step.
 You’re about to write your first real web app, complete with automatic documentation and data validation. Sounds impressive? That’s because *you’re about to be impressive.*
 
 
-## What is FastAPI (and why should I care?)
+### What is FastAPI (and why should I care?)
 
 Let’s break it down:
 
-### FastAPI is…
+ **FastAPI is…**
 
 - A **Python web framework** for building **APIs** (like those used by your favorite apps—think Instagram, Zomato, or PayTM).
 - Designed for speed, clarity, and developer productivity.
@@ -43,9 +43,9 @@ Think of FastAPI as the Python equivalent of a smart assistant. You give it inst
 
 
 
-<br>
 
-##  Installation: FastAPI + Uvicorn (Ubuntu with uv)
+
+###  Installation: FastAPI + Uvicorn (Ubuntu with uv)
 
 We’ll install two packages:
 
@@ -62,7 +62,7 @@ uv add fastapi uvicorn
 ```
 <br>
 
-## Create Your First API (GET & POST)
+**Create Your First API (GET & POST)**
 
 ### What is a GET Request?
 A GET request is used to fetch data from the server.
@@ -161,7 +161,7 @@ curl -X POST "http://127.0.0.1:8000/greet?name=Alex"
 ```
 <br>
 
-## Path & Query Parameters
+### Path & Query Parameters
 
 When you build an API, you’re basically saying:
 “Hey user, give me some info, and I’ll do something cool with it.”
@@ -292,7 +292,7 @@ Try:
 ```
 <br>
 
-## What Is a Pydantic Model (and Why Should You Care?)
+### What Is a Pydantic Model (and Why Should You Care?)
 Imagine you're building a form where users can sign up with their name, email, and password. You want to make sure:
 - The name is a string
 - The email looks like an email
@@ -304,9 +304,9 @@ Pydantic is a Python library that helps you define and validate data using Pytho
 And the best part? FastAPI is built to work seamlessly with it.
 Think of Pydantic as a super-smart gatekeeper for your API—only allowing clean, valid data through.
 
-## Pydantic vs Dataclasses
+### Pydantic vs Dataclasses
 
-### pydantic
+ **pydantic**
 
 ```python
 from pydantic import BaseModel, Field
@@ -337,7 +337,7 @@ user = User(id="1", name="Alice", age="30")  # ❌ TypeError in strict use
 ❌ No parsing or validation — types are not enforced at runtime.
 
 
-## How Pydantic Works in FastAPI
+### How Pydantic Works in FastAPI
 Let’s say you’re creating a /register route that accepts JSON data like:
 
 ```python
@@ -383,11 +383,11 @@ FastAPI will:
 
 >>*"learn more about Pydantic and BaseModels from [pydantic official documentation](https://docs.pydantic.dev/latest/concepts/models/)"*
 
-<br>
 
-## Mini Tasks: Practice What You’ve Learned
 
-### Hello User API
+### Mini Tasks: Practice What You’ve Learned
+
+ **Hello User API**
 
 ```python
 @app.get("/hello")
@@ -423,18 +423,18 @@ def register(user: RegisterModel):
     return {"msg": f"{user.username} registered!"}
 ```
 
-<br>
 
-## Also Try These Out!
+
+### Also Try These Out!
 
 1. **Create a greeting API** that accepts name as a query parameter and returns a custom message.
 2. **Build a calculator**: Create a POST route that receives two numbers and an operator (`+`, `-`, `*`, `/`) and returns the result.
 3. **User info fetcher**: Make a path parameter API like `/user/123` that returns a mock profile for that user ID.
 4. **Mini notes app**: Use a Pydantic model to accept a title and body. Return a formatted note as a response.
 
-<br>
 
-## Wrapping Up: You’ve Got This!
+
+### Wrapping Up: You’ve Got This!
 
 You’ve now learned how to:
 

@@ -1,4 +1,4 @@
-## **Lesson 1: Why Tabular Data Matters**
+### Why Tabular Data Matters
 
 You’ve probably seen or worked with tables before—whether it’s a list of students in class, your monthly expenses in a spreadsheet, or a basic contact list. All of these are examples of tabular data.
 
@@ -12,7 +12,7 @@ Try to open any spreadsheet on your system and ask yourself: what’s stored in 
 
 ---
 
-## **Lesson 2: Why We Use Relational Databases**
+### Why We Use Relational Databases
 
 Let’s say you’re working with a lot of data—maybe a list of customers, plus another list showing their purchases. If you try to store everything in one giant table, it becomes a mess fast. You’ll have repeated info all over the place, and small changes (like a phone number update) will become a pain.
 
@@ -26,7 +26,7 @@ Look up how SQLite connects two tables using a common column like `customer_id`.
 
 ---
 
-## **Lesson 3: A Quick Tour of Relational Database Systems**
+### Relational Database Systems
 
 There are many tools out there that help you store and manage tabular data using this relational model. Some are big and powerful, used by large companies. Others are lightweight and perfect for beginners or small projects.
 
