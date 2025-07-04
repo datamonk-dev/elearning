@@ -62,6 +62,8 @@ These define **clear steps and dependencies** like a flowchart.
 * Each node = a task
 * Arrows = "run this after that"
 
+> step 1 >> step 2 >> step 3 >> step 4
+
 Popular with **Apache Airflow**
 
 > Think of it like a flowchart for data jobs. You can see what depends on what and trace failures.
@@ -87,7 +89,7 @@ Used in tools like **Dagster** and **Prefect**. Here, you define **what data ass
 | **Airflow** | Industry standard, flexible, widely used        |
 | **Dagster** | Modern, asset-focused, great observability      |
 | **Prefect** | Developer-friendly, Python-native, simple setup |
-| **Luigi**   | Older but battle-tested for ETL workflows       |
+| **Flyte**   | Modern, backed by CNCF and for training ML model|
 
 Each of these helps you build, schedule, and monitor workflows—but they think about them a little differently.
 

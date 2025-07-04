@@ -166,7 +166,7 @@ Now comes the fun part—**turning those insights into visuals** using `matplotl
 
 We’re going to answer questions that real-world teams (like product managers or analysts) might ask.
 
-Here are **8 questions**—4 we’ll guide you through, and 4 you’ll try yourself!
+Here are **8 questions**— 4 we’ll guide you through, and 4 you’ll try yourself!
 
 ---
 

@@ -31,7 +31,7 @@ That sounds scary. But it’s just a fancy term for a **flowchart of tasks** tha
  Example:
 
 ```plaintext
-[Extract raw CSV] → [Clean Data] → [Load to DB] → [Send Slack Alert]
+[Extract raw CSV] >> [Clean Data] >> [Load to DB] >> [Send Slack Alert]
 ```
 
 Airflow lets you write this using **Python code**, so your workflows are version-controlled, testable, and flexible.
