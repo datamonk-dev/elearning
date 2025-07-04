@@ -15,7 +15,7 @@ This is about **analytics**.
 
 It's time to meet DuckDB.
 
-## The Situation: Instant Answers, Not Infrastructure
+### The Situation: Instant Answers, Not Infrastructure
 
 You're working with data scientists.
 
@@ -33,7 +33,7 @@ Your job?
 
 And you need answers **now**.
 
-## Scene 1: The Analyst That Lives in Your Notebook
+### Scene 1: The Analyst That Lives in Your Notebook
 
 No server to spin up. No database to host.
 
@@ -59,7 +59,7 @@ print(result)
 
 Yep—you just ran a grouped query on a 10-million-row file without loading it into a DataFrame. DuckDB **pushes down** queries into the file.
 
-## Scene 2: Columnar Storage Magic
+### Scene 2: Columnar Storage Magic
 
 Why is it so fast?
 
@@ -93,7 +93,7 @@ result = con.execute("""
 
 No external database. No network delay. Just raw, local analytics.
 
-## Scene 3: DuckDB's Sweet Spot
+### Scene 3: DuckDB's Sweet Spot
 
 Here's where DuckDB *shines*:
 
@@ -110,7 +110,7 @@ It's a scalpel, not a hammer.
 
 DuckDB is **the tool** when you want to slice through big static data quickly—especially in a Jupyter notebook or Python script.
 
-## Try This Out
+### Try This Out
 
 1. Install DuckDB in Python:
 
@@ -129,7 +129,7 @@ pip install duckdb
 
 5. Benchmark it against Pandas and PostgreSQL.
 
-## What Just Happened?
+### What Just Happened?
 
 You didn't need a server.
 

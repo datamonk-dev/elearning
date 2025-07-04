@@ -3,7 +3,7 @@
 
 # DuckDB in Data Engineering
 
-## Meet DuckDB: The SQL Powerhouse for Your Laptop
+### Meet DuckDB: The SQL Powerhouse for Your Laptop
 
 You’ve already used **SQLite** for local testing and learned how **PostgreSQL** powers serious production pipelines. Now it’s time to meet a rising star in the data world: **DuckDB**.
 
@@ -11,38 +11,38 @@ DuckDB is often called the *“SQLite for analytics”*—but that’s undersell
 
 ---
 
-## Why DuckDB Is a Big Deal
+### Why DuckDB Is a Big Deal
 
 Here’s why DuckDB has quickly become a go-to tool for modern data engineers:
 
-###  In-Process & Embedded
+####  In-Process & Embedded
 
 DuckDB runs inside your application—no server setup, no daemon to manage.
  [What does "in-process" mean? (Wikipedia)](https://en.wikipedia.org/wiki/In-process)
 
-### ⚡ Designed for Analytics Workloads
+#### ⚡ Designed for Analytics Workloads
 
 DuckDB is optimized for **OLAP** (Online Analytical Processing) tasks like aggregations and joins, not transactional inserts.
  [What is OLAP? (IBM)](https://www.ibm.com/cloud/learn/olap)
 
-###  Columnar Storage Engine
+####  Columnar Storage Engine
 
 Unlike row-based databases, DuckDB stores data in **columns**, which makes it much faster for analytical queries.
  [Column-oriented DBs Explained (Databricks)](https://www.databricks.com/glossary/columnar-database)
 
-### Vectorized Execution
+#### Vectorized Execution
 
 DuckDB processes data in batches (or vectors), greatly improving CPU efficiency.
  [Vectorized Query Execution (DuckDB Docs)](https://duckdb.org/docs/architecture/vectorized_execution.html)
 
-###  Native Support for Modern File Formats
+####  Native Support for Modern File Formats
 
 You can query files like **Parquet** or **CSV** directly, without importing them into a database.
  [What is Parquet? (Apache Docs)](https://parquet.apache.org/documentation/latest/)
 
 ---
 
-## When to Use DuckDB
+### When to Use DuckDB
 
 DuckDB is perfect for:
 
@@ -60,7 +60,7 @@ DuckDB is perfect for:
 
 ---
 
-## DuckDB vs SQLite vs Postgres: Quick Comparison
+### DuckDB vs SQLite vs Postgres: Quick Comparison
 
 | Feature         | SQLite         | PostgreSQL         | DuckDB             |
 | --------------- | -------------- | ------------------ | ------------------ |
@@ -74,7 +74,7 @@ DuckDB is perfect for:
 
 ---
 
-## Where You’ll See DuckDB in Action
+### Where You’ll See DuckDB in Action
 
 DuckDB is often used in:
 
@@ -88,17 +88,5 @@ DuckDB is often used in:
 
 * **Machine learning prep** when datasets are too big for memory but still need wrangling
   [Data Wrangling for ML (DataCamp)](https://www.datacamp.com/tutorial/data-wrangling-python)
-
----
-
-## TL;DR
-
-DuckDB gives you SQL superpowers—locally.
-
-It’s like if SQLite went to the gym, trained for analytics, and came back ready to handle big data files without breaking a sweat. It doesn’t replace tools like Postgres in production, but for everyday querying, exploration, and notebook work, it’s a total game-changer.
-
-> If you're working with files, love SQL, and hate overhead—DuckDB is going to feel like magic.
-
- [Official DuckDB Website](https://duckdb.org/)
 
 ---

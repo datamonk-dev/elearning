@@ -15,7 +15,7 @@ Let’s walk through how to:
 
 ---
 
-##  1. Quick Setup (Local – Docker Recommended)
+###  1. Quick Setup (Local – Docker Recommended)
 
 A super easy way to get started:
 
@@ -36,7 +36,7 @@ Check out the **Data Engineer Academy** walkthrough — it covers Docker, pip in
 
 ---
 
-##  2. Load the Sakila Dataset
+###  2. Load the Sakila Dataset
 
 To add Sakila (or similar real-world data):
 
@@ -48,9 +48,9 @@ Bonus: YouTube has a clear video showing how to load Sakila from MySQL into Supe
 
 ---
 
-##  3. Create Charts with Sakila: Real-World Examples
+###  3. Create Charts with Sakila: Real-World Examples
 
-### Example A: Popular Movie Genres
+#### Example A: Popular Movie Genres
 
 **SQL Lab → Explore** with this query:
 
@@ -70,7 +70,7 @@ ORDER BY rentals DESC;
 * X = `category`
 * Y = `rentals`
 
-### Example B: Rentals Over Time
+#### Example B: Rentals Over Time
 
 ```sql
 SELECT DATE(rental_date) AS day, COUNT(*) AS rentals
@@ -85,7 +85,7 @@ Want to go further? The official Superset docs show full dashboard creation and 
 
 ---
 
-##  Want Visual Walkthroughs?
+###  Want Visual Walkthroughs?
 
 Here are two helpful YouTube guides with interactive demos:
 
@@ -95,27 +95,27 @@ Here are two helpful YouTube guides with interactive demos:
 
 ---
 
-## Try This Out! \:test\_tube:
+### Try This Out!:
 
 Ready to get hands-on with Sakila in Superset? Try these beginner-friendly tasks:
 
-### 1.  Top 5 Rented Genres
+#### 1.  Top 5 Rented Genres
 
 Write a SQL query, then visualize with a bar chart. Bonus: filter by most recent quarter.
 
-### 2.  Avg Rental Duration by Genre
+#### 2.  Avg Rental Duration by Genre
 
 Calculate `(return_date – rental_date)` and graph it as a horizontal bar chart.
 
-### 3.  Most Active Customer
+#### 3.  Most Active Customer
 
 Find top 10 customers by rental count and use a pie or bar chart.
 
-### 4.  Rentals Over Time
+#### 4.  Rentals Over Time
 
 Use a line chart with a rolling average filter (example in tutorials).
 
-### 5.  Add an Interactive Filter (via Jinja)
+#### 5.  Add an Interactive Filter (via Jinja)
 
 Explore the Jinja templates guide on Medium to make dynamic, interactive dashboards ([youtube.com][3], [medium.com][6]).
 

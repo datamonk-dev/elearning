@@ -7,7 +7,7 @@ Delta Lake combines the scalability and efficiency of **Parquet** with powerful 
 
 ---
 
-## 1. ACID Transactions
+### 1. ACID Transactions
 
 Delta Lake ensures data is written **safely and consistently**, just like a traditional database:
 
@@ -22,7 +22,7 @@ This is especially useful for batch or streaming pipelines that run frequently.
 
 ---
 
-## 2. Time Travel (Data Versioning)
+### 2. Time Travel (Data Versioning)
 
 Every write creates a new **version** of your table, enabling **snapshots over time**.
 
@@ -37,7 +37,7 @@ It’s like having **undo history** for your data.
 
 ---
 
-## 3. Schema Evolution & Enforcement
+### 3. Schema Evolution & Enforcement
 
 Delta Lake enforces schemas to maintain consistency—but also lets you **evolve** when your data changes.
 
@@ -48,7 +48,7 @@ Delta Lake enforces schemas to maintain consistency—but also lets you **evolve
 
 ---
 
-## 4. Efficient Storage & Metadata Pruning
+### 4. Efficient Storage & Metadata Pruning
 
 Tables are stored as **Parquet files**, with added **file-level metadata** for speed.
 
@@ -60,7 +60,7 @@ Tables are stored as **Parquet files**, with added **file-level metadata** for s
 
 ---
 
-## 5. Parquet-Based, Interoperable Format
+### 5. Parquet-Based, Interoperable Format
 
 Parquet is an open, columnar data storage format. With Delta Lake, you gain:
 
@@ -71,7 +71,7 @@ Parquet is an open, columnar data storage format. With Delta Lake, you gain:
 
 ---
 
-## 6. Streaming + Batch Support & Atomic Writes
+### 6. Streaming + Batch Support & Atomic Writes
 
 Delta Lake tables can handle **real-time streaming writes** along with batch writes—both safely.
 
@@ -82,7 +82,7 @@ Delta Lake tables can handle **real-time streaming writes** along with batch wri
 
 ---
 
-## 7. Transaction Log & Table History
+### 7. Transaction Log & Table History
 
 Your table maintains a `_delta_log` directory. Each transaction is logged in JSON, enabling:
 
@@ -94,7 +94,7 @@ Your table maintains a `_delta_log` directory. Each transaction is logged in JSO
 
 ---
 
-## 8. Schema & Partition Evolution
+### 8. Schema & Partition Evolution
 
 You can not only change schema, but also:
 
@@ -105,7 +105,7 @@ You can not only change schema, but also:
 
 ---
 
-## Why Delta Lake Matters
+### Why Delta Lake Matters
 
 Together, Delta Lake gives you:
 
@@ -117,7 +117,7 @@ Together, Delta Lake gives you:
 
 ---
 
-## What’s Next?
+### What’s Next?
 
 In the next stage, we’ll apply all this using **Polars**, turning your weather ETL project into a polished, versioned, scalable data pipeline—without writing a single line of SQL.
 

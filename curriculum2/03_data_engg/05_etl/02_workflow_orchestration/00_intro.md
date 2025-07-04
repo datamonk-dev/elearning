@@ -5,7 +5,7 @@
 
 ---
 
-## What Is Workflow Orchestration?
+### What Is Workflow Orchestration?
 
 Imagine you’re running a **restaurant kitchen**. You don’t just toss ingredients into the air and hope a meal appears. You follow a recipe:
 
@@ -22,7 +22,7 @@ That’s exactly what **workflow orchestration** does in data engineering.
 
 ---
 
-## Why Does It Matter?
+### Why Does It Matter?
 
 Here’s the deal: as your data work scales, running scripts manually just doesn’t cut it anymore.
 
@@ -51,11 +51,11 @@ With orchestration, this entire chain is **monitored**, steps only run when prev
 
 ---
 
-##  Different Orchestration Models
+###  Different Orchestration Models
 
 There are two main styles of thinking about orchestration today:
 
-###  DAG-Based (Directed Acyclic Graphs)
+####  DAG-Based (Directed Acyclic Graphs)
 
 These define **clear steps and dependencies** like a flowchart.
 
@@ -70,7 +70,7 @@ Popular with **Apache Airflow**
 
 ---
 
-###  Asset-Based (Declarative)
+####  Asset-Based (Declarative)
 
 Used in tools like **Dagster** and **Prefect**. Here, you define **what data assets** you’re working with (like tables or files), and the tool figures out the rest.
 
@@ -82,7 +82,7 @@ Used in tools like **Dagster** and **Prefect**. Here, you define **what data ass
 
 ---
 
-##  Popular Tools You’ll Meet
+###  Popular Tools You’ll Meet
 
 | Tool        | What It’s Known For                             |
 | ----------- | ----------------------------------------------- |
@@ -95,27 +95,27 @@ Each of these helps you build, schedule, and monitor workflows—but they think 
 
 ---
 
-## Where You'll See It in Real Life
+### Where You'll See It in Real Life
 
-### ETL Jobs
+#### ETL Jobs
 
 Orchestrate extract → transform → load steps from raw logs to analytics dashboards.
 
-### Dashboard Updates
+#### Dashboard Updates
 
 Refresh Looker/Power BI/Metabase reports daily or hourly.
 
-### ML Pipelines
+#### ML Pipelines
 
 Retrain a model weekly, evaluate performance, deploy if better.
 
-### Alerts & Cleanups
+#### Alerts & Cleanups
 
 Send Slack alerts when jobs fail. Clean up temp data nightly.
 
 ---
 
-## A Day in the Life of an Orchestrated Pipeline
+### A Day in the Life of an Orchestrated Pipeline
 
 > **You work for a streaming service.** Every day at 2 AM:
 
@@ -132,7 +132,7 @@ That’s orchestration in action.
 
 ---
 
-## So,
+### So,
 
 Workflow orchestration is the **heartbeat of modern data systems**. It keeps everything in sync, ensures quality, and frees you from manual, error-prone tasks.
 

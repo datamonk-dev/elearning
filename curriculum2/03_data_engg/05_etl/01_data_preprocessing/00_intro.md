@@ -11,7 +11,7 @@ Let’s dive into what it really means in practice and how to do it effectively.
 
 ---
 
-## What Is Data Preprocessing (in the Real World)?
+### What Is Data Preprocessing (in the Real World)?
 
 Data preprocessing means taking raw, often messy data and turning it into a format that's **clean, consistent, and usable** for software systems, analytics tools, or machine learning models.
 
@@ -26,7 +26,7 @@ This isn’t just theory—it’s code that runs in cron jobs, Airflow pipelines
 
 ---
 
-## How Big (and Messy) Can Data Get?
+### How Big (and Messy) Can Data Get?
 
 Here’s the deal—real-world data rarely looks like textbook examples. You’ll face:
 
@@ -49,7 +49,7 @@ If you build an ML model or a report on this without cleaning it—you’ll get 
 
 ---
 
-##  Real Impact: When Dirty Data Breaks Things
+###  Real Impact: When Dirty Data Breaks Things
 
 **True Story: Knight Capital Group**
 In 2012, a Wall Street trading firm accidentally re-used old testing code in production. It made **automated stock trades based on incorrect configuration data**, and within **45 minutes, they lost \$440 million**.
@@ -65,26 +65,26 @@ This is why **preprocessing is a production concern**, not just a data science s
 
 ---
 
-##  Real Dev Examples
+###  Real Dev Examples
 
-###  In Backend Systems
+####  In Backend Systems
 
 * Sanitize user-submitted data before writing to your DB
 * Validate timestamp formats and remove garbage logs in ingestion services
 
-###  In Data Pipelines
+####  In Data Pipelines
 
 * Clean batch data from S3 using Python, Polars, or Spark
 * Standardize JSON event data before storing in a data lake
 
-###  In ML/Analytics Work
+####  In ML/Analytics Work
 
 * Scale numeric values (like salaries) before modeling
 * One-hot encode categories like payment types for training a model
 
 ---
 
-## Wrapping Up: Clean Data Is Code That Runs Smoothly
+### Wrapping Up: Clean Data Is Code That Runs Smoothly
 
 Let’s be real: Most bugs in production data apps aren’t because of failed algorithms—they’re because of **weird, unexpected, inconsistent data** slipping through.
 

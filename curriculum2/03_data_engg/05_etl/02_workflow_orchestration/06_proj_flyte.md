@@ -6,7 +6,7 @@ This project is a complete Flyte-based workflow orchestration system to fetch, p
 
 > **For local setup follow this guide - [Installation](https://www.union.ai/docs/flyte/user-guide/getting-started/local-setup/)**
 
-##  Project Structure
+###  Project Structure
 
 ```
 weather_flyte_project/
@@ -24,7 +24,7 @@ weather_flyte_project/
 
 ---
 
-## Key Concepts
+### Key Concepts
 
 Flyte separates your pipeline into **tasks** and **workflows**, with full support for containerized execution.
 
@@ -34,11 +34,11 @@ Learn more:
 
 ---
 
-## Workflow Breakdown (`main_wf.py`)
+### Workflow Breakdown (`main_wf.py`)
 
 > [A must read before starting this project](https://www.union.ai/docs/flyte/user-guide/getting-started/understanding-the-code/)
 
-### ImageSpec
+#### ImageSpec
 
 ```python
 image_spec = fl.ImageSpec(
@@ -59,9 +59,9 @@ FLYTE_IMAGE_REGISTRY=ghcr.io/your-docker-username/weather-pipeline
 
 ---
 
-### Tasks
+#### Tasks
 
-#### 1. `setup_database`
+1. `setup_database`
 
 ```python
 @fl.task()
@@ -73,7 +73,7 @@ Initializes the required database tables (`weather`, `daily_weather`, `global_we
 
 * [Read more on tasks]](https://www.union.ai/docs/flyte/user-guide/core-concepts/tasks/)
 
-#### 2. `fetch_weather`
+2. `fetch_weather`
 
 ```python
 @fl.task()
@@ -83,7 +83,7 @@ def fetch_weather(city: str, date: str):
 
 Fetches hourly weather data from WeatherAPI and stores it into the `weather` table.
 
-#### 3. `fetch_daily_weather`
+3. `fetch_daily_weather`
 
 ```python
 @fl.task()
@@ -93,7 +93,7 @@ def fetch_daily_weather(city: str):
 
 Aggregates hourly data to calculate daily average temperature and humidity.
 
-#### 4. `global_weather`
+4. `global_weather`
 
 ```python
 @fl.task()
@@ -105,7 +105,7 @@ Computes global average weather data across multiple cities and stores in `globa
 
 ---
 
-### Workflow
+#### Workflow
 
 ```python
 @fl.workflow
@@ -123,7 +123,7 @@ This is your orchestrator: it defines the sequence of tasks.
 
 ---
 
-## pyproject.toml
+### pyproject.toml
 
 ```toml
 [project]
@@ -143,7 +143,7 @@ uv pip install -r uv.lock
 > [Again refer this link to understand about this file](https://www.union.ai/docs/flyte/user-guide/getting-started/understanding-the-code/)
 ---
 
-## Utilities Overview (`utils/`)
+### Utilities Overview (`utils/`)
 
 | File                | Purpose                                        |
 | ------------------- | ---------------------------------------------- |
@@ -155,7 +155,7 @@ uv pip install -r uv.lock
 
 ---
 
-## Running the Pipeline
+### Running the Pipeline
 
 1. **Add `.env` with your weather API:**
 

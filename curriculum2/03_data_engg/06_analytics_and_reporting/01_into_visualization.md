@@ -1,7 +1,7 @@
 
 ---
 
-#  Tools & Solutions for Data Visualization
+###  Tools & Solutions for Data Visualization
 
 Now that you know *why* visualization matters for a data engineer, let’s get to the **“how.”**
 
@@ -11,7 +11,7 @@ Time to bring that data to life—with **charts**, **dashboards**, and **interac
 
 ---
 
-##  Let’s Talk About Graphs (But Keep It Chill)
+###  Let’s Talk About Graphs (But Keep It Chill)
 
 There are dozens of chart types—but you don’t need to memorize them all.
 
@@ -30,7 +30,7 @@ Check this out:  [From Data to Viz](https://www.data-to-viz.com/)
 
 ---
 
-##  SQL Is Your Visualization Superpower
+###  SQL Is Your Visualization Superpower
 
 Even when you’re using tools with fancy drag-and-drop UIs, **it’s still SQL** doing the heavy lifting underneath.
 
@@ -40,7 +40,7 @@ Let’s see how it actually works behind the scenes…
 
 ---
 
-###  Imagine You Want This Chart:
+####  Imagine You Want This Chart:
 
 > **“Top 5 Customers by Rental Spend”**
 > A bar chart showing names on the X-axis, and total spending on the Y-axis.
@@ -74,7 +74,7 @@ Boom—this is the logic behind that chart you’ll drag into a dashboard!
 
 ---
 
-##  Dimensions vs Metrics: Know the Difference
+###  Dimensions vs Metrics: Know the Difference
 
 > A concept that trips people up—but it’s actually simple once you see it.
 
@@ -90,7 +90,7 @@ In SQL:
 
 ---
 
-## Try This – The Stakeholder Has a Question...
+### Try This – The Stakeholder Has a Question...
 
 > You’re working as a junior data engineer at a movie rental company (using Sakila dataset again!!).
 >

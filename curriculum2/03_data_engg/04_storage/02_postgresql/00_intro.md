@@ -3,7 +3,7 @@
 
 # PostgreSQL in Data Engineering
 
-## Welcome to the World of PostgreSQL!
+### Welcome to the World of PostgreSQL!
 
 So, you’ve made it this far on your data engineering journey—nice! Now it’s time to step into the world of **PostgreSQL** (or **Postgres** for short), one of the most powerful and beloved databases used by data engineers and backend developers around the globe.
 
@@ -16,7 +16,7 @@ Don’t worry if it sounds intense—we’ll take it step by step. Let’s explo
 
 ---
 
-## Why PostgreSQL Matters in Data Engineering
+### Why PostgreSQL Matters in Data Engineering
 
 In a real-world data pipeline, you’re often dealing with *a lot* of data: customer transactions, event logs, product catalogs, IoT device signals—you name it. Postgres gives you the power to **store, query, and manage** that data reliably and efficiently.
 
@@ -32,7 +32,7 @@ It’s like having a Swiss Army knife for managing structured data.
 
 ---
 
-## Want to Brush Up on SQL Fundamentals?
+### Want to Brush Up on SQL Fundamentals?
 
 We’re focusing on how PostgreSQL fits into the data engineering world, so we won’t re-teach the basics of SQL here.
 
@@ -45,7 +45,7 @@ Feel free to spend some time there before diving in here—it’ll make everythi
 
 ---
 
-## Real-World Use Cases
+### Real-World Use Cases
 
 Wondering where you’d see PostgreSQL in action?
 
@@ -58,7 +58,7 @@ If you're ever working on a project that needs data you can *trust* and *query f
 
 ---
 
-## Tools & Ecosystem You’ll Bump Into
+### Tools & Ecosystem You’ll Bump Into
 
 As you move forward in your data journey, you’ll probably hear about:
 
@@ -69,7 +69,7 @@ As you move forward in your data journey, you’ll probably hear about:
 
 ---
 
-## Try This Out!
+### Try This Out!
 
 Ready to flex your Postgres muscles? Here are a few beginner-friendly tasks to help you practice:
 

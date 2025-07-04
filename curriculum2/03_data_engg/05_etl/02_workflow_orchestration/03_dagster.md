@@ -5,7 +5,7 @@
 
 ---
 
-## What Is Dagster?
+### What Is Dagster?
 
 Dagster is a **modern workflow orchestration tool** built with data engineers in mind.
 
@@ -18,7 +18,7 @@ It’s like saying:
 
 ---
 
-## Asset-Based Workflow
+### Asset-Based Workflow
 
 This is Dagster’s biggest shift from traditional tools.
 
@@ -46,7 +46,7 @@ Dagster tracks the **lineage**, freshness, and state of each asset.
 
 ---
 
-##  More Transparency, Better Debugging
+###  More Transparency, Better Debugging
 
 Dagster puts a **huge focus on observability**—meaning it’s easy to understand what happened, why, and where.
 
@@ -62,7 +62,7 @@ It even lets you set up **asset materialization logs**—you’ll know when each
 
 ---
 
-## Example: Weekly Product Report
+### Example: Weekly Product Report
 
 Imagine a pipeline like this:
 
@@ -82,7 +82,7 @@ It's like version control for your data outputs.
 
 ---
 
-## Limitations of Dagster (for now)
+### Limitations of Dagster (for now)
 
 Dagster is fantastic—but like any tool, it has trade-offs.
 
@@ -98,7 +98,7 @@ Here are a few worth noting:
 
 ---
 
-## Try This Out! (Dagster Style)
+### Try This Out! (Dagster Style)
 
 Here are some beginner-friendly tasks to help you understand Dagster’s mindset:
 
@@ -119,7 +119,7 @@ Here are some beginner-friendly tasks to help you understand Dagster’s mindset
 
 ---
 
-## Learn More
+### Learn More
 
 * [Dagster Asset Documentation](https://docs.dagster.io/concepts/assets/software-defined-assets)
 * [Dagster Examples on GitHub](https://github.com/dagster-io/dagster/tree/master/examples)

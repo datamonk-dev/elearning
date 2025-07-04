@@ -15,7 +15,7 @@ The answer lies in **compression**—and ClickHouse has some amazing tools up it
 
 ---
 
-## Why Does Memory Matter?
+### Why Does Memory Matter?
 
 Think of your computer’s memory like your study table. The less cluttered it is, the easier it is to work. Similarly, when your system handles compressed data, it:
 
@@ -27,7 +27,7 @@ So saving memory isn’t just a nice bonus—it’s **essential** to making your
 
 ---
 
-## ClickHouse and Compression: A Smart Duo
+### ClickHouse and Compression: A Smart Duo
 
 ClickHouse uses **specialized codecs** (Thinking what codecs mean? Search it on google!) to compress your data while storing it. These aren’t general-purpose compression tools like ZIP files. These are **smart codecs** that know how to handle **patterns** in data.
 
@@ -35,11 +35,11 @@ Let’s explore them one by one—don’t worry, we’ll keep it super clear and
 
 ---
 
-## 🔹 Delta Codec
+### 🔹 Delta Codec
 
 The `Delta` codec stores **differences between consecutive numbers**, instead of the full values.
 
-### Imagine this column of timestamps:
+#### Imagine this column of timestamps:
 
 ```
 Original:   100, 102, 104, 106
@@ -60,11 +60,11 @@ That’s **much smaller** to store and faster to scan. This works great for:
 [Read More ](https://clickhouse.com/docs/sql-reference/statements/create/table#delta)
 ---
 
-## 🔹 DoubleDelta Codec
+### 🔹 DoubleDelta Codec
 
 This one takes it up a notch. It compresses the **change in the change**—yes, it sounds wild, but stay with me.
 
-### Example:
+#### Example:
 
 ```
 Original:      100, 103, 106, 109
@@ -84,11 +84,11 @@ temperature Int32 CODEC(DoubleDelta)
 [Read More](https://clickhouse.com/docs/sql-reference/statements/create/table#doubledelta)
 ---
 
-## 🔹 GCD Codec
+### 🔹 GCD Codec
 
 GCD stands for **Greatest Common Divisor**. This one is super smart for values that share a mathematical pattern.
 
-### Example:
+#### Example:
 
 ```
 Original:   24, 28, 16, 24, 8
@@ -110,7 +110,7 @@ Great for:
 [Read More](https://clickhouse.com/docs/sql-reference/statements/create/table#gcd)
 ---
 
-## 🔹 Gorilla Codec
+### 🔹 Gorilla Codec
 
 This one is designed specifically for **time series data**, especially floating-point numbers like CPU usage or temperature.
 
@@ -129,7 +129,7 @@ cpu_load Float32 CODEC(Gorilla)
 [Read More](https://clickhouse.com/docs/sql-reference/statements/create/table#gorilla)
 ---
 
-## Real-World Analogy: Packing Your Bag Efficiently
+### Real-World Analogy: Packing Your Bag Efficiently
 
 Imagine you're packing a suitcase. Instead of throwing in your clothes randomly, you:
 
@@ -141,11 +141,11 @@ That’s what these codecs do to your data. They **pack it smartly**, so it fits
 
 ---
 
-## Hands-On Memory Comparison (Try This!)
+### Hands-On Memory Comparison (Try This!)
 
 Let’s say you have two tables:
 
-### 1. Without compression:
+#### 1. Without compression:
 
 ```sql
 CREATE TABLE no_compression (
@@ -155,7 +155,7 @@ CREATE TABLE no_compression (
 ORDER BY id;
 ```
 
-### 2. With compression:
+#### 2. With compression:
 
 ```sql
 CREATE TABLE with_compression (
@@ -188,25 +188,25 @@ Less disk = faster reads = happier you.
 
 ---
 
-## Try This Out!:
+### Try This Out!:
 
 Let’s get hands-on and reinforce what you’ve learned.
 
 ---
 
-### 1. **Create Two Tables: With and Without Codecs**
+#### 1. **Create Two Tables: With and Without Codecs**
 
 Use the example above. Insert 1 million rows and compare their sizes using `system.parts`.
 
 ---
 
-### 2. **Guess the Best Codec**
+#### 2. **Guess the Best Codec**
 
 Pick a column type (like timestamps or float values) and *guess* which codec would compress it best. Then test it by creating sample tables with that codec and checking `bytes_on_disk`.
 
 ---
 
-### 3. **Read More about Codecs**
+#### 3. **Read More about Codecs**
 
 This is a great official link to bookmark:
 

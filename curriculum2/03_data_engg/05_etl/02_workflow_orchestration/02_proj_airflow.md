@@ -1,7 +1,7 @@
 
 ---
 
-# Rebuilding Our Weather ETL Project Using Apache Airflow
+### Rebuilding Our Weather ETL Project Using Apache Airflow
 
 In our data engineering end to end project, we built a complete ETL pipeline in Python that did the following:
 
@@ -13,7 +13,7 @@ Now, we’re going to level up by **automating the same workflow using Apache Ai
 
 ---
 
-## Step 1: Install Apache Airflow
+### Step 1: Install Apache Airflow
 
 Before we start building, we need to set up Airflow in our local environment.
 
@@ -31,7 +31,7 @@ Make sure to:
 
 ---
 
-## Step 2: Understand Your Existing Python Workflow
+### Step 2: Understand Your Existing Python Workflow
 
 Let’s quickly recall what we had in the Python version:
 
@@ -43,7 +43,7 @@ Now, with Airflow, we want to automate this exact logic.
 
 ---
 
-## Step 3: Break Down the Workflow into Airflow Tasks
+### Step 3: Break Down the Workflow into Airflow Tasks
 
 Airflow organizes workflows into **DAGs** (Directed Acyclic Graphs). Inside each DAG, we define **tasks**.
 
@@ -60,7 +60,7 @@ Each of these tasks can be wrapped in Airflow's `@task` decorator and defined in
 
 ---
 
-## Step 4: Define Your DAG
+### Step 4: Define Your DAG
 
 > **IMPORTANT** Create a new Python file in your Airflow DAGs folder, which was created when you installed Airflow. If you don't see a dags folder inside the Airflow directory, don't worry — just create one. And the path would look like airflow/dags/dag_file.py. Then inside the dag file use the @dag decorator to define your DAG.
 
@@ -73,7 +73,7 @@ Start by running it for a single city like `"Dispur"` and a specific date like `
 
 ---
 
-## Step 5: Use SQLite as Your Database (Optional but Easy)
+### Step 5: Use SQLite as Your Database (Optional but Easy)
 
 Instead of switching to PostgreSQL or MySQL, you can stick with **SQLite** for now to keep things simple. This works perfectly for prototyping, and your existing schema (weather, daily\_weather, global\_weather) already fits well.
 
@@ -86,7 +86,7 @@ You’ve already written clean and modular functions for this — now they just 
 
 ---
 
-## Step 6: Connect the DAG Tasks
+### Step 6: Connect the DAG Tasks
 
 In Airflow, use the `>>` operator to define task dependencies:
 
@@ -105,7 +105,7 @@ Make sure all these task calls are **inside your DAG function**, and the DAG its
 
 ---
 
-## Step 7: (Optional) Add Visualization as a Final Task
+### Step 7: (Optional) Add Visualization as a Final Task
 
 You can optionally create a final Airflow task to:
 
@@ -116,7 +116,7 @@ This would represent the **"Load"** part of the ETL — but in a more visual and
 
 ---
 
-## Step 8: Run Your Airflow Project
+### Step 8: Run Your Airflow Project
 
 Once your DAG is ready:
 
@@ -142,7 +142,7 @@ You can track the status, logs, and results of each task from the UI.
 
 ---
 
-## Future Improvements
+### Future Improvements
 
 Once the base pipeline works, you can:
 
@@ -153,7 +153,7 @@ Once the base pipeline works, you can:
 
 ---
 
-## Recap
+### Recap
 
 You've now learned how to:
 

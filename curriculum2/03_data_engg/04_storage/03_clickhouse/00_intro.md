@@ -1,7 +1,7 @@
 
 ---
 
-# Introduction to ClickHouse
+### Introduction to ClickHouse
 
 *A lightning-fast database designed for real-world data crunching*
 
@@ -13,19 +13,19 @@ Let’s dive in together!
 
 ---
 
-## What is ClickHouse?
+### What is ClickHouse?
 
 ClickHouse (short for **Clickstream Data Warehouse**) is a **column-oriented database** management system. That might sound technical, but hang in there—here’s what it really means:
 
 Most traditional databases store data *row by row*. ClickHouse, on the other hand, stores it *column by column*. This subtle difference makes a **huge** impact when you’re analyzing large datasets.
 
-### A real-world comparison:
+#### A real-world comparison:
 
 Imagine you have a giant Excel spreadsheet with millions of rows of taxi rides. You only want to analyze the "fare amount" column. A row-based database would scan through *every row* (and all its columns), but a column-based system like ClickHouse? It jumps directly to just the “fare amount” column. Way faster!
 
 ---
 
-## A Brief History: Where Did ClickHouse Come From?
+### A Brief History: Where Did ClickHouse Come From?
 
 ClickHouse was originally developed by **Yandex**, a major tech company in Russia (think of them as Russia’s Google). Back in **2009**, Yandex had a challenge: how to analyze user behavior (clickstreams) across their services—*fast*.
 
@@ -38,7 +38,7 @@ If you’re curious, you can explore their GitHub repo:
 
 ---
 
-## Who’s the Brain Behind It?
+### Who’s the Brain Behind It?
 
 Meet **Alexey Milovidov**—he's the original creator and lead developer of ClickHouse. Even today, he's deeply involved in its development.
 
@@ -46,11 +46,11 @@ What’s inspiring is that ClickHouse wasn’t just a passion project—it was a
 
 ---
 
-## Why ClickHouse for Data Engineering?
+### Why ClickHouse for Data Engineering?
 
 Great question. Let’s break this down with some relatable reasons:
 
-### 1. **It’s FAST. Seriously fast.**
+#### 1. **It’s FAST. Seriously fast.**
 
 ClickHouse is built for analytical queries. Want to calculate averages over billions of rows? It can return results in seconds—or even milliseconds.
 
@@ -62,13 +62,13 @@ This kind of query is where ClickHouse shines. While traditional databases might
 
 ---
 
-### 2. **It scales like a dream.**
+#### 2. **It scales like a dream.**
 
 You can start with a single machine and later expand to multiple nodes as your data grows. Whether you’re a startup or an enterprise, ClickHouse grows with you.
 
 ---
 
-### 3. **Ideal for OLAP workloads.**
+#### 3. **Ideal for OLAP workloads.**
 
 OLAP stands for Online Analytical Processing. In simpler terms: it’s used for **analyzing data**, not just storing it. Think dashboards, KPIs, time-series metrics, etc.
 
@@ -80,19 +80,19 @@ SELECT region, COUNT(*) FROM sales GROUP BY region;
 
 ---
 
-### 4. **It plays well with modern data tools.**
+#### 4. **It plays well with modern data tools.**
 
 ClickHouse integrates easily with tools like Apache Kafka (real-time data streams), Grafana (beautiful dashboards), and more. It fits beautifully into modern data stacks.
 
 ---
 
-### 5. **It’s open-source and developer-friendly.**
+#### 5. **It’s open-source and developer-friendly.**
 
 You don’t need to buy an expensive license. You can run it locally, on a cloud VM, or even inside Docker. The community is active, supportive, and constantly improving the ecosystem.
 
 ---
 
-## A Quick Getting Started Tip
+### A Quick Getting Started Tip
 
 You can try ClickHouse without installing anything using their **official playground**:
 👉 [https://play.clickhouse.com/](https://play.clickhouse.com/)
@@ -102,7 +102,7 @@ Or, to install locally, follow this quick-start guide:
 
 ---
 
-## You’ve Got This!
+### You’ve Got This!
 
 ClickHouse might seem like a big leap at first, but you’re already on the right path. The fact that you’re exploring new tools, asking the right questions, and eager to practice—that’s what real growth looks like.
 
@@ -112,13 +112,13 @@ Stick with it. You’ll be querying like a pro in no time!
 
 ---
 
-##  Try This Out!:
+###  Try This Out!:
 
 Let’s get hands-on. Here are some simple practice tasks to help you apply what you’ve just learned:
 
 ---
 
-### 1. **Explore the ClickHouse Playground**
+#### 1. **Explore the ClickHouse Playground**
 
 Head over to [https://play.clickhouse.com/](https://play.clickhouse.com/)
 Try running this query:
@@ -131,7 +131,7 @@ Can you modify it to group by `event_type`?
 
 ---
 
-### 2. **Install ClickHouse locally**
+#### 2. **Install ClickHouse locally**
 
 Follow this guide: [Quick Start Guide](https://clickhouse.com/docs/getting-started/quick-start/oss)
 Once installed, run:
@@ -148,14 +148,14 @@ SELECT version();
 
 ---
 
-### 3. **Understand column vs row-based**
+#### 3. **Understand column vs row-based**
 
 Write down (or Google) how data is stored in a row-based DB like PostgreSQL, and compare that to how ClickHouse stores it.
 Ask yourself: *Which is better for analytics? Why?*
 
 ---
 
-### 4. **Learn about OLAP vs OLTP**
+#### 4. **Learn about OLAP vs OLTP**
 
 Search “OLAP vs OLTP” and write a 3-line summary for yourself.
 Hint: OLAP = analytics, OLTP = transactions.
@@ -163,7 +163,7 @@ Here’s a good read: [OLAP vs OLTP](https://clickhouse.com/engineering-resource
 
 ---
 
-### 5. **Watch a talk by Alexey Milovidov**
+#### 5. **Watch a talk by Alexey Milovidov**
 
 See the creator himself explain the vision behind ClickHouse.
 Check this out: [https://youtu.be/CAS2otEoerM?si=6xMWYUjiHpTQ-8y6](https://youtu.be/CAS2otEoerM?si=6xMWYUjiHpTQ-8y6)

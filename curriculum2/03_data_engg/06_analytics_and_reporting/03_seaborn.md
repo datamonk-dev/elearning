@@ -10,7 +10,7 @@ If you're new to Python or data visualization in general, don't worry. You don�
 
 ---
 
-##  What Is Seaborn, Anyway?
+###  What Is Seaborn, Anyway?
 
 Think of Seaborn as a friendly layer on top of **Matplotlib** — Python’s classic charting library.
 But while Matplotlib is powerful, it can be… a bit picky and verbose.
@@ -26,7 +26,7 @@ Seaborn makes it *super easy* to create:
 
 ---
 
-##  Getting Started
+###  Getting Started
 
 Before anything else, make sure you’ve got Seaborn installed.
 
@@ -47,7 +47,7 @@ We’ll also use one of Seaborn’s built-in datasets — so no need to go hunti
 
 ---
 
-##  First Plot: Let's Draw a Line Chart
+###  First Plot: Let's Draw a Line Chart
 
 Let’s get our hands dirty (in a fun way). Here’s a simple example:
 
@@ -75,7 +75,7 @@ plt.show()
 
 ---
 
-##  Why Use Seaborn?
+###  Why Use Seaborn?
 
 Here’s why Seaborn is a favorite in data science and dev teams:
 
@@ -86,11 +86,11 @@ Here’s why Seaborn is a favorite in data science and dev teams:
 
 ---
 
-##  More Plot Types You’ll Love
+###  More Plot Types You’ll Love
 
 Here’s a quick sampler of what else you can do:
 
-### 1. Bar Plot
+#### 1. Bar Plot
 
 ```python
 tips = sns.load_dataset('tips')
@@ -102,7 +102,7 @@ plt.show()
 
 ---
 
-### 2. Histogram
+#### 2. Histogram
 
 ```python
 sns.histplot(tips['total_bill'], bins=20)
@@ -113,7 +113,7 @@ plt.show()
 
 ---
 
-### 3. Heatmap
+#### 3. Heatmap
 
 ```python
 corr = tips.corr(numeric_only=True)
@@ -125,7 +125,7 @@ plt.show()
 
 ---
 
-##  Little Gotchas (That Everyone Trips Over)
+###  Little Gotchas (That Everyone Trips Over)
 
 Don’t worry if things don’t work the first time — it happens to all of us. A few tips:
 
@@ -135,7 +135,7 @@ Don’t worry if things don’t work the first time — it happens to all of us.
 
 ---
 
-##  Want to Go Deeper?
+###  Want to Go Deeper?
 
 Here are some fantastic resources when you’re ready to level up:
 
@@ -148,23 +148,23 @@ You’ll usually find a great working example!
 
 ---
 
-##  Try This Out!:
+###  Try This Out!:
 
 Let’s get you practicing! Try these beginner-friendly tasks to build your skills:
 
-### 1. Plot a Histogram of Tip Amounts
+#### 1. Plot a Histogram of Tip Amounts
 
 Use the `tips` dataset and show how tip values are distributed.
 
-### 2. Compare Total Bills by Time of Day
+#### 2. Compare Total Bills by Time of Day
 
 Use a bar chart to compare lunch vs dinner bills (`time` column in `tips`).
 
-### 3. Draw a Box Plot of Total Bill by Day
+#### 3. Draw a Box Plot of Total Bill by Day
 
 Box plots help you understand how values spread out and spot outliers.
 
-### 4. Customize a Heatmap
+#### 4. Customize a Heatmap
 
 Use any numeric dataset, and change the color palette (e.g., `cmap='YlGnBu'`).
 

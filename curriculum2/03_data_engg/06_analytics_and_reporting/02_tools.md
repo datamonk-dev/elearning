@@ -9,13 +9,13 @@ Some are **great for dashboards**, others for **exploratory data work**, and som
 
 ---
 
-##  Visualization Libraries (Code-Based)
+###  Visualization Libraries (Code-Based)
 
 These are Python libraries you’ll often use in Jupyter notebooks or Python scripts—especially during **data exploration**, **notebook reporting**, or **custom data apps**.
 
 ---
 
-###  1. **Matplotlib**
+####  1. **Matplotlib**
 
 > The granddaddy of all Python viz libraries.
 
@@ -35,7 +35,7 @@ These are Python libraries you’ll often use in Jupyter notebooks or Python scr
 
 ---
 
-###  2. **Pyplot** (part of Matplotlib)
+####  2. **Pyplot** (part of Matplotlib)
 
 > A simplified interface to Matplotlib.
 
@@ -53,7 +53,7 @@ These are Python libraries you’ll often use in Jupyter notebooks or Python scr
 
 ---
 
-###  3. **Seaborn**
+####  3. **Seaborn**
 
 > Think of it as Matplotlib’s smarter cousin with better defaults.
 
@@ -72,7 +72,7 @@ These are Python libraries you’ll often use in Jupyter notebooks or Python scr
 
 ---
 
-###  4. **Plotly**
+####  4. **Plotly**
 
 > Interactive plots you can zoom, hover, and click.
 
@@ -92,7 +92,7 @@ These are Python libraries you’ll often use in Jupyter notebooks or Python scr
 
 ---
 
-###  5. **Streamlit**
+####  5. **Streamlit**
 
 > Turn your Python scripts into beautiful web apps — no frontend skills required.
 
@@ -111,13 +111,13 @@ These are Python libraries you’ll often use in Jupyter notebooks or Python scr
 
 ---
 
-##  Hosted/Open Source Dashboard Tools (No-Code or Low-Code)
+###  Hosted/Open Source Dashboard Tools (No-Code or Low-Code)
 
 These tools give you **full dashboards**, often using drag-and-drop UIs + SQL queries. They're fantastic for building reporting systems for teams.
 
 ---
 
-###  1. **Apache Superset**
+####  1. **Apache Superset**
 
 > A powerful, enterprise-ready dashboard builder from Airbnb.
 
@@ -137,7 +137,7 @@ These tools give you **full dashboards**, often using drag-and-drop UIs + SQL qu
 
 ---
 
-### 2. **Metabase**
+#### 2. **Metabase**
 
 > Open-source, beginner-friendly, and beautiful dashboards in minutes.
 
@@ -157,7 +157,7 @@ These tools give you **full dashboards**, often using drag-and-drop UIs + SQL qu
 
 ---
 
-## How to Choose?
+### How to Choose?
 
 | Use Case                        | Try This Tool               |
 | ------------------------------- | --------------------------- |
@@ -170,7 +170,7 @@ These tools give you **full dashboards**, often using drag-and-drop UIs + SQL qu
 
 ---
 
-## Pro Tip: Learn by Searching Smarter
+### Pro Tip: Learn by Searching Smarter
 
 * `“seaborn tutorial site:medium.com”`
 * `“plotly dashboard tutorial for beginners GitHub”`
@@ -180,7 +180,7 @@ These tools give you **full dashboards**, often using drag-and-drop UIs + SQL qu
 
 ---
 
-## ANDDD
+### ANDDD
 
 * **Start with one**, like Seaborn or Metabase.
 * Don’t try to “learn them all” — each tool has its niche.

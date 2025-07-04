@@ -1,7 +1,7 @@
 
 ---
 
-## Real-World SQL in a Data Pipeline (Sakila Example)
+### Real-World SQL in a Data Pipeline (Sakila Example)
 
 Let’s take a peek at how SQL fits into the life of a data engineer — using our trusty Sakila database.
 
@@ -36,7 +36,7 @@ But what controls *when* and *how often* this SQL runs?
 
 ---
 
-## What Is Orchestration?
+### What Is Orchestration?
 
 Think of orchestration as a way to **manage the timing and flow** of different data tasks — like a conductor guiding a symphony.
 
@@ -58,7 +58,7 @@ They **don’t replace SQL** — they run your SQL at the right time and make su
 
 ---
 
-## A Glimpse of What’s Ahead
+### A Glimpse of What’s Ahead
 
 Here are a few orchestration tools you’ll learn later in this course:
 
@@ -72,7 +72,7 @@ You’re laying the foundation for the pipelines you’ll build.
 
 ---
 
-## Try This Out!
+### Try This Out!
 
 Here are a few SQL-only challenges using the Sakila database. You don’t need to build any pipelines yet — just focus on writing the queries a pipeline would use.
 

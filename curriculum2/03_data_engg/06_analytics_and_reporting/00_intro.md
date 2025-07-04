@@ -5,7 +5,7 @@
 
 ---
 
-##  What *Is* Data Visualization?
+###  What *Is* Data Visualization?
 
 Let’s break it down:
 
@@ -21,7 +21,7 @@ Rather than scrolling through thousands of rows of numbers, you get:
 
 ---
 
-##  Why Data Engineers *Must* Understand Visualization
+###  Why Data Engineers *Must* Understand Visualization
 
 You might wonder:
 
@@ -49,7 +49,7 @@ Whether you're part of a big team or flying solo in a startup, visualizing your 
 
 ---
 
-## Where Visualization Fits in the Data Engineering Pipeline
+### Where Visualization Fits in the Data Engineering Pipeline
 
 Here’s a typical flow in modern data projects:
 
@@ -71,9 +71,9 @@ You often build the **final tables**, **metrics**, or **views** that drive visua
 
 ---
 
-##  Real-World Examples
+###  Real-World Examples
 
-### Food Delivery App
+#### Food Delivery App
 
 You’re tracking delivery times across different cities. You build a pipeline to collect GPS data and timestamps. But unless you visualize:
 
@@ -85,7 +85,7 @@ You’re tracking delivery times across different cities. You build a pipeline t
 
 ---
 
-### Movie Streaming Platform
+#### Movie Streaming Platform
 
 You track how long people watch a movie before quitting. You clean and structure the data—but unless you chart:
 
@@ -97,7 +97,7 @@ You track how long people watch a movie before quitting. You clean and structure
 
 ---
 
-## Visualization in Internal Workflows
+### Visualization in Internal Workflows
 
 Data engineers also use visualization to monitor **internal pipeline health**, such as:
 
@@ -110,15 +110,13 @@ Data engineers also use visualization to monitor **internal pipeline health**, s
 
 ---
 
-##
-
- Try This Out! (Sakila Edition)
+### Try This Out! (Sakila Edition)
 
 Let’s apply this to the classic **Sakila movie rental** database. You’ll be both a data engineer and a visualization thinker.
 
 ---
 
-### 1. **Movie Popularity Over Time**
+#### 1. **Movie Popularity Over Time**
 
 Sketch a line chart showing how often each film genre is rented over the months.
 
@@ -127,7 +125,7 @@ Sketch a line chart showing how often each film genre is rented over the months.
 
 ---
 
-### 2. **Top Customers by Spend**
+#### 2. **Top Customers by Spend**
 
 Imagine a bar chart showing which customers have spent the most.
 
@@ -136,7 +134,7 @@ Imagine a bar chart showing which customers have spent the most.
 
 ---
 
-### 3. **Rental Activity by Hour**
+#### 3. **Rental Activity by Hour**
 
 Create a histogram of rentals grouped by time of day.
 
@@ -145,7 +143,7 @@ Create a histogram of rentals grouped by time of day.
 
 ---
 
-##  Dive Deeper
+###  Dive Deeper
 
 Want to level up your viz skills even further?
 
