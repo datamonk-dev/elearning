@@ -10,7 +10,7 @@ Even seasoned developers don't memorize every command and option. Knowing how to
 - `man`: Manual pages. This is the primary way to get comprehensive documentation for almost any command. man pages are dense but incredibly detailed.
   - Example: `man ls` (press <kbd>q</kbd> to quit the man page).
   - To search within a man page, type <kbd>&#x2F;</kbd> followed by your search term and press <kbd>&#x21B5; Enter</kbd>. Press <kbd>&#x6E;</kbd> for the next match.
-  
+
 - `help`: For shell built-in commands (commands that are part of the shell itself, like `cd` or `echo`), `man` might not work or will provide a less detailed explanation. The `help` command is specifically for these.
 Example: `help cd`
 
@@ -126,7 +126,7 @@ When you need to compress files to save space or combine multiple files into a s
   - `tar -xvf archive.tar`: Extracts (`x`) contents from `archive.tar` verbosely.
   - `tar -czvf archive.tar.gz file1.txt folder/`: Creates a gzipped tar archive (`z` for gzip).
   - `tar -xzvf archive.tar.gz`: Extracts a gzipped tar archive.
-  
+
 **Examples**
 
 ```bash
@@ -203,7 +203,7 @@ This section contains helpful links to related content. It isn't required, so co
 
 **Knowledge Check**
 
-The following questions are an opportunity to reflect on key topics in this lesson. 
+The following questions are an opportunity to reflect on key topics in this lesson.
 
 - What is the purpose of the `pwd` command?
 - How do you create a new directory from the command line?
