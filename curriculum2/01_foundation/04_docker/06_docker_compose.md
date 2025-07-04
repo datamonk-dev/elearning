@@ -1,7 +1,7 @@
 
 ---
 
-## Docker Compose – Running Multi-Container Apps Made Easy
+### Docker Compose
 
 Okay, so you’ve got your first container running.
 But what happens when your app starts needing more than *just one thing*?
@@ -15,7 +15,7 @@ That’s when you’ll feel the itch for **Docker Compose** — and trust me, yo
 
 ---
 
-## Installing Docker Compose
+### Installing Docker Compose
 
 If you're on **Linux**, you might need to install Compose separately (on Mac and Windows, it's bundled with Docker Desktop).
 
@@ -39,7 +39,7 @@ If you see a version number, you're good to go!
 
 ---
 
-## Why Use Docker Compose?
+### Why Use Docker Compose?
 
 Docker Compose is like an orchestra conductor 🎼 — it brings together multiple containers, tells them when to start, how to talk to each other, and what each one needs.
 
@@ -47,7 +47,7 @@ Instead of running a bunch of `docker run` commands manually, you just write a s
 
 ---
 
-## Let’s Say You Have This Setup…
+### Let’s Say You Have This Setup…
 
 You’re building a web app that:
 
@@ -61,7 +61,7 @@ So instead, let’s use Compose to declare everything in one place.
 
 ---
 
-## But First… What Is YAML?
+### But First… What Is YAML?
 
 Before we dive into `docker-compose.yml`, let’s answer the natural question:
 
@@ -90,7 +90,7 @@ Here’s a great one: [YAML Basics](https://www.redhat.com/en/topics/automation/
 
 ---
 
-## Now A Sample `docker-compose.yml`
+### Now A Sample `docker-compose.yml`
 
 ```yaml
 version: "3.8"
@@ -214,7 +214,7 @@ docker-compose build
 
 ---
 
-## Why It Matters
+### Why It Matters
 
 Docker Compose helps you:
 
@@ -227,14 +227,14 @@ And when you're working with real-world systems (microservices, APIs, background
 
 ---
 
-##  Helpful Links
+###  Helpful Links
 
 * [Docker Compose Overview](https://docs.docker.com/compose/)
 * [Compose File Reference](https://docs.docker.com/compose/compose-file/)
 
 ---
 
-## Try This!
+### Try This!
 
 * **Spin Up a Simple Web App**
   Create a `docker-compose.yml` that runs a basic Flask app on port 8000 using the `python:3.11-slim` image.

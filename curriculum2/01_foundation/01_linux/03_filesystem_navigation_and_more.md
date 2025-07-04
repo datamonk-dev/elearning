@@ -41,7 +41,7 @@ The command line (often called the terminal, console, or shell) is a text-based 
 * **Version Control:** Git, a fundamental tool for developers, is primarily command-line driven.
 * **Scripting:** Automate repetitive tasks using shell scripts.
 
-## 1. Command-Line Navigation
+### Command-Line Navigation
 
 Imagine your Linux system as a vast forest of files and folders. To find your way around, create new clearings, or prune old paths, you need a map and the right tools. Linux follows a strict convention for storing different kinds of files (such as system binaries, logs, configurations, and user files) in specific places. Understanding this structure is key to navigating efficiently.
 
@@ -54,7 +54,7 @@ Want a more in-depth visual explanation? Watch this excellent video on Linux fil
 
 In this chapter, we will dig into commands related to folder structure and file navigation in a Linux operating system.
 
-#### Command Explanations:
+### Command Explanations:
 
 Here's a breakdown of the essential commands for moving around and managing your files and directories.
 
@@ -120,7 +120,7 @@ ls doc?.md                          # List files like doc1.md, docA.md, etc.
 ### Exercises
 Work through these exercises to solidify your understanding of navigation and file management.
 
-## 1. Create a directory and navigate into it:
+**1. Create a directory and navigate into it:**
 
 Create a new directory named my_project, then navigate into it and verify your current location.
 
@@ -191,7 +191,7 @@ ls report?.txt
 
 ---
 
-## 2. Process Management & Environment
+### Process Management & Environment
 Every program running on your Linux machine spawns a process. Sometimes a single program will spawn multiple processes to handle different tasks concurrently. For example, each Chrome tab you open often creates a new process with its own allocated RAM and CPU threads. Similarly, each extension running within Chrome might have its own process(es). Optimizing resource allocation and understanding what's running on your system requires a good grasp of these processes.
 
 In this section, we will look into some commands that allow us to view and manage processes running on the system. Think of this as the Linux alternative to Windows' Task Manager, but far more powerful and granular.

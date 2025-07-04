@@ -1,4 +1,4 @@
-# Advanced Features + File Uploads in FastAPI
+### Advanced Features + File Uploads in FastAPI
 Welcome! you’re really leveling up now!
 By this point, you've built routes, talked to databases, and even handled authentication. Now, it’s time to explore some powerful features that take your app from “pretty cool” to production-ready awesome.
 
@@ -11,10 +11,10 @@ In this module, we’ll gently walk through how to:
 
 Don’t worry — it’s not as hard as it sounds. By the end, you’ll have tools that real-world apps use all the time.
 
-## Upload Files with `UploadFile`
+### Upload Files with UploadFile
 Imagine you’re building a social app. People want to upload their profile pictures, right? FastAPI makes this super easy with a special class called UploadFile.
 
-## What’s `UploadFile`?
+### What’s UploadFile?
 Think of it like a helpful assistant who grabs the uploaded file and stores it temporarily in memory (or disk) so you can process it later — all without crashing your server!
 
 ### Example: Upload a Resume (PDF)
@@ -38,7 +38,7 @@ async def upload_resume(file: UploadFile = File(...)):
 
 **Real-life use:** Uploading resumes, images, invoices — anything users want to send your way.
 
-## Serve Static Files (Like Docs or Images)
+**Serve Static Files (Like Docs or Images)**
 Let’s say your app has a folder full of PDFs or images that users need to access. You can make them available using FastAPI’s StaticFiles.
 
 ### Example: Serve a Static Directory
@@ -54,7 +54,7 @@ http://localhost:8000/static/manual.pdf
 ```
 >Tip: Great for serving help docs, logo images, or marketing materials.
 
-## Add Background Tasks with BackgroundTasks
+**Add Background Tasks with BackgroundTasks**
 What if you want to log user activity, send a confirmation email, or generate a report — but you don’t want to make the user wait for it?
 
 Enter: BackgroundTasks.
@@ -76,7 +76,7 @@ async def register_user(email: str, background_tasks: BackgroundTasks):
 ```
 This returns immediately — the user doesn’t wait! Perfect for non-urgent tasks.This sends the response instantly — the email task runs quietly in the background. Great for follow-ups that don’t need to delay the user!
 
-## Bonus: Filtering, Pagination, and Search (Optional but Useful!)
+### Bonus: Filtering, Pagination, and Search (Optional but Useful!)
 When you build dashboards or list views, showing everything at once can overwhelm users (and your server!).
 
 Let’s break down some common ways to make lists smarter:
@@ -95,20 +95,20 @@ def get_items(skip: int = 0, limit: int = 10, q: str = None):
 ```
 This is a nice stepping stone for building APIs like real marketplaces or admin dashboards.
 
-## Mini Tasks
+### Mini Tasks
 Let’s put theory into practice:
 
-### 1. Upload a Profile Picture
+**Upload a Profile Picture**
 Create an `/upload-pic/` route that accepts an image and saves it to a folder named `profile_pics/`.
 
-### 2. Add a Background Logging Task
+**Add a Background Logging Task**
 Log every upload in a file called `upload_logs.txt` using BackgroundTasks.
 
 Stretch Goal: Add a timestamp or user ID to the log!
 
 
 
-## You’ve Got This!
+### You’ve Got This!
 That was a lot — but you’re crushing it! These advanced features might feel tricky at first, but they’re the bread and butter of real-world web development.
 
 Keep experimenting, breaking things, fixing them again — that’s how real devs grow.

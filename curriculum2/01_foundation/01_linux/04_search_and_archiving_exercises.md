@@ -1,4 +1,4 @@
-## Reflect on This
+### Reflect on This
 These questions are designed to help you think more deeply about the commands for searching, archiving, and getting help.
 
 - **Getting Help:** There are three main ways to get help: `man`, `--help`, and `help`. Why do you think Linux has these different options instead of just one? In what specific scenario would `help` be the only correct choice?
@@ -31,7 +31,7 @@ mkdir raw_logs processed_logs delivery_package
 
 ```
 3. Create some sample log files inside `raw_logs`.
-   
+
 
 ```Bash
 echo "[2025-06-17 15:10] INFO: User 'admin' logged in." > raw_logs/app_1.log

@@ -1,4 +1,4 @@
-## Reflect on This
+### Reflect on This
 Use these questions to think more critically about the tools and methods for managing software and data on your Linux system.
 
 - **Package Managers (`APT` vs. `Snap`):** The lesson introduces both `APT` and `Snap`. Why might a developer choose to install an application using `Snap` even if it's available in the official `APT` repositories? What are the potential trade-offs (e.g., application startup time, disk space usage, automatic updates)?

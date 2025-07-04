@@ -1,24 +1,18 @@
 
 ---
-
-## Where Git Falls Short and What Others Use Instead
-
 Git is widely adopted and incredibly powerful, but it wasn’t designed for every use case. Here are some **real-world challenges companies have faced** using Git — and how they’ve addressed them.
 
 ---
 
-### 1. **Git Struggles at Scale (Massive Repositories)**
+### Git Struggles at Scale
 
 Git was designed in 2005 for managing the Linux kernel. It works incredibly well for most software projects — especially open-source and web apps.
 
 But as tech companies grew, so did their codebases. Git’s architecture doesn’t scale well when:
 
-* Projects contain **millions of files**
-* You need to version **very large binaries**
-* Teams have **thousands of developers** working simultaneously
+* Projects contain millions of files* You need to version very large binaries* Teams have **thousands of developers** working simultaneously
 
-#### Real-World Example: **Facebook**
-
+#### Real-World Example: Facebook
 Facebook found Git too slow for their monorepo — a single massive codebase shared across many teams. Even basic operations like switching branches or checking file history became sluggish.
 
 **Solution**: They built [Sapling](https://engineering.fb.com/2022/11/15/open-source/sapling-source-control-scalable/), a Git-compatible, scalable version control system tailored to fast performance in huge repositories.
@@ -33,7 +27,7 @@ Facebook found Git too slow for their monorepo — a single massive codebase sha
 
 ---
 
-### 2. **Git’s Performance with Binary Files and Media Assets**
+### Git’s Performance
 
 Git is optimized for code (text), not large binary files like:
 
@@ -60,7 +54,7 @@ Epic Games and many game developers rely on **Perforce Helix Core**, which is op
 
 ---
 
-### 3. **Access Control and File Locking**
+### Access Control and File Locking
 
 Git assumes everyone has the full repository and can edit anything. This makes **fine-grained permissions** and **file locking** difficult — both of which are often needed in:
 
@@ -79,16 +73,15 @@ NVIDIA uses **Perforce** because it offers strict permission control and file lo
 
 ---
 
-### 4. **Git’s Learning Curve and UX Friction**
+### Git’s Learning Curve
 
 Git is flexible — but that comes with **complex commands**, **hidden behavior**, and **sharp edges** for new users. Teams often struggle with:
 
-* Accidental commit loss from `reset` or `rebase`
+* Accidental commit loss from reset or rebase
 * Merge conflicts with unclear resolution guidance
-* Confusing terminology (`HEAD`, `detached`, etc.)
+* Confusing terminology (HEAD, detached, etc.)
 
-#### Real-World Example: **Why Some Startups Use Mercurial or JJ**
-
+#### Real-World Example: Why Some Startups Use Mercurial or JJ
 Some developers prefer Mercurial because it offers simpler commands and clearer workflows. The new Git-compatible tool [JJ](https://jj-vcs.github.io/jj/latest/sapling-comparison/) was created by former Google engineers to “fix” Git's user experience while keeping its power.
 
 > “JJ lets you do Git-style operations with fewer steps and clearer history.”
@@ -101,7 +94,7 @@ Some developers prefer Mercurial because it offers simpler commands and clearer 
 
 ---
 
-## 🔗 Further Reading
+### 🔗 Further Reading
 
 * [Helix Core by Perforce](https://www.perforce.com/products/helix-core)
 * [Why Facebook Doesn’t Use Git](https://graphite.dev/blog/why-facebook-doesnt-use-git)

@@ -1,4 +1,4 @@
-## Introduction
+### Introduction
 
 In the previous lesson, you gained crucial skills for navigating the Linux command line. Now, let's deepen your understanding of how Linux organizes and protects its information. Filesystems and permissions are fundamental concepts that empower you to manage your data securely and understand how applications interact with your system.
 
@@ -317,8 +317,8 @@ This section contains helpful links to related content. It isn't required, so co
 The following questions are an opportunity to reflect on key topics in this lesson. If you can't answer a question, click on it to review the material, but keep in mind you are not expected to memorize or master this knowledge.
 
 
-  
-- 
+
+-
 - [Introduction](#introduction)
   - [Lesson Overview](#lesson-overview)
   - [Assignment](#assignment)

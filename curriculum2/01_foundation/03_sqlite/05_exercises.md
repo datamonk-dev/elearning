@@ -1,4 +1,4 @@
-## Questions on sakilla database
+### Questions on sakilla database
 
 1. How many actors are in the database?
 2. What are the top 5 movies with the highest rental rates?

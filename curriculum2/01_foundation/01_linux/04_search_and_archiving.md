@@ -187,7 +187,7 @@ You've just taken a massive leap into the world of Linux command-line fundamenta
 
 Hang in there! The more you practice, the more these commands will become second nature, empowering you to navigate and control your development environment with confidence.
 
-**Additional Resources**
+### Additional Resources
 
 This section contains helpful links to related content. It isn't required, so consider it supplemental.
 
@@ -201,7 +201,7 @@ This section contains helpful links to related content. It isn't required, so co
 - **Explaining Shell Initialization Files (.bashrc, .bash_profile):** [A comprehensive guide to understanding these important configuration files.](https://medium.com/@stefan.paladuta17/bash-concepts-bashrc-c65cce17d413)
 
 
-**Knowledge Check**
+### Knowledge Check
 
 The following questions are an opportunity to reflect on key topics in this lesson.
 

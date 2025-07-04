@@ -1,4 +1,4 @@
-## Reflect on This
+### Reflect on This
 Use these questions to think more deeply about the security and practical application of Linux permissions.
 
 - **File vs. Directory Permissions:** The execute (x) permission has a very different meaning for a file than it does for a directory. Why is the execute permission essential for being able to navigate into a directory, even if you only want to read files within it?

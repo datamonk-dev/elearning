@@ -5,9 +5,9 @@ We’ll create a tiny project with two files and one folder and walk through Git
 
 ---
 
-## Step-by-Step Walkthrough
 
-### Step 0: Setup
+
+### Setup
 
 ```bash
 mkdir internals
@@ -19,7 +19,7 @@ Now we have an empty Git repository.
 
 ---
 
-### Step 1: Create Files
+### Create Files
 
 ```bash
 echo "I am Iron Man" > marvel.txt
@@ -38,7 +38,7 @@ internals/
 
 ---
 
-### Step 2: Stage the Files
+### Stage the Files
 
 ```bash
 git add .
@@ -65,7 +65,7 @@ These are **blobs**, the raw contents of your files, compressed and stored in `.
 
 ---
 
-### Step 4: Create a Tree (index snapshot)
+### Create a Tree
 
 When you commit, Git takes a snapshot of the directory (the *tree*):
 
@@ -82,9 +82,9 @@ git log --oneline
 
 ---
 
-### Step 5: Explore the Commit Internals
+### Commit Internals
 
-#### Get the commit’s tree:
+
 
 ```bash
 git cat-file -p 6a1f0c1
@@ -98,11 +98,11 @@ author You <groot@iam.com> ...
 ...
 ```
 
-That `tree` hash represents the root of your project.
+That tree hash represents the root of your project.
 
 ---
 
-### Step 6: Inspect the Tree
+### Inspect the Tree
 
 ```bash
 git cat-file -p 35e3fcb6e7...
@@ -115,10 +115,10 @@ Example output:
 040000 tree 1f3b0c55...      docs
 ```
 
-* `blob` is the file
-* `tree` is the subdirectory (`docs`)
+* blob is the file
+* tree is the subdirectory (docs)
 
-Now inspect the `docs` sub-tree:
+Now inspect the docs sub-tree:
 
 ```bash
 git cat-file -p 1f3b0c55...
@@ -134,7 +134,7 @@ Boom — this is how Git recursively nests trees.
 
 ---
 
-## Summary: What Happens on `git checkout`
+### Summary
 
 When you do:
 
@@ -144,7 +144,7 @@ git checkout main
 
 Git internally:
 
-1. **Finds the latest commit hash** of `main`
+1. **Finds the latest commit hash** of main
 2. **Finds the tree** associated with that commit
 3. Recursively:
 
@@ -155,7 +155,7 @@ Git internally:
 
 ---
 
-## Bonus: View All Objects Git Created
+### Bonus:
 
 ```bash
 git rev-list --objects --all
@@ -165,7 +165,7 @@ You’ll see a list of all commits, trees, blobs — and their hashes.
 
 ---
 
-## Visual Recap
+### Visual Recap
 
 ```
 Commit (points to a Tree)

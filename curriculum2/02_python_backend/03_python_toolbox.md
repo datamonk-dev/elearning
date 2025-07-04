@@ -1,10 +1,10 @@
-# Your Python Toolbox: Understanding Standard & Third-Party Libraries
+### Your Python Toolbox: Understanding Standard & Third-Party Libraries
 Hey there!
 If you're just starting out with Python, welcome to one of the friendliest programming languages around. Seriously — Python is like that helpful neighbor who always has a tool for the job.
 
 And speaking of tools, today we’re going to talk about libraries — those neat little toolboxes Python gives you so you don’t have to build everything from scratch.
 
-##  What Are Python Libraries?
+###  What Are Python Libraries?
 Think of libraries like apps on your phone. You wouldn’t build a calendar app from scratch every time you wanted to plan your week — you’d just download one, right?
 
 Similarly, Python libraries give you pre-written code to make your life easier. These are collections of functions and classes that you can use to solve common problems — things like reading files, working with dates, or even building websites!
@@ -15,7 +15,7 @@ Python gves you two main types of libraries:
 
 >**Third-Party Libraries** – You install them separately using tools like pip.
 
-# Python’s Standard Library: The Built-in All-Stars
+### Python’s Standard Library: The Built-in All-Stars
 Python's standard library is kind of like the built-in apps on your phone — handy, powerful, and already installed when you get Python!
 
 You can browse the official docs here:
@@ -28,7 +28,7 @@ pydoc3 <library_name>
 ```
 Let’s meet some of the friendliest standard libraries you'll actually use day-to-day:
 
-## [os – Talk to Your Operating System](https://www.w3schools.com/python/module_os.asp#:~:text=Python%20has%20a%20built%2Din,set%20of%20methods%20and%20constants.)
+ [os – Talk to Your Operating System](https://www.w3schools.com/python/module_os.asp#:~:text=Python%20has%20a%20built%2Din,set%20of%20methods%20and%20constants.)
 Want to interact with your computer’s files or directories using Python? That’s exactly where the os module shines!
 
 Think of the os module as a built-in toolset that helps your Python code talk directly to the operating system — whether you're using Windows, macOS, or Linux
@@ -53,7 +53,7 @@ Components :
 
 
 
-## [re – Regular Expressions](https://www.w3schools.com/python/python_regex.asp)
+ [re – Regular Expressions](https://www.w3schools.com/python/python_regex.asp)
 This one's for pattern matching in text. Think of it as "CTRL+F" on steroids — but instead of just finding exact words, you can search for complex patterns like emails, phone numbers, dates, or even validate inputs, all using just a few smart characters. With a powerful set of functions like findall(), search(), match(), and sub(), Python's re module lets you apply these patterns to scan, extract, replace, or validate text with incredible precision.
 
 ```python
@@ -79,7 +79,7 @@ This is how patterns look like:
 | Words with 4 or more characters          | `\b\w{4,}\b`                                   |
 
 
-## [urllib – Working with URLs](https://www.geeksforgeeks.org/python-urllib-module/)
+ [urllib – Working with URLs](https://www.geeksforgeeks.org/python-urllib-module/)
 Fetch stuff from the web without leaving your Python script — with urllib, you can open URLs, download files, send GET or POST requests, and handle responses right from your code. It’s like having a lightweight web browser built into Python — perfect for automating data collection, accessing APIs, or scraping web content.
 
 ```python
@@ -100,7 +100,7 @@ Componets :
 | `urllib.robotparser` | For parsing `robots.txt` files to check site crawling permissions. |
 
 
-## [unittest – Automated Testing](https://www.geeksforgeeks.org/unit-testing-python-unittest/)
+ [unittest – Automated Testing](https://www.geeksforgeeks.org/unit-testing-python-unittest/)
 Write tests to make sure your code doesn’t break (again) — use Python’s unittest module to create structured, repeatable tests that verify your functions work as expected. Whether you're checking edge cases, simulating user input, or catching silent bugs, unittest helps you catch problems early and build confidence in every change you make. It's like a safety net for your code — especially useful in larger projects or when refactoring.
 
 ```python
@@ -128,7 +128,7 @@ Componets :
 | [`setUp()` / `tearDown()`](https://docs.python.org/3/library/unittest.html#unittest.TestCase.setUp) | Setup and teardown hooks for preparing and cleaning before/after each test. |
 
 
-## [sys – Access to System-Specific Parameters](https://www.geeksforgeeks.org/python-sys-module/)
+ [sys – Access to System-Specific Parameters](https://www.geeksforgeeks.org/python-sys-module/)
 Dig into things like command-line arguments and system paths — with Python’s sys module, you can interact directly with the interpreter. Access command-line inputs using sys.argv, modify the module search path via sys.path, gracefully exit your program with sys.exit(), or check Python version details with sys.version. It’s your backstage pass to Python’s runtime environment.
 
 ```python
@@ -154,7 +154,7 @@ Componets :
 | [`sys.exc_info()`](https://docs.python.org/3/library/sys.html#sys.exc_info)           | Returns info about the current exception being handled. |
 
 
-## [asyncio – Async Programming](https://www.geeksforgeeks.org/asyncio-in-python/)
+ [asyncio – Async Programming](https://www.geeksforgeeks.org/asyncio-in-python/)
 For running many tasks at the same time (great for performance) — Python’s asyncio module lets you write asynchronous code that doesn’t block. Whether you're making multiple API calls, handling thousands of web requests, or managing I/O-bound tasks like file reads or socket connections, asyncio lets you do it all concurrently using async and await. It's lightweight, efficient, and ideal for high-performance applications where speed and scalability matter.
 
 ```python
@@ -183,8 +183,7 @@ Components :
 | [`asyncio.exceptions`](https://docs.python.org/3/library/asyncio-exceptions.html)      | Defines exceptions used in async operations (`CancelledError`, etc.). |
 | [`asyncio.run()`](https://docs.python.org/3/library/asyncio-runner.html#asyncio.run)   | Entry point to start running an async program. |
 
-
-## [math – Basic Math Functions](https://www.w3schools.com/python/module_math.asp)
+ [math – Basic Math Functions](https://www.w3schools.com/python/module_math.asp)
 All your middle school math is here — and then some. The math module gives you access to all the essentials: square roots, powers, logarithms, trigonometry, constants like π and e, and more. Whether you're doing simple arithmetic, scientific calculations, or building a data science model, math provides fast, reliable functions for numerical operations that go way beyond the basics.
 
 ```python
@@ -207,7 +206,7 @@ Available Operations :
 | **Special Functions**       | `math.isclose()`, `math.isfinite()`, `math.gcd()`, `math.lcm()` (Python 3.9+) |
 
 
-## [json – Talk to the Web (or APIs!)](https://www.w3schools.com/python/python_json.asp)
+ [json – Talk to the Web (or APIs!)](https://www.w3schools.com/python/python_json.asp)
 JSON is how data travels between systems. This makes it easy to work with — especially in web development and APIs. The json module in Python lets you seamlessly convert Python objects into JSON strings (serialization) and back again (deserialization). Whether you're fetching data from a REST API, saving configurations, or logging structured data, json makes your data readable, portable, and universally understood by other languages and platforms.
 
 ```python
@@ -230,7 +229,7 @@ Componets :
 | [`json.JSONDecoder`](https://docs.python.org/3/library/json.html#json.JSONDecoder) | Custom decoder class to deserialize JSON strings into Python objects. |
 
 
-## [datetime – Dates & Times](https://www.w3schools.com/python/python_datetime.asp)
+ [datetime – Dates & Times](https://www.w3schools.com/python/python_datetime.asp)
 Because time is tricky and you don’t want to reinvent the calendar — Python’s datetime module helps you work with dates, times, time zones, and intervals without the headache. Whether you’re building a reminder app, logging events, scheduling tasks, or just displaying today’s date, datetime has your back with powerful tools for parsing, formatting, comparing, and calculating time — all in human-readable form.
 
 ```python
@@ -276,7 +275,7 @@ Components :
 | [`logging.critical()`](https://docs.python.org/3/library/logging.html#logging.critical)       | Logs a CRITICAL message — serious failure. |
 
 
-## [functools – Tools for Better Functions](https://www.geeksforgeeks.org/functools-module-in-python/)
+ [functools – Tools for Better Functions](https://www.geeksforgeeks.org/functools-module-in-python/)
 Stuff like caching, decorators, and more — all in one functional toolbox. The functools module is your go-to for higher-order functions and functional programming utilities in Python. It lets you speed things up with tools like lru_cache() (for memoization), simplify decorators with wraps(), freeze function arguments with partial(), and much more. Whether you're optimizing performance or making your code cleaner and more reusable, functools has your back.
 
 ```python
@@ -302,7 +301,7 @@ Components :
 | [`functools.singledispatchmethod`](https://docs.python.org/3/library/functools.html#functools.singledispatchmethod) | Like `singledispatch`, but for methods in classes. |
 | [`functools.cached_property`](https://docs.python.org/3/library/functools.html#functools.cached_property) | Decorator that turns a method into a property whose value is cached. |
 
-## [dataclasses – Easier Data Structures](https://www.geeksforgeeks.org/data-classes-in-python-an-introduction/)
+[dataclasses – Easier Data Structures](https://www.geeksforgeeks.org/data-classes-in-python-an-introduction/)
 Way better than writing clunky classes. The dataclasses module helps you write neat, readable classes for storing data — without all the boilerplate. Just add a @dataclass decorator, and Python will auto-generate the __init__, __repr__, __eq__, and more for you. You also get extras like immutability, ordering, and default values — making it perfect for configs, models, or any object that’s “just data.”
 ```python
 from dataclasses import dataclass
@@ -328,23 +327,23 @@ Components :
 | [`Frozen dataclasses`](https://docs.python.org/3/library/dataclasses.html#frozen-instances)    | Makes a dataclass immutable by setting `frozen=True`. |
 
 
-# [Third-Party Libraries: Community-Supported Superpowers](https://4geeks.com/lesson/what-are-third-party-libraries)
+[Third-Party Libraries: Community-Supported Superpowers](https://4geeks.com/lesson/what-are-third-party-libraries)
 These aren’t built into Python, but they're very popular and helpful!
 Because Python’s true power comes from its community.Third-party libraries are like Python’s power-ups — built by the community to do things better, faster, or simpler. From speeding up your package installs to making testing and formatting effortless, these libraries save time, reduce bugs, and make your codebase shine. They're installable with pip, and chances are, whatever you're trying to do — there's a library for that.
-## [uv – Ultra-fast Python Package Manager](https://pypi.org/project/uv/)
+[uv – Ultra-fast Python Package Manager](https://pypi.org/project/uv/)
 Because waiting on pip install is so 2020.
 uv is a blazing-fast Python package manager built for speed and reliability. It drastically reduces dependency resolution and install time, making it perfect for modern workflows, especially in Docker builds, CI pipelines, and large projects.
 
 
 **Use it when:** You want fast install times, especially in CI/CD workflows.
 
-## [ruff – Code Linting and Formatting](https://realpython.com/ruff-python/)
+[ruff – Code Linting and Formatting](https://realpython.com/ruff-python/)
 Think of it as a turbo-charged spellchecker for your Python code.
 ruff lints and formats your Python code in milliseconds. It supports many common tools (like flake8, black, isort) under one roof — so your code stays clean, consistent, and Pythonic with minimal configuration.
 
 **Use it when:** You want to auto-fix messy code and follow style rules.
 
-## [pytest – Testing Made Simpler](https://wiki.python.org/moin/pytest)
+[pytest – Testing Made Simpler](https://wiki.python.org/moin/pytest)
 Testing without the tears.
 pytest makes writing tests fun and readable. With simple syntax, powerful fixtures, and rich plugins, it handles everything from small unit tests to complex integration tests — and it just works.
 
@@ -357,7 +356,7 @@ def test_add():
 ```
 **Use it when:** You’re building projects and want to ensure things work.
 
-# Environments Matter (A Lot)
+### Environments Matter (A Lot)
 Here’s a fun little secret: code doesn’t always behave the same everywhere.
 
 Let’s say you and your friend run the same Python program. It might work for you but crash for them! Why? Because:
@@ -378,7 +377,7 @@ That’s why we use tools like:
 
 So if you want your software to run the same everywhere, you need to control the environment, not just the code.
 
-# Wrapping Up
+### Wrapping Up
 You don’t need to memorize all this — just knowing these tools exist puts you ahead of the game.
 
 Learning Python is like learning to cook. At first, the recipes (aka docs) might look overwhelming, but with practice, you'll whip up your own dishes (programs) in no time!

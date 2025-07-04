@@ -1,7 +1,7 @@
 
 ---
 
-## Different Ways to Isolate Your Runtime (So Things Don’t Break)
+### Ways to Isolate Your Runtime
 
 You’ve learned that different environments can cause your code to misbehave (rude!). So now let’s talk about how developers *deal with that problem* — and no, the answer isn't yelling at your computer (though that can feel good sometimes).
 
@@ -9,7 +9,7 @@ We’re going to look at some **real ways to create “safe bubbles” for your 
 
 ---
 
-### 1. Language Runtime Isolation (like Python’s virtual environments)
+### Language Runtime Isolation
 
 Let’s say you're writing a Python app. You want to use `requests==2.25`, but another project on your system needs `requests==2.31`. If you install one, the other breaks. Classic dependency drama!
 
@@ -23,7 +23,7 @@ A virtual environment is like giving each Python project its own “mini Python 
 
 ---
 
-### 2. Operating System-Level Isolation (Virtual Machines)
+### Operating System-Level Isolation
 
 Before containers were cool, we had **virtual machines (VMs)**. These are full-blown computers that run inside your actual computer. Kind of like Inception, but slower.
 
@@ -40,7 +40,7 @@ You’ve probably heard of:
 
 ---
 
-### 3. Docker Containers (Lightweight, Powerful Isolation)
+### Docker Containers
 
 Now, here’s the current rockstar ⭐ of runtime isolation: **Docker**.
 
@@ -58,7 +58,7 @@ Why people love it:
 
 ---
 
-### 4. Sandboxing Tools (Extra Security & Control)
+### Sandboxing Tools
 
 Some systems use “sandboxing” to run code in a restricted environment — kind of like letting kids play in a padded room. They can’t break anything!
 
@@ -72,7 +72,7 @@ It’s more advanced, but it’s good to know it exists!
 
 ---
 
-### 5. Language-Specific Runtimes (JVM, .NET CLR)
+### Language-Specific Runtimes
 
 Languages like Java and C# don’t talk directly to your OS. Instead, they run inside their own “virtual machine” — like the **Java Virtual Machine (JVM)** or **.NET Common Language Runtime (CLR)**.
 
@@ -85,7 +85,7 @@ So even without Docker or VMs, some languages give you built-in isolation.
 
 ---
 
-### Don’t Panic — You Won’t Need All of These at Once
+### Don’t Panic 
 
 You might be thinking, “Wait… do I need to learn ALL of this?”
 Nope! Not all at once. These are just different **tools in your toolkit**, and which one you use depends on the situation.

@@ -1,4 +1,4 @@
-# Python Testing: `unittest` and `pytest`
+### Python Testing: `unittest` and `pytest`
 
 
 
@@ -11,7 +11,7 @@ Whether you prefer a structured or relaxed style, we've got you covered. Let’s
 
 ---
 
-## 🧠 Why Testing Matters (And Why Your Future Self Will Thank You)
+### 🧠 Why Testing Matters (And Why Your Future Self Will Thank You)
 
 Imagine you built a perfect calculator. You test the "add" function once, and it works great. Then weeks later, you add a new feature… and suddenly addition is broken. Oops!
 
@@ -22,7 +22,7 @@ Testing is like having a super-helpful friend who double-checks your work—**re
 
 ---
 
-## Testing with `unittest`: The Classy, Built-In Option
+### Testing with `unittest`: The Classy, Built-In Option
 
 Think of each test class as a little classroom, focused on testing one topic. Inside, each method is a mini quiz!
 
@@ -58,7 +58,7 @@ python test_calculator.py
 
 ---
 
-##  Setup and Teardown: Clean Workspaces Every Time
+###  Setup and Teardown: Clean Workspaces Every Time
 
 Sometimes your tests need a little prep—maybe a file to read, or a temporary folder to work in. That’s where `setUp()` and `tearDown()` shine.
 
@@ -91,7 +91,7 @@ Think of `setUp()` and `tearDown()` as the cleaning crew before and after each t
 
 ---
 
-## Mocking with `unittest.mock`: Faking It for the Win
+### Mocking with `unittest.mock`: Faking It for the Win
 
 Need to test a function that calls an external API? You don’t want your tests waiting on real servers or burning through API limits. That’s where **mocking** comes in.
 
@@ -123,7 +123,7 @@ The `@patch` decorator swaps out the real API call for our friendly fake!
 
 ---
 
-## Enter `pytest`: The Chill, Function-Based Alternative
+### Enter `pytest`: The Chill, Function-Based Alternative
 
 Now meet `pytest`, the cool cousin of `unittest`. No classes, no inheritance—just plain old functions and simple `assert` statements.
 
@@ -157,11 +157,11 @@ Run with:
 pytest test_calculator_pytest.py
 ```
 
-It’s clean. It’s fast. 
+It’s clean. It’s fast.
 
 ---
 
-## Fixtures: pytest’s Setup Magic
+### Fixtures: pytest’s Setup Magic
 
 In `pytest`, we use **fixtures** to prep data or environments. It’s like handing your test a nicely prepared lunchbox before class.
 
@@ -196,7 +196,7 @@ def test_file_content(temp_file):
 
 ---
 
-## Real-World Testing: Where It All Comes Together
+### Real-World Testing: Where It All Comes Together
 
 You’ll use testing in **every kind of project**:
 
@@ -225,24 +225,24 @@ Here’s a handy cheat sheet:
 
 ---
 
-##  Your Testing Toolbox
+###  Your Testing Toolbox
 
 * [unittest Docs](https://docs.python.org/3/library/unittest.html)
 * [pytest Docs](https://docs.pytest.org/)
 * [Real Python Testing Guide](https://realpython.com/python-testing/)
 
 ---
-##  Try This Out: 
+###  Try This Out:
 
 Here are some beginner-friendly mini-projects to sharpen your skills:
 
-### 1. Simple Calculator Test Suite
+**Simple Calculator Test Suite**
 
 * Create functions: `add`, `subtract`, `multiply`, `divide`
 * Write tests for each using both `unittest` and `pytest`
 * Handle division-by-zero gracefully
 
-### 2. String Processor Challenge
+**String Processor Challenge**
 
 * Write a function that:
 
@@ -251,17 +251,17 @@ Here are some beginner-friendly mini-projects to sharpen your skills:
   * Counts words
 * Test each part separately
 
-###  3. Mock a Weather API
+**Mock a Weather API**
 
 * Simulate an API call using `unittest.mock`
 * Test both success and error cases
 
-###  4. pytest Fixture Practice
+**pytest Fixture Practice**
 
 * Set up temp files using a fixture
 * Test file creation, reading, and cleanup
 
-###  5. Test-Driven Development (TDD)
+**Test-Driven Development (TDD)**
 
 * Write tests first for a To-Do List class
 * Then build the class to pass the tests

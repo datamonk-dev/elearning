@@ -1,7 +1,7 @@
 
 ---
 
-# Collaboration with Git & GitHub — It’s More Human Than You Think
+### Collaboration with Git & GitHub
 
 You’re not coding alone in a cave anymore. Whether you're working remotely from a café in Delhi or your teammate is in a hostel in Bangalore — **collaboration is the new normal**.
 
@@ -9,23 +9,23 @@ But here’s the twist: Git isn’t just a technical tool. It’s your communica
 
 ---
 
-## Why Collaboration Matters in Real Projects
+### Collaboration in Real Projects
 
-### Remote Work
+Remote Work
 
 You might never meet your teammate face-to-face — but Git helps your code meet theirs, cleanly and safely.
 
-### Distributed Teams
+Distributed Teams
 
 Time zones, different laptops, internet issues — doesn’t matter. Everyone contributes asynchronously. Git holds it all together.
 
-### Conflict Management
+Conflict Management
 
 People will step on each other’s toes. Git catches it, alerts you gently (conflict!), and lets you resolve it like grown-up devs.
 
 ---
 
-# GitHub + Git = Collaboration Magic
+### GitHub + Git
 
 Let’s say you’re building a shared portfolio site with a friend.
 
@@ -33,9 +33,9 @@ Here’s how Git and GitHub help you work **like pros**:
 
 ---
 
-## `git remote -v` — “Where’s the code hosted?”
+### git remote -v
 
-This shows you **where your GitHub repo lives** and what it’s called (`origin`, usually).
+This shows you **where your GitHub repo lives** and what it’s called (origin, usually).
 
 ```bash
 git remote -v
@@ -50,7 +50,7 @@ origin  https://github.com/aryan/my-portfolio.git (push)
 
 ---
 
-## `git remote add origin <url>` — “Let’s go online!”
+### git remote add origin <url>
 
 You’ve built locally, now it’s time to connect to GitHub:
 
@@ -62,7 +62,7 @@ Your local project is now **linked to the cloud**. It’s like introducing your 
 
 ---
 
-## `git push` — “Here’s my part!”
+### git push
 
 Push your changes to GitHub so others can see them:
 
@@ -74,7 +74,7 @@ Surprise: GitHub becomes your team’s **shared reality**. Everyone pulls from t
 
 ---
 
-## `git pull` — “What did others add?”
+### git pull
 
 Before starting your day, always pull updates:
 
@@ -85,13 +85,13 @@ git pull origin main
 This keeps your work in sync with others — like syncing group chat messages before replying.
 
 ---
-# Git Conflicts
+### Git Conflicts
 
 A **Git conflict** happens when two people change the **same line** in a file and Git doesn’t know which one to keep.
 
 ---
 
-### Example: You're both editing `index.html`
+### Example:
 
 * **On your branch**, you write:
 
@@ -99,7 +99,7 @@ A **Git conflict** happens when two people change the **same line** in a file an
 <h1>Hello, I’m Aryan  Full Stack Developer</h1>
 ```
 
-* **On `main`**, your friend writes:
+* **On main**, your friend writes:
 
 ```html
 <h1>Hi, I’m Aryan. Check out my work!</h1>
@@ -145,7 +145,7 @@ git commit
 
 ---
 
-## Pull Requests — “Let’s Talk Before Merging”
+### Pull Requests
 
 Before merging your changes, open a **Pull Request** on GitHub.
 
@@ -161,7 +161,7 @@ This is where real team collaboration happens:
 
 ---
 
-## Writing a Good Pull Request Description
+### Writing a Good Pull Request Description
 
 Think of it like a polite note to your teammates:
 
@@ -179,8 +179,8 @@ It shows respect for your team and helps them review your work faster.
 
 ---
 
-## Use Github command line 
-Github also offer command line tool called `gh`, a desktop client. This client is a wrapper on top of Rest APIs that github provides for managing github resources such as repo (search and list), pull-request(CRUD operations), issues etc. 
+### Github command line
+Github also offer command line tool called `gh`, a desktop client. This client is a wrapper on top of Rest APIs that github provides for managing github resources such as repo (search and list), pull-request(CRUD operations), issues etc.
 
 ```
 CORE COMMANDS
@@ -198,7 +198,7 @@ CORE COMMANDS
 
 You should use this to be more productive with managing github pull requests and issues.
 
-# Wrap-Up
+### Wrap-Up
 
 Git and GitHub aren’t just about code — they’re about **people working together** smoothly, across time zones and coffee shops.
 
@@ -208,7 +208,7 @@ Want to try simulating a full workflow with branches, PRs, and reviews next? Let
 
 ---
 
-## Try This
+### Try This
 
 >    Clone any GitHub repo you own or contribute to.
 
