@@ -20,7 +20,7 @@ Here are some reflection questions to consider after completing the exercises in
 
 This is the output of an ls command from the root of a full-stack project folder.
 
-
+```
 Permissions Size User   Date Modified Name
 drwxrwxr-x     - rgupta 30 May 22:03   app
 drwxrwxr-x     - rgupta 30 May 22:03   bin
@@ -48,7 +48,7 @@ drwxrwxr-x     - rgupta 30 May 22:03   vendor
 .rw-rw-r--  1.4k rgupta 30 May 22:03   README.md
 .rw-rw-r--  2.4k rgupta 30 May 22:03   tailwind.config.js
 .rw-rw-r--  254k rgupta 30 May 22:03   yarn.lock
-
+```
 
 
 While working on a big project you will be creating a similar kind of project structure for your project each folder having different kind of files such as source code, logs, environment variables, tests, dependencies.
