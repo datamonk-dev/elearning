@@ -24,7 +24,7 @@ Let's start with your roadmap: understanding the architecture and building it st
 ### What Each Component Does:
 
 * **Weather API**: OpenWeatherMap provides real-time weather data
-* **Python Producer**: Your data collector that fetches API data every 5 minutes
+* **Python Producer**: Your data collector that fetches API data every 2 minutes
 * **Apache Kafka**: The message broker that handles high-throughput data streaming
 * **Apache Spark**: The processing engine that analyzes streaming data in real-time
 * **Timer**: Scheduler that triggers data collection automatically
@@ -66,7 +66,7 @@ Now let's go step by step.
 
 - 1.Register at OpenWeatherMap
 - 2.Get your free API key
-- 3.Note: Free tier allows 1000 calls/day (perfect for 5-minute intervals)
+- 3.Note: Free tier allows 1000 calls/day (perfect for 2-minute intervals)
 
 ### 1. `main.py` – The Orchestrator
 
