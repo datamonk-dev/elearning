@@ -66,7 +66,7 @@ Now let's go step by step.
 
 - 1.Register at OpenWeatherMap
 - 2.Get your free API key
-- 3.Note: Free tier allows 1000 calls/day (perfect for 2-minute intervals)
+- 3.Note: Free tier allows 1000 calls/day 
 
 ### 1. `main.py` – The Orchestrator
 
