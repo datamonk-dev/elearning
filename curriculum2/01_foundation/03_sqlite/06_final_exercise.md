@@ -1,43 +1,90 @@
-## Bug Tracker - Web Interface
+# Bug Tracker - Final Capstone Project
 
-This project is the final capstone for your SQLite course. You will connect the `bug_tracker.db` you built to a live web interface running on your local machine.
+This project is the final exercise for your SQLite course. You will connect the `bug_tracker.db` you built to a live web application running on your local machine using the Flask framework.
 
 ## Your Mission
 
-Your goal is to implement the search functionality. You will edit **one** Python file to query the database and display the results on the webpage.
+Your goal is to implement the database search functionality. You will edit **one** Python file (`app.py`) to add the correct SQL query that finds bugs based on user input.
 
-### Step 1: Setup
+### Step 1: Final Folder Structure
 
-1.  Clone this repository to your local machine.
-2.  Find the `bug_tracker.db` file you created in the previous modules. **Copy and paste this file into the root of this project folder.** The folder should now contain `index.html`, `README.md`, `bug_tracker.db`, and the `cgi-bin` directory.
-3.  This project requires no external libraries, only the Python standard library.
+Your project folder should have the following simple structure. You will need to create the `app.py` file yourself.
 
-### Step 2: Run the Web Server
+```
+bug_tracker_app/
+├── app.py           # The Flask application script you will edit.
+└── setup.sql        # The script to create your database.
+```
 
-1.  Open your terminal or command prompt in the root directory of this project.
-2.  Run the following command. This tells Python to start a simple web server that knows how to execute our CGI script.
+### Step 2: Create the Database
 
-    ```bash
-    # For Python 3
-    python3 -m http.server --cgi
+1. Open your terminal or command prompt in your project folder (`bug_tracker_app/`).
+  
+2. Run the following command to create and populate your database file. This will create a `bug_tracker.db` file in your folder.
+  
+  ```
+  sqlite3 bug_tracker.db < setup.sql
+  ```
+  
+
+### Step 3: Set Up a Virtual Environment
+
+To avoid conflicts with other Python projects, we will create an isolated environment for this application.
+
+1. From your project folder, create a virtual environment named `venv`:
+  
+  ```
+  python3 -m venv venv
+  ```
+  
+2. Activate the environment. You must do this every time you work on the project.
+  
+  * **On macOS and Linux:**
+    
     ```
+    source venv/bin/activate
+    ```
+    
+  
+    
+  
+  Your terminal prompt should now change to show `(venv)` at the beginning.
+  
 
-3.  If successful, you will see a message like `Serving HTTP on 0.0.0.0 port 8000 (http://0.0.0.0:8000/) ...`
+### Step 4: Install Dependencies
 
-### Step 3: View the Webpage
+With your virtual environment active, install the required Flask framework. It will be installed only inside this environment.
 
-1.  Open your web browser and navigate to the following address: [http://localhost:8000](http://localhost:8000)
-2.  You should see the "Bug Tracker Search" page. Try searching for something like "crash".
-3.  It won't work yet! The page will refresh, but no results will be shown. This is because the backend script is incomplete.
+```
+pip install Flask
+```
 
-### Step 4: Implement the Search Logic
+### Step 5: Implement the Search Logic
 
-1.  Open the file `cgi-bin/search.py` in your code editor.
-2.  Read the comments inside the file. Your only task is to **complete the two sections marked with `# TODO`**.
-    * **Part 1:** Write the SQL query to search across multiple fields.
-    * **Part 2:** Execute the query and format the results.
-3.  You will need to write a single SQL query that uses `JOIN` to access the programmer's name and `LIKE` with `OR` clauses to search multiple columns (`bugs.description`, `bugs.status`, `bugs.priority`, and `programmers.name`).
+1. Open the `app.py` file in your code editor.
+  
+2. Read the comments inside the file. Your only task is to **complete the `sql_query` variable** inside the `index()` function.
+  
+3. You will need to write a single SQL query that uses `JOIN` to access the programmer's name and `LIKE` with `OR` clauses to search across the bug's description, status, priority, and the programmer's name.
+  
 
-### Step 5: Test Your Work
+### Step 6: Run the Application
 
-Once you have edited and saved `search.py`, go back to your browser and try searching again. If your code is correct, you should now see a table of results appearing below the search bar.
+1. Make sure your virtual environment is still active.
+  
+2. Once you have added your SQL query to `app.py`, run the application from your terminal:
+  
+  ```
+  python3 app.py
+  ```
+  
+3. You will see output that includes a line like `* Running on http://127.0.0.1:5000`.
+  
+4. Open that URL (`http://127.0.0.1:5000`) in your web browser.
+  
+
+### Step 7: Test Your Work
+
+If your SQL query is correct, you should now have a fully functional web application. Test it by searching for terms like "Sania", "High", or "crash".
+
+Congratulations! You have successfully designed a database schema, created a database, and connected it to a modern web application front-end.
