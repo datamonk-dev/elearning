@@ -7,7 +7,7 @@
 
 ---
 
-## Let’s Start with a Simple Question:
+### Let’s Start with a Simple Question:
 
 **Why do we need Polars in the first place?**
 
@@ -26,9 +26,9 @@ That’s where **Polars** comes in.
 
 ---
 
-## The Real-World Problems Polars Solves
+### The Real-World Problems Polars Solves
 
-### Problem 1: Memory Overload
+#### Problem 1: Memory Overload
 
 Most tools try to load **entire files into memory**, even if you only want to look at a few columns. This is a problem when your file is huge.
 
@@ -36,7 +36,7 @@ Most tools try to load **entire files into memory**, even if you only want to lo
 
 ---
 
-### Problem 2: Sluggish Performance
+#### Problem 2: Sluggish Performance
 
 Some tools process data using only one CPU core—slowly walking through row by row.
 
@@ -44,7 +44,7 @@ Some tools process data using only one CPU core—slowly walking through row by 
 
 ---
 
-### Problem 3: Complex, Repetitive Code
+#### Problem 3: Complex, Repetitive Code
 
 In many tools, you write lots of lines of code just to clean or transform your data. It can get messy quickly.
 
@@ -52,7 +52,7 @@ In many tools, you write lots of lines of code just to clean or transform your d
 
 ---
 
-### Problem 4: Waiting Too Long for Results
+#### Problem 4: Waiting Too Long for Results
 
 Sometimes you’re experimenting and want to **build a plan** before you run it. But most tools run every step immediately, slowing you down.
 
@@ -60,7 +60,7 @@ Sometimes you’re experimenting and want to **build a plan** before you run it.
 
 ---
 
-### Problem 5: Dates and Times are Hard
+#### Problem 5: Dates and Times are Hard
 
 Time-based data is everywhere (logs, purchases, events), but working with dates can be painful.
 
@@ -68,7 +68,7 @@ Time-based data is everywhere (logs, purchases, events), but working with dates 
 
 ---
 
-## When Should You Use Polars?
+### When Should You Use Polars?
 
 Use Polars when:
 
@@ -82,13 +82,13 @@ Think of Polars as your go-to tool for **fast, scalable data work**, especially 
 
 ---
 
-##  Now Let’s Explore What Polars Can Do
+###  Now Let’s Explore What Polars Can Do
 
 Now that you know **why** Polars exists, let’s look at what it can **actually do**!
 
 ---
 
-### Built for Speed
+#### Built for Speed
 
 Polars is written in **Rust**, a language known for speed and safety. That means you get:
 
@@ -100,7 +100,7 @@ It’s like having a Ferrari for your data engine.
 
 ---
 
-### Lazy Execution — Work Smarter, Not Harder
+#### Lazy Execution — Work Smarter, Not Harder
 
 Instead of running commands step-by-step, **Polars can “remember” your plan** and **optimize everything** before actually running it. This makes it super efficient.
 
@@ -121,7 +121,7 @@ Think of it like this:
 import polars as pl
 
 q = (
-    pl.scan_csv("sales.csv")
+    pl.scan_cs###v("sales.csv")
     .filter(pl.col("amount") > 500)
     .group_by("region")
     .agg(pl.col("amount").sum().alias("total_sales"))
@@ -239,13 +239,13 @@ Polars only needs about **2–4× the size of your dataset in RAM**, while still
 
 ---
 
-## Try This Out!
+### Try This Out!
 
 Ready to get hands-on? Let’s explore some easy exercises!
 
 ---
 
-### 1. **Explore a CSV File**
+#### 1. **Explore a CSV File**
 
 Download a dataset (e.g. [Titanic CSV](https://raw.githubusercontent.com/datasciencedojo/datasets/master/titanic.csv)) and load it using Polars.
 
@@ -257,7 +257,7 @@ print(df.head())
 
 ---
 
-### 2. **Clean and Filter Data**
+#### 2. **Clean and Filter Data**
 
 Filter out rows where `Age` is missing and where `Fare` > 100.
 
@@ -270,7 +270,7 @@ df_clean = (
 
 ---
 
-### 3. **Group and Summarize**
+#### 3. **Group and Summarize**
 
 Group passengers by class (`Pclass`) and calculate the average fare.
 
@@ -280,7 +280,7 @@ df.group_by("Pclass").agg(pl.col("Fare").mean())
 
 ---
 
-### 4. **Convert to and Load from Parquet**
+#### 4. **Convert to and Load from Parquet**
 
 Save your cleaned data as a Parquet file, then reload it.
 
@@ -291,7 +291,7 @@ df_new = pl.read_parquet("cleaned.parquet")
 
 ---
 
-### 5. **Work with DateTime**
+#### 5. **Work with DateTime**
 
 Create a small CSV with event timestamps and convert them to datetime.
 
@@ -300,7 +300,7 @@ Perfect! Here's the **Mini Project** section rewritten to **only give students t
 
 ---
 
-##  Mini Project: Clean and Explore the Titanic Dataset
+###  Mini Project: Clean and Explore the Titanic Dataset
 
 **Scenario:**
 You’ve just been handed the Titanic passenger dataset. Your job is to **clean the data** and make it ready for analysis.
@@ -337,7 +337,7 @@ Save it as `titanic.csv` in your working directory.
 
 ---
 
-## So,
+### So,
 
 You now know what Polars is, why it exists, what problems it solves, and how to use it in your data workflows. Whether you're cleaning CSVs, building pipelines, or analyzing large files—Polars gives you the speed and clarity you need.
 

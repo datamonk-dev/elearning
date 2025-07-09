@@ -1,7 +1,7 @@
 
 ---
 
-# Welcome to Python for Data Engineering!
+### Welcome to Python for Data Engineering!
 
 If you’re new to data engineering—or even to programming—**you’re in the right place**. This first step into the world of Python will be gentle, clear, and even a little fun.
 
@@ -9,7 +9,7 @@ We’re going to explore *why* Python is so popular (especially for data work), 
 
 ---
 
-## Why Python Is So Popular in Data & ML
+### Why Python Is So Popular in Data & ML
 
 You might’ve heard that *Python is everywhere*—and it’s true! It powers everything from tiny scripts to massive machine learning systems. But what *really* makes it shine for data folks? Let’s break it down:
 
@@ -34,13 +34,13 @@ Data comes from everywhere—APIs, spreadsheets, databases—and Python is amazi
 
 ---
 
-## Python’s Built-in Toolbox for Data
+#### Python’s Built-in Toolbox for Data
 
 Before reaching for fancy third-party tools, Python already gives you a great *standard library*—basically, a bunch of handy tools that come built-in.
 
 Here are a few you’ll use a lot in data engineering:
 
-### `collections`
+#### `collections`
 
 Useful for specialized data structures like `Counter` and `defaultdict`.
 
@@ -50,11 +50,11 @@ words = ['apple', 'banana', 'apple']
 print(Counter(words))  # Count of each word
 ```
 
-### `array`
+#### `array`
 
 Great for memory-efficient number arrays (though you’ll usually use `numpy` instead for number-heavy work).
 
-### `re`
+#### `re`
 
 Regular expressions! Perfect for searching and cleaning messy text.
 
@@ -65,7 +65,7 @@ if re.match(r"\S+@\S+\.\S+", email):
     print("Looks like an email!")
 ```
 
-### `json`, `csv`, `xml.etree.ElementTree`
+#### `json`, `csv`, `xml.etree.ElementTree`
 
 Tools to handle common data file formats like:
 
@@ -75,13 +75,13 @@ Tools to handle common data file formats like:
 
 ---
 
-## Supercharged: Third-Party Libraries for Data
+### Supercharged: Third-Party Libraries for Data
 
 Python really shines with its rich ecosystem of external libraries. These are like plugins you can install to do more powerful stuff.
 
 Here are a few that are super relevant for data engineering:
 
-### Tabular data → [`pola.rs`](https://pola.rs/)
+#### Tabular data → [`pola.rs`](https://pola.rs/)
 
 * Blazing-fast alternative to `pandas`
 * Built on Rust (don’t worry, you just use the Python wrapper)
@@ -92,7 +92,7 @@ df = pl.read_csv("data.csv")
 print(df.head())
 ```
 
-### Text data → [`nltk`](https://www.nltk.org/), [`spaCy`](https://spacy.io/)
+#### Text data → [`nltk`](https://www.nltk.org/), [`spaCy`](https://spacy.io/)
 
 * NLTK: classic, educational, flexible
 * spaCy: fast, production-ready, super smart
@@ -105,7 +105,7 @@ for token in doc:
     print(token.text, token.pos_)
 ```
 
-### Scientific computing → [`numpy`](https://numpy.org/), [`scipy`](https://scipy.org/)
+#### Scientific computing → [`numpy`](https://numpy.org/), [`scipy`](https://scipy.org/)
 
 * numpy: fast arrays & math
 * scipy: stats, signals, simulations (and more!)
@@ -114,13 +114,13 @@ These are used in everything from simulations to ML pipelines.
 
 ---
 
-## Real Talk: Why This Matters for You
+### Real Talk: Why This Matters for You
 
 As a data engineer, you’ll often be **cleaning, transforming, and moving data around**. Python makes these tasks feel less like manual labor and more like creative problem solving. Whether you're extracting data from APIs, transforming it for analysis, or feeding it into a database—Python is your sidekick.
 
 ---
 
-## Try This Out!
+### Try This Out!
 
 1. **Write a script to count words in a sentence.**
    Hint: Use `split()` and `collections.Counter`.

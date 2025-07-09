@@ -5,7 +5,7 @@
 
 ---
 
-##  What Is Apache Airflow?
+###  What Is Apache Airflow?
 
 Apache Airflow is like a **choreographer** for your data pipeline dance.
 
@@ -18,7 +18,7 @@ It’s like saying:
 
 ---
 
-##  DAG-Based Workflow
+###  DAG-Based Workflow
 
 At the heart of Airflow is something called a **DAG**:
 **Directed Acyclic Graph**.
@@ -38,7 +38,7 @@ Airflow lets you write this using **Python code**, so your workflows are version
 
 ---
 
-##  Metadata Database
+###  Metadata Database
 
 Behind the scenes, Airflow stores everything it knows in a **metadata database**:
 
@@ -53,7 +53,7 @@ This database is *Airflow’s brain*. Without it, it couldn’t keep track of wh
 
 ---
 
-##  Webserver UI
+###  Webserver UI
 
 One of the best parts of Airflow is its **built-in web interface**.
 
@@ -69,7 +69,7 @@ No more SSH-ing into servers to see what went wrong. Just open your browser and 
 
 ---
 
-##  Roles and Permissions
+###  Roles and Permissions
 
 Airflow comes with **RBAC**—Role-Based Access Control.
 
@@ -85,13 +85,13 @@ This is super helpful in teams and enterprises where different people have diffe
 
 ---
 
-##  DockerOperator
+###  DockerOperator
 
 What if your data task runs inside a **Docker container**?
 
 No problem. Airflow has an operator for that!
 
-### `DockerOperator` lets you:
+#### `DockerOperator` lets you:
 
 * Run tasks inside isolated environments
 * Use pre-built containers with specific dependencies
@@ -101,7 +101,7 @@ No problem. Airflow has an operator for that!
 
 ---
 
-##  Sensors – Waiting Until the Time Is Right
+###  Sensors – Waiting Until the Time Is Right
 
 Airflow also has a cool concept called **Sensors**.
 
@@ -119,7 +119,7 @@ Sensors help build **real-time-aware** pipelines—where you don’t just run th
 
 ---
 
-##  Try This Out! (Airflow Style)
+###  Try This Out! (Airflow Style)
 
 Here are a few fun beginner tasks to explore the world of Airflow:
 
@@ -140,7 +140,7 @@ Here are a few fun beginner tasks to explore the world of Airflow:
 
 ---
 
-##  Learn More
+###  Learn More
 
 * [Airflow Concepts – Official Docs](https://airflow.apache.org/docs/apache-airflow/stable/concepts/index.html)
 

@@ -1,7 +1,7 @@
 
 ---
 
-# 0. Introduction: Why Do We Need a Lakehouse?
+# Introduction: Why Do We Need a Lakehouse?
 
 Welcome, curious mind! You’ve probably heard terms like *data warehouse*, *data lake*, and now this new thing called a *Lakehouse*. If you’re feeling a little lost—don’t worry. You’re not alone, and you’re in the right place.
 
@@ -9,7 +9,7 @@ We’re going to unpack these ideas together in a way that makes sense, even if 
 
 ---
 
-## What is a Lakehouse?
+### What is a Lakehouse?
 
 Let’s start with a simple picture.
 
@@ -31,7 +31,7 @@ That’s the promise. And Delta Lake is one of the most popular ways to build on
 
 ---
 
-## The Problem with Traditional Data Lakes
+### The Problem with Traditional Data Lakes
 
 Let’s say you’re storing Parquet files in S3. Sounds great at first—cheap, scalable, and flexible.
 
@@ -48,7 +48,7 @@ This makes debugging, auditing, or building reliable pipelines really tricky.
 
 ---
 
-## How Delta Lakehouse Solves These Problems
+### How Delta Lakehouse Solves These Problems
 
 Delta Lake is like the superhero upgrade for your Parquet files. It adds:
 
@@ -64,7 +64,7 @@ It turns your messy, unreliable data lake into a structured, high-performance sy
 
 ---
 
-## Real-World Analogy: Warehouse vs Lake vs Lakehouse
+### Real-World Analogy: Warehouse vs Lake vs Lakehouse
 
 Let’s imagine you run a bookstore.
 

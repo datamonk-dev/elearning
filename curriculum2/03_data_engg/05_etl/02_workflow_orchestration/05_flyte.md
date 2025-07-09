@@ -5,7 +5,7 @@
 
 ---
 
-##  What Is Flyte?
+###  What Is Flyte?
 
 Flyte is a **container-native orchestration platform** designed for **data workflows and machine learning pipelines**.
 
@@ -23,7 +23,7 @@ And guess what? It's **backed by the Linux Foundation**, which means it has seri
 
 ---
 
-##  Container-Based Workflows
+###  Container-Based Workflows
 
 Flyte treats **every task in your workflow as a container**.
 
@@ -44,7 +44,7 @@ This is great for:
 
 ---
 
-##  Backed by the Linux Foundation
+###  Backed by the Linux Foundation
 
 Why does this matter?
 
@@ -55,11 +55,11 @@ Why does this matter?
 
 ---
 
-##  Real-World Use Cases
+###  Real-World Use Cases
 
 Flyte really shines in places where **data meets compute**—especially in:
 
-###  Machine Learning Pipelines
+####  Machine Learning Pipelines
 
 Let’s say you want to:
 
@@ -70,13 +70,13 @@ Let’s say you want to:
 
 Flyte makes it easy to split each of those steps into tasks—each running in its own environment—and tie them together as one clean, trackable workflow.
 
-###  Scientific Computation
+####  Scientific Computation
 
 Working in genomics, climate modeling, or astrophysics? Flyte can orchestrate compute-heavy workloads on distributed clusters, while keeping logs and artifacts easy to access.
 
 > Researchers love how reproducible and modular it is.
 
-###  ETL & Data Pipelines
+####  ETL & Data Pipelines
 
 Flyte can power traditional ETL tasks—like ingesting logs, cleaning data, and loading it into your data warehouse—but with more flexibility than Airflow if your workloads need container-level control.
 
@@ -84,7 +84,7 @@ Think: “Run this Spark job, then this model inference, then send results to S3
 
 ---
 
-## Why Flyte?
+### Why Flyte?
 
 * **Python-native**: You write workflows using plain ol’ Python decorators. No need to learn a new DSL.
 * **Type-safety**: Tasks are strongly typed. You catch bugs *before* runtime.
@@ -95,7 +95,7 @@ Think: “Run this Spark job, then this model inference, then send results to S3
 
 ---
 
-## Try This Out! (Flyte-Style Thinking)
+### Try This Out! (Flyte-Style Thinking)
 
 Let’s get your brain into Flyte-mode with a few fun exercises:
 
@@ -116,7 +116,7 @@ Let’s get your brain into Flyte-mode with a few fun exercises:
 
 ---
 
-##  Learn More
+###  Learn More
 
 * [Flyte Official Docs](https://docs.flyte.org/en/latest/)
 * [Flyte Examples on GitHub](https://github.com/flyteorg/flytesnacks)

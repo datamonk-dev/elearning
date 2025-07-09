@@ -1,7 +1,7 @@
 
 ---
 
-# Why Columnar Storage Matters in Data Engineering
+### Why Columnar Storage Matters in Data Engineering
 
 *Making data queries lightning fast (and making your life easier!)*
 
@@ -22,7 +22,7 @@ Let’s break it down.
 
 ---
 
-## The Problem with Row-Based Storage
+### The Problem with Row-Based Storage
 
 Traditional databases (like MySQL or PostgreSQL) store data **row by row**. That means all the columns of a row are stored together.
 
@@ -50,7 +50,7 @@ Not very efficient, right?
 
 ---
 
-## How Columnar Storage Fixes This
+### How Columnar Storage Fixes This
 
 In columnar storage, data is stored **column by column**, like this:
 
@@ -65,7 +65,7 @@ So if you only want to calculate the average age, the system **just reads the "A
 
 ---
 
-## Real-World Analogy: Focus Only on What You Need
+### Real-World Analogy: Focus Only on What You Need
 
 Let’s say you’re grading papers in a classroom. You only need to check the **math scores** of 100 students. But someone hands you their entire school file: attendance, address, blood group, hobbies...
 
@@ -76,11 +76,11 @@ No clutter. No delay. Just the data you care about.
 
 ---
 
-## Real-Time Speed Comparison
+### Real-Time Speed Comparison
 
 Let’s make this practical.
 
-### Test 1: Row-based Storage (Traditional DB)
+#### Test 1: Row-based Storage (Traditional DB)
 
 ```sql
 SELECT AVG(age) FROM students;
@@ -89,7 +89,7 @@ SELECT AVG(age) FROM students;
 Time taken: \~1.5 seconds
 (Reads entire rows, including mobile numbers and names)
 
-### Test 2: Columnar Storage (ClickHouse)
+#### Test 2: Columnar Storage (ClickHouse)
 
 ```sql
 SELECT AVG(age) FROM students;
@@ -102,7 +102,7 @@ Multiply that speed gain across **millions** or **billions** of rows—and you�
 
 ---
 
-## Where You'll Use Columnar Storage
+### Where You'll Use Columnar Storage
 
 You’ll encounter columnar databases in:
 
@@ -120,7 +120,7 @@ Popular tools that use columnar storage:
 
 ---
 
-## You’ve Got This!
+### You’ve Got This!
 
 Columnar storage isn’t just a cool feature—it’s a **superpower** for any data engineer working with analytical workloads.
 
@@ -130,20 +130,20 @@ And remember—don’t stress if this felt a little abstract at first. Like most
 
 ---
 
-##  Try This Out!:
+###  Try This Out!:
 
 Time to put your learning into practice!
 
 ---
 
-### 1. **Watch a Row vs. Column Storage Demo**
+#### 1. **Watch a Row vs. Column Storage Demo**
 
 This 3-minute video shows how columnar databases outperform row-based ones:
 👉 [Row vs Column Stores Explained](https://youtu.be/1MnvuNg33pA?si=OXs4Krm5M8G0NSry)
 
 ---
 
-### 2. **Compare a Row vs Column Query**
+#### 2. **Compare a Row vs Column Query**
 
 First you need a dataset! Search one and load that dataset in both (postgres and clickhouse) of the database.
 
@@ -153,7 +153,7 @@ What’s the time difference? Record your findings!
 
 ---
 
-### 4. **Draw It Out!**
+#### 4. **Draw It Out!**
 
 On paper, draw a mini-table with 5 students and 4 columns (name, age, mobile, GPA).
 Then re-draw it in a columnar format.
@@ -161,7 +161,7 @@ Label what gets read in a query like: “Get average GPA”.
 
 ---
 
-### 5. **Explain to a Friend**
+#### 5. **Explain to a Friend**
 
 Teaching is the best way to learn!
 Try explaining to a friend or classmate:

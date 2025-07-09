@@ -7,7 +7,7 @@ Curious how raw weather data transforms into charts you can actually use? In thi
 
 ---
 
-## 1. What is ETL?
+### 1. What is ETL?
 
 **ETL** stands for:
 
@@ -23,7 +23,7 @@ Analogy: Like making chai. You **extract** water, milk, tea leaves; **transform*
 
 ---
 
-## 2. What’s a Pipeline?
+### 2. What’s a Pipeline?
 
 A **pipeline** is a structured set of connected steps that data travels through:
 
@@ -33,7 +33,7 @@ Another analogy: It’s like your morning routine—wake up → brush teeth → 
 
 ---
 
-## 3. Real-World Use Cases
+### 3. Real-World Use Cases
 
 ETL pipelines shine everywhere:
 
@@ -45,7 +45,7 @@ What they all have in common? Turning chaotic, raw records into usable informati
 
 ---
 
-## 4. Tech Stack: From Simple to Industrial
+### 4. Tech Stack: From Simple to Industrial
 
 Here’s a peek at tools you’ll likely encounter in ETL pipelines:
 
@@ -58,7 +58,7 @@ Here’s a peek at tools you’ll likely encounter in ETL pipelines:
 
 We gonna cover the industry standard tools too, but before the it is important to taste how ETL actually flows.
 
-## 5. Why Begin with Python, SQLite & Matplotlib?
+### 5. Why Begin with Python, SQLite & Matplotlib?
 
 The idea isn’t to throw you into the ocean to teach you how to swim but to start you off in the pool first!
 
@@ -70,7 +70,7 @@ You'll learn exactly how data moves, gets cleaned, and ends up in a chart. Later
 
 ---
 
-## Let’s Talk About Weather Data ETL Project
+### Let’s Talk About Weather Data ETL Project
 
 ### The Big Idea:
 

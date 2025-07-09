@@ -98,7 +98,7 @@ A production-grade tool for automating PostgreSQL backups and disaster recovery.
 
 > Use case: Centralized backup system for multiple PostgreSQL instances—recover any server to any point in time.
 
-##  Analytics-Focused Extensions
+###  Analytics-Focused Extensions
 
 Some extensions are built specifically for analytical workloads—turning Postgres into a more powerful BI tool.
 
@@ -131,7 +131,7 @@ Provides utilities like pivot tables and crosstab reports.
 
 ---
 
-##  Try This Out!
+###  Try This Out!
 
 These quick exercises are all about recognizing *where* and *why* these extensions could fit into a data engineering workflow. Open Sakila, explore metadata, or brainstorm usage—no need to write code yet!
 

@@ -9,7 +9,7 @@ Instead, this is all about **how** SQL—and especially **SQLite**—fits into t
 
 ---
 
-## Why SQL Still Matters (Yes, Even in 2025)
+### Why SQL Still Matters (Yes, Even in 2025)
 
 SQL might be decades old, but it’s still *everywhere* in the data world. And for good reason:
 
@@ -23,7 +23,7 @@ In short: if your job involves touching data (hint: it will!), you’ll use SQL.
 
 ---
 
-## Why SQLite?
+### Why SQLite?
 
 You’ll probably encounter **PostgreSQL**, **BigQuery**, or **Snowflake** in production—but **SQLite** is still a *gem* for learning, prototyping, and local testing.
 
@@ -53,13 +53,13 @@ You’ll often use SQL queries to generate **aggregates, time series, or joins**
 
 ---
 
-## SQLite Extensions You Should Know
+### SQLite Extensions You Should Know
 
 SQLite is compact, but surprisingly flexible—thanks to its **extension system**. These allow you to do way more than just basic SELECTs.
 
 Here are some commonly used ones in data workflows:
 
-### `json1`
+#### `json1`
 
 Work with JSON data directly inside SQLite tables.
 
@@ -69,7 +69,7 @@ SELECT json_extract(data, '$.user.name') FROM logs;
 
 Great when dealing with semi-structured data from APIs or logs.
 
-### `fts5` (Full Text Search)
+#### `fts5` (Full Text Search)
 
 Adds blazing-fast full-text search across columns.
 
@@ -79,20 +79,20 @@ Use it to search product names, articles, comments, etc.
 SELECT * FROM documents WHERE content MATCH 'machine learning';
 ```
 
-### `Rtree`
+#### `Rtree`
 
 Efficiently indexes and queries spatial or range-based data (like coordinates or bounding boxes).
 
 Handy for anything geospatial or involving shapes.
 
-### `sqlite-vss`
+#### `sqlite-vss`
 
 A newer extension for **vector similarity search**.
 Used in AI/ML workflows—for example, searching through embeddings.
 
 ---
 
-### Heads-up: SQLite Has Limits
+#### Heads-up: SQLite Has Limits
 
 As cool as these extensions are, keep in mind:
 

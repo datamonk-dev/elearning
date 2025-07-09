@@ -6,13 +6,13 @@ PostgreSQL doesn't just handle data—it understands it. It's built for complex 
 
 Let's reopen the same case files—but this time, with more firepower.
 
-## Scene 1: Replaying the Same Case – But with PostgreSQL
+### Scene 1: Replaying the Same Case – But with PostgreSQL
 
 You'll use the exact same dataset (`people_large.csv`) and repeat the same tasks. But you're no longer guessing what's going on behind the scenes. PostgreSQL gives you tools to see, optimize, and scale.
 
 We won't cover how to install PostgreSQL or how to connect to it—you've already done that. Let's dive straight into the experience.
 
-### Step 1: Load the Large Dataset into PostgreSQL
+#### Step 1: Load the Large Dataset into PostgreSQL
 
 Using Python with sqlalchemy:
 
@@ -28,7 +28,7 @@ df.to_sql("people", engine, if_exists="replace", index=False)
 
 You'll notice the import might still take time—it's a large file. But PostgreSQL doesn't struggle. It digests.
 
-### Step 2: Run the Same Queries – Observe the Difference
+#### Step 2: Run the Same Queries – Observe the Difference
 
 ```sql
 SELECT country, COUNT(*)
@@ -56,7 +56,7 @@ The response?
 
 **Faster. Smoother.** PostgreSQL uses multiple CPU cores, efficient memory usage, and built-in caching. Queries that felt sluggish in SQLite are crisp here—even without indexing.
 
-### Step 3: Introduce Indexes – And Feel the Boost
+#### Step 3: Introduce Indexes – And Feel the Boost
 
 Let's say you'll be filtering a lot on job title and country. Try this:
 
@@ -93,7 +93,7 @@ EXPLAIN ANALYZE SELECT country, COUNT(*) FROM people GROUP BY country;
 
 This tells you exactly what PostgreSQL did: whether it scanned sequentially, used indexes, or parallelized operations.
 
-### Step 4: Let's Do Joins Again
+#### Step 4: Let's Do Joins Again
 
 Remember the join that strained SQLite?
 
@@ -116,7 +116,7 @@ ORDER BY j.salary DESC;
 
 PostgreSQL handles it with confidence. Joins, filters, sorts—it thrives under that load. If you're running this on a modern machine, you might see it using all available resources to optimize your query in real time.
 
-### Step 5: Zooming Out – What Just Happened?
+#### Step 5: Zooming Out – What Just Happened?
 
 In SQLite, you felt like a passenger. In PostgreSQL, you're the driver.
 
@@ -130,7 +130,7 @@ Here's what made the difference:
 | Concurrency | Single user | Multi-user, multi-process |
 | Optimizations | Minimal | Extensive |
 
-## Try This
+### Try This
 
 1. Import the same `people_large.csv` file into PostgreSQL.
 2. Run group-by queries and measure performance.
@@ -138,7 +138,7 @@ Here's what made the difference:
 4. Perform a join with a second table like `jobs_large.csv`.
 5. Use `EXPLAIN ANALYZE` to understand how PostgreSQL executes your queries.
 
-## What to Notice
+### What to Notice
 
 - PostgreSQL scales naturally with size and complexity.
 - You get visibility into performance, not just results.

@@ -11,7 +11,7 @@ Let’s start with your guidebook: the project structure.
 
 ---
 
-##  Project Structure Overview
+###  Project Structure Overview
 
 ```
 .
@@ -29,7 +29,7 @@ Now let’s go step by step.
 
 ---
 
-## 1. `main.py` – The Orchestrator
+### 1. `main.py` – The Orchestrator
 
 This will be your **main driver script**. It will reads your list of cities, initializes the database, and controls the ETL flow by the functions. So, create functions that will call different scripts to perform differernt operations.
 
@@ -55,7 +55,7 @@ This is your **workflow engine**, done in plain Python.
 
 ---
 
-## 2. `create_tables.py` – Creating Your Database Schema
+### 2. `create_tables.py` – Creating Your Database Schema
 
 Before storing any data, we need tables!
 This file does exactly that—it creates three SQLite tables if they don’t already exist:
@@ -71,7 +71,7 @@ The `sqlite3` library makes it easy to work with databases from Python.
 
 ---
 
-## 3. `weather_utils.py` – The Extractor
+### 3. `weather_utils.py` – The Extractor
 
 Here we implement the **Extract** step of ETL. This script connects to [WeatherAPI](https://www.weatherapi.com/docs/) to fetch **hourly weather data** for a given city and date.
 
@@ -88,7 +88,7 @@ What it handles:
 
 ---
 
-##  4. `hourly_weather.py` – Storing the Raw Data
+###  4. `hourly_weather.py` – Storing the Raw Data
 
 Once we get weather data, this script takes over to **save each hourly record** in the `weather` table.
 
@@ -107,7 +107,7 @@ It uses `INSERT OR IGNORE` to prevent duplicate entries.
 
 ---
 
-## 5. `daily_weather.py` – Daily Transformation
+### 5. `daily_weather.py` – Daily Transformation
 
 Now we’re entering the **T (Transform)** part of ETL. You have hourly data of cities of specific date now transform it using sqlite3 query. Aggregate the average and insert the average
 of one specific day into the daily_weather table.
@@ -128,7 +128,7 @@ And then saves it to the `daily_weather` table.
 
 ---
 
-## 6. `global_weather.py` – Long-Term City Insights
+### 6. `global_weather.py` – Long-Term City Insights
 
 This script performs **a second transformation** on the `daily_weather` table, will take the entries from daily_weather table and aggregate the average of multiple cities on different
 days and store them in the global_weather table.
@@ -147,7 +147,7 @@ Then saves the results to the `global_weather` table using **UPSERT** (`ON CONFL
 
 ---
 
-## 7. Load: Visualizing the Insights
+### 7. Load: Visualizing the Insights
 
 At this point, you’ve:
 
@@ -162,7 +162,7 @@ Now comes the fun part—**turning those insights into visuals** using `matplotl
 
 ---
 
-## Stakeholder Questions: Insightful Visualizations
+### Stakeholder Questions: Insightful Visualizations
 
 We’re going to answer questions that real-world teams (like product managers or analysts) might ask.
 
@@ -196,7 +196,7 @@ Here are **8 questions**— 4 we’ll guide you through, and 4 you’ll try your
 
 Use `matplotlib` to explore these and see what patterns you uncover. You can even build a dashboard!
 
-## Wrapping Up
+### Wrapping Up
 
 Here’s what you learned:
 

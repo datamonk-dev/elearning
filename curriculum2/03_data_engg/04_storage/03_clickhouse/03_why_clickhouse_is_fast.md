@@ -11,7 +11,7 @@ Ever wonder *how* ClickHouse manages to crunch billions of rows in milliseconds?
 
 ---
 
-## 1. Concurrent Inserts Are Isolated from Each Other
+### 1. Concurrent Inserts Are Isolated from Each Other
 
 **Each insert writes to its own "data part"—no conflicts, no waiting.**
 
@@ -25,7 +25,7 @@ Think of it like students dropping their assignments in separate inbox trays. No
 
 ---
 
-## 2. Inserts and SELECTs Don’t Block Each Other
+### 2. Inserts and SELECTs Don’t Block Each Other
 
 **Writing and reading can happen at the same time—smoothly.**
 
@@ -42,7 +42,7 @@ They work in parallel, like different lanes on a highway. This isolation ensures
 
 ---
 
-## 3. Merge-Time Computation (Not Insert-Time)
+### 3. Merge-Time Computation (Not Insert-Time)
 
 **ClickHouse defers heavy lifting to the merge phase.**
 
@@ -63,7 +63,7 @@ This makes inserts light and fast while letting ClickHouse optimize everything l
 
 ---
 
-## 4. Data Compression Saves Space and Boosts Speed
+### 4. Data Compression Saves Space and Boosts Speed
 
 **Codecs like Delta, GCD, and Gorilla reduce memory usage.**
 
@@ -82,7 +82,7 @@ Compressed data = less to read = faster queries.
 
 ---
 
-## 5. Vectorized Query Processing = All Cores, All In
+### 5. Vectorized Query Processing = All Cores, All In
 
 **ClickHouse uses the full power of your CPU—every core, every instruction.**
 
@@ -106,13 +106,13 @@ ClickHouse scales **vertically** (across CPU cores) and **horizontally** (across
 
 ---
 
-## 6. Data Pruning: Skip the Irrelevant
+### 6. Data Pruning: Skip the Irrelevant
 
 **ClickHouse avoids reading data it doesn’t need.**
 
 This is a beautiful feature.
 
-### Imagine This Like a Library:
+#### Imagine This Like a Library:
 
 Picture a giant library—that’s your database.
 
@@ -158,13 +158,13 @@ This technique is called **data pruning**, and it’s a big reason ClickHouse ca
 
 ---
 
-## Try This Out!:
+### Try This Out!:
 
 Put your learning into action with these hands-on tasks!
 
 ---
 
-### 1. **Test Isolated Inserts and Queries**
+#### 1. **Test Isolated Inserts and Queries**
 
 In the ClickHouse Playground:
 
@@ -176,14 +176,14 @@ Observe how fast everything stays—even while data is flowing in.
 
 ---
 
-### 2. **Experiment with ReplacingMergeTree**
+#### 2. **Experiment with ReplacingMergeTree**
 
 Create a table with engine ReplacingMergeTree and insert duplicate rows.
 See how ClickHouse only keeps the latest version after a while.
 
 ---
 
-### 3. **Write a Vectorized Query**
+#### 3. **Write a Vectorized Query**
 
 Try a big SUM or AVG query on a million rows.
 ClickHouse will auto-vectorize it—but notice how fast it runs.

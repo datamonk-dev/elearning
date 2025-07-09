@@ -6,7 +6,7 @@
 
 # Weather ETL with Polars + Delta Lake
 
-##  Overview
+###  Overview
 
 In this project, you’ll recreate your hourly-to-daily weather ETL process—but this time using a **modern data engineering stack**:
 
@@ -23,7 +23,7 @@ This hands-on project similar to what we have done  walks you through:
 
 ---
 
-## Prerequisites
+### Prerequisites
 
 Install these packages first:
 
@@ -33,7 +33,7 @@ pip install polars deltalake
 
 ---
 
-## Step 1: Load Hourly Weather Data
+### Step 1: Load Hourly Weather Data
 
 We assume you’ve already exported your SQLite `weather` table into a CSV:
 
@@ -71,7 +71,7 @@ df = df.with_columns([
 ```
 ---
 
-## Step 2: Aggregate Hourly → Daily
+### Step 2: Aggregate Hourly → Daily
 
 Group each city’s daily data:
 
@@ -93,7 +93,7 @@ This mimics your SQL logic—but now using Polars’ expressive, lazy-style tran
 
 ---
 
-## Step 3: Save as Delta Table (Version 0)
+### Step 3: Save as Delta Table (Version 0)
 
 > Note: Here, we're working with a CSV file, but Delta Lake has the ability to handle various file formats and convert them into Delta tables, which can then be used like regular tables for performing a wide range of operations.
 
@@ -112,7 +112,7 @@ write_deltalake(
 
 ---
 
-##  Step 4: Append More Data (Version 1+)
+###  Step 4: Append More Data (Version 1+)
 
 Let’s simulate new daily records:
 
@@ -134,7 +134,7 @@ You’ve now created **version 1** of the table. This is where **ACID transactio
 
 ---
 
-##  Step 5: Time Travel with Polars
+###  Step 5: Time Travel with Polars
 
 Want to see past versions of your data? No problem.
 
@@ -153,7 +153,7 @@ This is the **power of time travel** — letting you rollback or audit your data
 ---
 
 
-## Step 6: Partitioning + Metadata-Based Pruning
+### Step 6: Partitioning + Metadata-Based Pruning
 
 Delta Lake uses **Parquet + metadata** for ultra-efficient reads.
 
@@ -176,7 +176,7 @@ Behind the scenes, Delta uses **min/max stats** and **file-level metadata** to s
 
 ---
 
-## Step 7: Global City Weather
+### Step 7: Global City Weather
 
 Let’s complete the pipeline with a final city-level aggregate:
 
@@ -198,7 +198,7 @@ This summary reflects all past and present data.
 
 ---
 
-##  Try This Out!:
+###  Try This Out!:
 
 1. **Append multiple days** of data and observe version increases.
 2. **Time travel** to version 0 to see original data.
@@ -207,7 +207,7 @@ This summary reflects all past and present data.
 
 ---
 
-## Wrap-up: Why This Stack Rocks
+### Wrap-up: Why This Stack Rocks
 
 **Polars + Delta Lake** gives you:
 
@@ -221,7 +221,7 @@ This summary reflects all past and present data.
 
 ---
 
-## Learn More
+### Learn More
 
 * [Polars Delta lake Guide](https://docs.pola.rs/api/python/dev/reference/index.html)
 * [Delta Lake Concepts](https://delta.io/)
