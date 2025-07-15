@@ -58,7 +58,7 @@ git hash-object docs/jarvis.txt
 
 You can also view file content using this hash
 ```bash
-git cat-file -p 9daeafb9864cf43055ae93beb0afd6c7d144bfa4
+git cat-file -p 9daeafb9864cf43055ae93beb0afd6c7d144bfa4                    # +++
 ```
 
 These are **blobs**, the raw contents of your files, compressed and stored in `.git/objects`.
@@ -76,7 +76,7 @@ git commit -m "Initial commit"
 To see the commit hash:
 
 ```bash
-git log --oneline
+git log --oneline                 # +++
 # e.g., 6a1f0c1 Initial commit
 ```
 
@@ -87,7 +87,7 @@ git log --oneline
 
 
 ```bash
-git cat-file -p 6a1f0c1
+git cat-file -p 6a1f0c1                # +++
 ```
 
 Output:
@@ -121,7 +121,7 @@ Example output:
 Now inspect the docs sub-tree:
 
 ```bash
-git cat-file -p 1f3b0c55...
+git cat-file -p 1f3b0c55...                    # +++
 ```
 
 Output:
@@ -178,3 +178,16 @@ Commit (points to a Tree)
 
 ---
 
+
+### Submission guidelines
+
+1. **GitHub Submission:**
+  - The repository that you have already created named `datamonk-internship_projects` on your GitHub account.
+  - Within `foundation`, create a subdirectory named `02_git`.
+  - Add your markdown or text files containing your answers to the appropriate subdirectory with the project name.
+  - For each command marked with the comment `# +++`, run the command in your terminal and take a screenshot of the output.
+  - Push all these screenshots with the md or text file of your answer.
+  - Push all changes to your GitHub repository.
+
+2. **Screenshot Submission:**
+  - If you encounter any issues or errors, you can upload a screenshot of the error in the image upload section.

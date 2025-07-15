@@ -67,7 +67,7 @@ OUTPUT_FILE="../data/user_summary.json"
 
 curl -s "$API_URL" | jq '[.[] | {id, name, email}]' > "$OUTPUT_FILE"
 
-echo "Data saved to $OUTPUT_FILE"
+echo "Data saved to $OUTPUT_FILE"                 # +++
 ```
 
 **Step 4: Execute the Script and Verify the Output**
@@ -75,7 +75,7 @@ echo "Data saved to $OUTPUT_FILE"
 1. Make your new script executable.
 
 ```bash
-chmod +x scripts/fetch_data.sh
+chmod +x scripts/fetch_data.sh                     # +++
 ```
 2. Run the script.
 
@@ -86,15 +86,30 @@ chmod +x scripts/fetch_data.sh
 - First, check the contents of your summary file to ensure the data was processed correctly.
 
 ```bsah
-cat data/user_summary.json
+cat data/user_summary.json                      # +++
 ```
 - Next, use `ripgrep` (`rg`) to search for a specific user's email within your project to confirm the data is searchable.
 
 ```bash
-rg "Sincere@april.biz"
+rg "Sincere@april.biz"                          # +++
 ```
 - Finally, use `tree` to visualize the complete project structure, including your new script and data file.
 
 ```bash
-tree
+tree                                            # +++
 ```
+
+### Submission guidelines
+
+1. **GitHub Submission:**
+  - Create a repository named `datamonk-internship_projects` on your GitHub account.
+  - Inside the repository, create a directory called `foundation`.
+  - Within `foundation`, create a subdirectory named `01_linux`.
+  - Write your answers to the "Reflect on This" section and save them in a `.txt` or `.md` file.
+  - Add your markdown or text files containing your answers to the appropriate subdirectory with the project name.
+  - For each command marked with the comment `# +++`, run the command in your terminal and take a screenshot of the output.
+  - Push all these screenshots with the md or text file of your answer.
+  - Push all changes to your GitHub repository.
+
+2. **Screenshot Submission:**
+  - If you encounter any issues or errors, you can upload a screenshot of the error in the image upload section.

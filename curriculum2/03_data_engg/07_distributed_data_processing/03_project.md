@@ -66,7 +66,7 @@ Now let's go step by step.
 
 - 1.Register at OpenWeatherMap
 - 2.Get your free API key
-- 3.Note: Free tier allows 1000 calls/day 
+- 3.Note: Free tier allows 1000 calls/day
 
 ### 1. `main.py` – The Orchestrator
 
@@ -185,3 +185,15 @@ You're now equipped to explore advanced streaming tools like Apache Flink, Kafka
 Keep building, keep streaming, and keep experimenting.
 
 ---
+
+
+### Submission guidelines
+
+1. **GitHub Submission:**
+  - In the subdirectory under the `datamonk-internship_projects` named `python_backend` on your GitHub account.
+  - Push your code files including the main file and its dependenices .py file.\
+  - Also push the screenshots showing the batch table on the console output. 
+
+
+2. **Screenshot Submission:**
+  - If you encounter any issues or errors, you can upload a screenshot of the error in the image upload section.

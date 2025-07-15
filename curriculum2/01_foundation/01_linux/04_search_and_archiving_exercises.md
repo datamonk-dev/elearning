@@ -38,7 +38,7 @@ echo "[2025-06-17 15:10] INFO: User 'admin' logged in." > raw_logs/app_1.log
 echo "[2025-06-17 15:11] ERROR: Failed to connect to database. Service unavailable." >> raw_logs/app_1.log
 echo "[2025-06-17 15:12] INFO: Server startup complete." > raw_logs/server.log
 echo "[2025-06-17 15:13] WARN: Disk space is running low." >> raw_logs/server.log
-echo "[2025-06-17 15:14] FATAL_ERROR: Authentication service failed." > raw_logs/auth_service.txt
+echo "[2025-06-17 15:14] FATAL_ERROR: Authentication service failed." > raw_logs/auth_service.txt           # +++
 ```
 
 **Step 2: Find and Analyze Log Data**
@@ -46,19 +46,19 @@ echo "[2025-06-17 15:14] FATAL_ERROR: Authentication service failed." > raw_logs
 1. Your first task is to find all files in the `raw_logs` directory that might contain log data, regardless of their extension (`.log` or `.txt`). Use the find command to list them.
 
 ```bash
-find raw_logs/ -type f
+find raw_logs/ -type f                                         # +++
 ```
 
 2. Now, search recursively through the `raw_logs` directory for any line containing the word "ERROR" (case-sensitive).
 
 ```bash
-grep -r "ERROR" raw_logs/
+grep -r "ERROR" raw_logs/                                        # +++
 ```
 
 3. Redirect the output of that `grep` command into a new summary file inside the `processed_logs` directory.
 
 ```bash
-grep -r "ERROR" raw_logs/ > processed_logs/error_summary.txt
+grep -r "ERROR" raw_logs/ > processed_logs/error_summary.txt         # +++
 ```
 
 4. **Verification:** Use `cat` to view the contents of ```processed_logs/error_summary.txt``` and confirm it contains the two lines with "ERROR" and "FATAL_ERROR".
@@ -81,7 +81,23 @@ zip delivery_package/error_summary.zip processed_logs/error_summary.txt
 3. **Verification:** List the contents of the `delivery_package` directory to ensure both archives were created successfully.
 
 ```bash
-ls delivery_package/
+ls delivery_package/                            # +++
 ```
 
 Hint: How could you check the contents of your new archives without extracting them? Use `man tar` and `man unzip` to find out! Look for options like `-t` for tar and `-l` for unzip.
+
+### Submission guidelines
+
+1. **GitHub Submission:**
+  - Create a repository named `datamonk-internship_projects` on your GitHub account.
+  - Inside the repository, create a directory called `foundation`.
+  - Within `foundation`, create a subdirectory named `01_linux`.
+  - Write your answers to the "Reflect on This" section and save them in a `.txt` or `.md` file.
+  - Add your markdown or text files containing your answers to the appropriate subdirectory with the project name.
+  - For each command marked with the comment `# +++`, run the command in your terminal and take a screenshot of the output.
+  - Push all these screenshots with the md or text file of your answer.
+  - And follow this submission approach for every project in this internship.
+  - Push all changes to your GitHub repository.
+
+2. **Screenshot Submission:**
+  - If you encounter any issues or errors, you can upload a screenshot of the error in the image upload section.

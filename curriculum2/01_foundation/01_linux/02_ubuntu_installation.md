@@ -2,7 +2,7 @@
 
 
 > **Before You Start:**
->
+> * If you are using mac no need to install Ubuntu
 > * Backup all your important data.
 > * Ensure your device has at least 50GB free space.
 > * Make sure BitLocker is **disabled**.
@@ -177,3 +177,8 @@ Upon restart, you’ll see **GRUB menu**:
 ### Videos
 * [How to Dual Boot Ubuntu 24.04 LTS and Windows 10 / 11](https://youtu.be/qq-7X8zLP7g)
 * [How to Install Ubuntu 24.04 Latest Version on Windows 10 [Dual Boot Ubuntu & Windows 10]](https://youtu.be/m9G_koazXvE)
+
+### Submission guidelines
+
+github link: Leave it blank.
+Image:  take a screenshot of the terminal after running `fastfetch` on the command line.  You may need to intstall `fastfetch`, if you don't already have one. Use `sudo apt install fastfetch` for the installation.
