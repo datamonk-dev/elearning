@@ -175,3 +175,12 @@ python main_wf.py
 
 ---
 
+### Submission guidelines
+
+1. **GitHub Submission:**
+  - In the subdirectory under the `datamonk-internship_projects` named `python_backend` on your GitHub account.
+  - Push your code files including the main file and its dependenices .py file.
+
+
+2. **Screenshot Submission:**
+  - If you encounter any issues or errors, you can upload a screenshot of the error in the image upload section.

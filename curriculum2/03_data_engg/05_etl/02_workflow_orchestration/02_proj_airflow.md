@@ -164,3 +164,14 @@ You've now learned how to:
 Airflow takes your one-off scripts and turns them into **reliable, production-ready pipelines**.
 
 ---
+
+
+### Submission guidelines
+
+1. **GitHub Submission:**
+  - In the subdirectory under the `datamonk-internship_projects` named `python_backend` on your GitHub account.
+  - Push your code files, including the DAG file and all dependencies.
+  - Upload screenshots of the DAG graph view from the Airflow UI, and also include screenshots of the task logs from the UI. - Push all changes to your GitHub repository.
+
+2. **Screenshot Submission:**
+  - If you encounter any issues or errors, you can upload a screenshot of the error in the image upload section.

@@ -175,7 +175,7 @@ Convert between:
 *  Turn your project into a Python package
 *  Try Test-Driven Development (TDD)
 *  Write parameterized tests with `pytest.mark.parametrize`
-* Use `pytest-benchmark` to test performance
+*  Use `pytest-benchmark` to test performance
 
 ---
 
@@ -201,3 +201,17 @@ def test_boiling_point():
     assert convert_c_to_f(100) == 212
 ```
 > Remember, this is **your capstone**—a chance to shine and prove to yourself how far you’ve come. Focus on writing clean, meaningful tests. Even if the project is simple, great testing shows *real software craftsmanship*.
+
+
+
+### Submission guidelines
+
+1. **GitHub Submission:**
+  - Create a subdirectory under the `datamonk-internship_projects` named `python_backend` on your GitHub account.
+  - Push your code files.
+  - Add your markdown or text files containing your answers to the appropriate subdirectory with the project name.
+  - Push all these screenshots with the md or text file of your answer.
+  - Push all changes to your GitHub repository.
+
+2. **Screenshot Submission:**
+  - If you encounter any issues or errors, you can upload a screenshot of the error in the image upload section.

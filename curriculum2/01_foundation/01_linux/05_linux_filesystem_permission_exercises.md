@@ -78,7 +78,8 @@ chmod -R 760 team_project/
 **Verification:** Check the new permissions.
 
 ```bash
-ls -l team_project/
+
+ls -l team_project/            # +++
 ```
 The output should show **drwxrw----** for the `src` directory and `-rwxrw----` for the files.
 
@@ -94,7 +95,7 @@ rm team_project/src/test.js
 2. As Teammate: Switch to the `dev_user` account.
 
 ```bash
-su - dev_user
+su - dev_user              # +++
 ```
 Enter the password you set for `dev_user`. Now, try to perform some actions.
 
@@ -109,7 +110,7 @@ cat app.js
 touch feature.js
 
 # Try to make a file executable (should fail, as group doesn't have execute)
-chmod +x app.js
+chmod +x app.js                         # +++
 ```
 
 3. Log out of the `dev_user` account to return to your own user session.
@@ -133,3 +134,18 @@ Remove the project directory.
 ```bash
 rm -rf team_project/
 ```
+
+### Submission guidelines
+
+1. **GitHub Submission:**
+  - Create a repository named `datamonk-internship_projects` on your GitHub account.
+  - Inside the repository, create a directory called `foundation`.
+  - Within `foundation`, create a subdirectory named `01_linux`.
+  - Write your answers to the "Reflect on This" section and save them in a `.txt` or `.md` file.
+  - Add your markdown or text files containing your answers to the appropriate subdirectory with the project name.
+  - For each command marked with the comment `# +++`, run the command in your terminal and take a screenshot of the output.
+  - Push all these screenshots with the md or text file of your answer.
+  - Push all changes to your GitHub repository.
+
+2. **Screenshot Submission:**
+  - If you encounter any issues or errors, you can upload a screenshot of the error in the image upload section.
