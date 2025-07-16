@@ -17,7 +17,6 @@ Requirements
 ### Submission guidelines
 
 1. **GitHub Submission:**
-  - You should submit following artifacts in the [google form](https://forms.gle/yaQjnWWYXVX83e3p8)
   - Github repository containing the code
   - Screen recording showcasing the functionalities (CRUD operations), S3 buckets the artifacts being saved to, EC2 instance that is    running the application.
   - Within `foundation`, create a md file name `foundation_project`.

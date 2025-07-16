@@ -2,7 +2,7 @@
 
 
 > **Before You Start:**
-> * If you are using mac no need to install Ubuntu
+> * If you are using mac no need to install Ubuntu just echo hello in your terminal and submit the screenshot and move next.
 > * Backup all your important data.
 > * Ensure your device has at least 50GB free space.
 > * Make sure BitLocker is **disabled**.
