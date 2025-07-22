@@ -46,19 +46,19 @@ echo "[2025-06-17 15:14] FATAL_ERROR: Authentication service failed." > raw_logs
 1. Your first task is to find all files in the `raw_logs` directory that might contain log data, regardless of their extension (`.log` or `.txt`). Use the find command to list them.
 
 ```bash
-find raw_logs/ -type f                                         # +++
+find raw_logs/ -type f                                         
 ```
 
 2. Now, search recursively through the `raw_logs` directory for any line containing the word "ERROR" (case-sensitive).
 
 ```bash
-grep -r "ERROR" raw_logs/                                        # +++
+grep -r "ERROR" raw_logs/                                        
 ```
 
 3. Redirect the output of that `grep` command into a new summary file inside the `processed_logs` directory.
 
 ```bash
-grep -r "ERROR" raw_logs/ > processed_logs/error_summary.txt         # +++
+grep -r "ERROR" raw_logs/ > processed_logs/error_summary.txt         
 ```
 
 4. **Verification:** Use `cat` to view the contents of ```processed_logs/error_summary.txt``` and confirm it contains the two lines with "ERROR" and "FATAL_ERROR".
@@ -81,7 +81,7 @@ zip delivery_package/error_summary.zip processed_logs/error_summary.txt
 3. **Verification:** List the contents of the `delivery_package` directory to ensure both archives were created successfully.
 
 ```bash
-ls delivery_package/                            # +++
+ls delivery_package/                            
 ```
 
 Hint: How could you check the contents of your new archives without extracting them? Use `man tar` and `man unzip` to find out! Look for options like `-t` for tar and `-l` for unzip.
