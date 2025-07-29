@@ -47,10 +47,10 @@ Imagine your Linux system as a vast forest of files and folders. To find your wa
 
 The diagram below outlines some of the primary directories used by Linux for these purposes. Getting familiar with these will make it much easier to locate files and understand system organization.
 
-![Linux Directories](./img/linux_directories.png)
+![Linux Directories](https://i.ytimg.com/vi/42iQKuQodW4/maxresdefault.jpg)
 
 Want a more in-depth visual explanation? Watch this excellent video on Linux file system hierarchy:
-[The Linux File System Explained (YouTube)](hhttps://youtu.be/42iQKuQodW4)
+[The Linux File System Explained (YouTube)](https://youtu.be/42iQKuQodW4)
 
 In this chapter, we will dig into commands related to folder structure and file navigation in a Linux operating system.
 
