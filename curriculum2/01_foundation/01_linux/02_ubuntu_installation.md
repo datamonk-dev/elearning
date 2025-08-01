@@ -1,4 +1,33 @@
-### Dual Boot Ubuntu 24.04.2 LTS with Windows 10/11
+## Ubuntu Installation Guide - Choose Your Method
+### Two Ways to Install Ubuntu
+
+> #### Choose Your Installation Method:
+> **Method 1: VirtualBox Installation**- Safe and easy for beginners
+>* Run Ubuntu inside Windows without affecting your main system
+>* Perfect for learning and testing
+>* Easy to remove when no longer needed
+>
+>**Method 2: Dual Boot Installation** - Recommended for serious use
+>* Native performance and full hardware access
+>* Professional Linux experience
+>* Better for development and daily use
+---
+### Method 1: Install Ubuntu using VirtualBox
+> #### Alternative Installation Method:
+>* VirtualBox allows you to run Ubuntu inside Windows without dual booting.
+>* This method doesn't affect your main system and is ideal for testing or learning Linux.
+>* Perfect for learning and testing Linux.
+
+> #### What is VirtualBox and Why Use It?
+>* VirtualBox is a free virtualization software that allows you to run multiple operating systems on a single computer. It creates a "virtual machine" (VM) - essentially a computer within your computer.
+>* You should consider VirtualBox before attempting dual boot because it's much safer. With VirtualBox, Ubuntu runs in a contained environment, so there's no risk of accidentally damaging your Windows installation, no need to modify BIOS settings, and no BitLocker complications.
+
+> #### Documentation
+>* [VirtualBox Documentation](https://www.virtualbox.org/manual/)
+> #### Video
+>* [How to Install Ubuntu on VirtualBox](https://www.youtube.com/watch?v=jOImLHGc9dI)
+---
+### Method 2: Dual Boot Ubuntu 24.04.2 LTS with Windows 10/11 (Recommended)
 
 
 > **Before You Start:**
@@ -175,6 +204,7 @@ Upon restart, you’ll see **GRUB menu**:
 ### Documentation
 * [Official Documentation](https://ubuntu.com/tutorials/install-ubuntu-desktop#1-overview)
 ### Videos
+* [How to Set Up a Dual Boot on Any Laptop (Windows + Linux)](https://www.youtube.com/watch?v=Bf_vqCvcWKQ)
 * [How to Dual Boot Ubuntu 24.04 LTS and Windows 10 / 11](https://youtu.be/qq-7X8zLP7g)
 * [How to Install Ubuntu 24.04 Latest Version on Windows 10 [Dual Boot Ubuntu & Windows 10]](https://youtu.be/m9G_koazXvE)
 
