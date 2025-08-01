@@ -1,3 +1,19 @@
+### Install Ubuntu using VirtualBox  
+> #### Alternative Installation Method:
+> * VirtualBox allows you to run Ubuntu inside Windows without dual booting.
+> * This method doesn't affect your main system and is ideal for testing or learning Linux.
+> * Perfect for learning and testing Linux.
+
+> #### What is VirtualBox and Why Use It?
+> * VirtualBox is a free virtualization software that allows you to run multiple operating systems on a single computer. It creates a "virtual machine" (VM) - essentially a computer within your computer.
+> * You should consider VirtualBox before attempting dual boot because it's much safer. With VirtualBox, Ubuntu runs in a contained environment, so there's no risk of accidentally damaging your Windows installation, no need to modify BIOS settings, and no BitLocker complications.
+
+> ### Documentaion 
+>* [VirtualBox Documentaion](https://www.virtualbox.org/manual/)
+> ### Video
+> * [How to Install Ubuntu on VirtualBox](https://www.youtube.com/watch?v=jOImLHGc9dI)
+
+---
 ### Dual Boot Ubuntu 24.04.2 LTS with Windows 10/11
 
 
