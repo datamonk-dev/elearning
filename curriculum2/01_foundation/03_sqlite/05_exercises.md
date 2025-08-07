@@ -14,10 +14,16 @@
 12. Which films are longer than 120 minutes?
 13. What is the most common length of a movie?
 14. Which cities have the most customers?
-15. List all stores and how many films each has in inventory.
-16. What is the total number of payments made in February?
-17. Which languages are used in the film catalog?
-18. What are the five most frequently occurring actor last names?
-19. Which customers have spent more than \$100 in total payments?
 
 
+### Submission guidelines
+1. **GitHub Submission:**
+    - Q.List all stores and how many films each has in inventory?
+    - Q.What is the total number of payments made in February?
+    - Q.Which languages are used in the film catalog?
+    - Q.What are the five most frequently occurring actor last names?
+    - Q.Which customers have spent more than \$100 in total payments?
+    - Please ensure that each question file is uploaded individually to the repository, accompanied by its corresponding output screenshot or photo.
+
+2. **Screenshot Submission:**
+    - If you encounter any issues or errors, you can upload a screenshot of the error in the image upload section.

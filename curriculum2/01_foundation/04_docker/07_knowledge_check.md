@@ -65,4 +65,19 @@ Take a moment to check in on everything you’ve learned. These aren’t tests �
 24. What’s one thing you’ve built or tested using Docker so far?
 25. What’s something you’d like to try next with Docker?
 
+
+### Submission guidelines
+1. **GitHub Submission:**
+    - **Your Task:** Build a simple CRUD (Create, Read, Update, Delete) application using any language or framework you are comfortable with. The application should have a separate frontend and backend.
+    > use docker-compose
+
+    Run the docker-compose setup and include a screenshot of the terminal logs from a successful run.
+
+    Push the entire project directory (including all code, Docker files, and configuration) to GitHub.
+
+
+
+2. **Screenshot Submission:**
+    - If you encounter any issues or errors, you can upload a screenshot of the error in the image upload section.
+
 ---
