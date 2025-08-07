@@ -37,7 +37,6 @@ account.withdraw(200)
 account.get_balance()
 ```
 Output:
-
 ```
 Deposited ₹500 
 Withdrew ₹200 
