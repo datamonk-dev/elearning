@@ -1,54 +1,95 @@
+## Python OOP Project — Banking System with Inheritance & Polymorphism
+
 ### Objective
-Build a Python class to simulate a simple bank account system. You’ll implement methods to deposit money, withdraw money (with proper balance checks), and get the current balance. This project will help you understand object-oriented programming (OOP) in a fun and practical way.
 
-#### What You’ll Learn
-- Creating Python classes
+Create a Python program that simulates a simple **banking system** with two versions of a bank class:
 
-- Working with instance variables and methods
+1. **Base class** for basic banking features
+2. **Derived class** with extended features
 
-- Conditional logic (like checking for sufficient balance)
+You **must** use:
+* **Instance methods**
+* **Class methods**
+* **Static methods**
+* **Inheritance**
+* **Polymorphism** (method overriding)
+* `super()` for calling parent methods
+---
 
-- Exception handling (optional, for bonus!)
+### Requirements
 
-- Basic Git & GitHub usage (version control + showcasing your work)
+#### Create `Bank_v1` class
+* **Class attributes**:
 
-#### Project Instructions
-- **Step 1: Create a BankAccount class with the following:**
-    - ` __init__` (self, owner, balance=0): Initializes account with owner's name and optional balance (default is 0)
-    - deposit(self, amount): Adds amount to balance and prints confirmation
-    - withdraw(self, amount): Checks if sufficient balance exists; deducts if possible or prints an error
-    - get_balance(self): Prints the current balance
+  * Bank name
+  * Rate of interest
+  * Branch name
+* **Instance attributes** (set via `__init__`):
 
-- **Step 2: Create a simple script to:**
-    - Instantiate the class for a user (e.g., account = BankAccount("Alice", 1000))
-    - Perform some deposits and withdrawals
-    - Print the final balance
+  * Customer name
+  * Customer age
+  * Account number
+  * Balance
+* **Methods**:
 
-- **Step 3: Add some extra features**
-    - Add error handling: e.g., prevent withdrawing negative amounts
-    - Add transaction history
-    - Add a method to print account summary
+  * `deposit(amount)` → adds money to balance
+  * `customer_det()` → Prints customer details
+  * `bank_det()` (class method) → Prints bank details
+  * `withdraw()` → Asks for withdrawal amount and updates balance
+  * `get_int_value()` (static method) → Gets integer input from user
+---
 
-#### Example Output
+#### Create `Bank_v2` class
+* **Inherit** from `Bank_v1`
+* Add:
+
+  * New **branch name**
+  * Bank mobile number
+  * Customer PIN (extra parameter in `__init__`)
+* **Override**:
+
+  * `customer_det()` → Call parent’s version, then also print PIN
+  * `bank_det()` → Call parent’s version, then also print bank mobile number
+  * `withdraw()` → Ask for PIN, if correct → call parent’s withdraw method, else → print "Invalid Pin"
+---
+
+#### Demonstration
+* Create **one object** of `Bank_v2`
+* Call:
+
+  * `customer_det()`
+  * `bank_det()`
+  * `withdraw()`
+---
+
+### Hints
+* Use `@classmethod` for class-wide details
+* Use `@staticmethod` for input utilities
+* Use `super()` to avoid rewriting the same code
+* Override methods to demonstrate polymorphism
+---
+
+### Example Run (Expected Flow)
+
 ```
-account = BankAccount("Alice", 1000)
-account.deposit(500) 
-account.withdraw(200)
-account.get_balance()
+Enter amount: 500
+Success
+Current balance is 29500
+# same for the deposit too
 ```
-Output:
+
+Or, if PIN is wrong:
+
 ```
-Deposited ₹500 
-Withdrew ₹200 
-Current balance: ₹1300
+Invalid Pin
 ```
+---
+
 ### Submission guidelines
 1. **GitHub Submission:**
     - **Your Task:** Build a simple Python Bank Account system using classes and basic OOP.
-
-    Include a screenshot of the terminal logs from a successful run.
-
-    Push the entire project directory to GitHub.
+    - Include a screenshot of the terminal logs from a successful run.
+    - Push the entire project directory to GitHub.
 
 
 
