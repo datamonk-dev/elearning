@@ -163,17 +163,5 @@ Cleaning means organizing your files and code for readability and maintainabilit
 **Logging over print():**
 Logging provides structured and flexible ways to monitor your application. You can log information at different levels (info, warning, error) and save logs to files for later analysis. It’s much more powerful than using `print()` for debugging.
 
----
 
-### Final Capstone Project
-
-Time to bring it all together. Build a full project that includes:
-
-- Full CRUD (Create, Read, Update, Delete) operations
-- User authentication using JWT or OAuth2
-- A database (SQLite or PostgreSQL)
-- File upload functionality
-- Deployment to Render or Railway (or Docker!)
-
-You’re essentially building a complete, cloud-hosted API—exactly what real devs do!
 
