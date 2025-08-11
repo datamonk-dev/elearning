@@ -130,24 +130,4 @@ Here's what made the difference:
 | Concurrency | Single user | Multi-user, multi-process |
 | Optimizations | Minimal | Extensive |
 
-### Try This
 
-1. Import the same `people_large.csv` file into PostgreSQL.
-2. Run group-by queries and measure performance.
-3. Add indexes and rerun the same queries—what changes?
-4. Perform a join with a second table like `jobs_large.csv`.
-5. Use `EXPLAIN ANALYZE` to understand how PostgreSQL executes your queries.
-
-### What to Notice
-
-- PostgreSQL scales naturally with size and complexity.
-- You get visibility into performance, not just results.
-- You have options—indexing, tuning, parallelism.
-
-And yet... even PostgreSQL has its limits.
-
-What if you didn't want to manage infrastructure? What if you had billions of rows? What if your workload was more analytics than transactional?
-
-That's where our next stop begins.
-
----

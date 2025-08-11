@@ -131,24 +131,5 @@ Provides utilities like pivot tables and crosstab reports.
 
 ---
 
-###  Try This Out!
 
-These quick exercises are all about recognizing *where* and *why* these extensions could fit into a data engineering workflow. Open Sakila, explore metadata, or brainstorm usage—no need to write code yet!
-
-1. **Pick a Sakila table and imagine using `pg_trgm` for fuzzy search.**
-   → Try it on film titles or actor names.
-
-2. **List columns where `pgvector` could store ML model embeddings.**
-   → Think: user preferences, film similarity vectors, etc.
-
-3. **Propose a `pg_cron` task for Sakila.**
-   → Example: a nightly cleanup of old rentals or an update on stock availability.
-
-4. **Identify how Sakila’s rental data could benefit from TimescaleDB.**
-   → Focus on time-based queries like rentals per day/week.
-
-5. **Pretend you’re joining Sakila with another database using FDW.**
-   → What might that external database contain? (e.g., user accounts, billing records)
-
----
 

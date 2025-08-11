@@ -124,21 +124,57 @@ Something stronger is needed. Something built for data at scale.
 
 And just like in every good mystery... a new character is about to arrive.
 
-### Your Assignment
 
-Try it all yourself.
+### Assignment: Exploring Performance with SQLite
+Let’s put your learning into action by trying things out for yourself. This small experiment will help you understand where SQLite shines and where it starts to struggle.
 
-1. Run the same queries on `people_small.csv` and `people_large.csv`
-2. Observe the import time and query speed
-3. Try running multiple queries or joining two large tables
-4. Write down when the performance becomes a bottleneck
-5. Ask yourself: what could improve this?
+Follow the steps below like a mini project:
 
-This is where many data professionals find themselves—facing questions SQLite wasn't meant to answer alone.
+#### Step-by-Step Instructions
+1. **Load the Data**
 
-In the next chapter, we meet a tool designed for this scale.
+    - Use the same queries you learned earlier on two different files:
+        - [people_small.csv](https://share.google/GChbpfeoMuDm0Hh7L)
+        - [people_large.csv](https://share.google/GChbpfeoMuDm0Hh7L)
+    - Import them into SQLite and check how long it takes.
+2. **Try These Queries**<br>
+    Run the following SQL queries on both datasets (people_small and people_large):
 
+    - Query 1: Count how many people are in the dataset.
+    - Query 2: Find all people older than 50.
+    - Query 3: Get the average salary by job title.
+    - Query 4: Find the top 5 highest-paid people.
+    - Query 5 (Optional Advanced): Find how many people work in each city.
+
+3. **Measure Query Performance**
+    - Time how long each query takes on both datasets.
+    - You can use a timer or your code tool's execution time log.
+4. **Push It Further**
+
+    - Try running multiple queries back-to-back.
+    - Or create a second large table and try a `JOIN` query across them.
+5. **Record What You Observe**
+
+    - When does it start slowing down?
+    - Do some queries take longer than others?
 ---
+This kind of slowdown is a common point for many real-world data engineers. SQLite is lightweight and great for small-scale work—but it has limits.
 
-**Ready to see how PostgreSQL steps in?**
+### Submission guidelines
 
+1. **GitHub Submission:**
+- Create a subdirectory under the `datamonk-internship_projects` repository named `data_eng` on your GitHub account.
+- **Your Task:** <br>Perform all five steps above using both people_small.csv and people_large.csv.
+Your code should include:
+
+    - Data import steps
+    - At least three SQL queries (with timing)
+    - A join between two large tables
+    - Comments or print statements showing observations
+
+- **What to Submit:**<br>
+    - Push the full project folder to GitHub. This should include:
+    - A screenshot of terminal logs showing successful query timings or joins
+
+2. **Screenshot Submission:**
+    - If you encounter any issues or errors, you can upload a screenshot of the error in the image upload section.

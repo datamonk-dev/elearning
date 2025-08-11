@@ -156,14 +156,4 @@ Ideal for business reporting where you want to see totals by region, product, mo
 
 ---
 
-###  Hands-On Practice: Use What You Learned
-
-1. **Add a JSONB column** for flexible fields like rental metadata or product specs.
-2. **Try `citext`** on an email column and test case-insensitive behavior.
-3. **Use `hstore`** to store dynamic user preferences or tags.
-4. **Model booking windows** using `range` types.
-5. **Build a materialized view** to cache expensive join queries for analytics.
-6. **Test `pg_dump -F c`** to back up your database in custom format and restore it later.
-
----
 

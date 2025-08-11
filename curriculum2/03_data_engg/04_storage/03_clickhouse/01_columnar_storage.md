@@ -143,16 +143,6 @@ This 3-minute video shows how columnar databases outperform row-based ones:
 
 ---
 
-#### 2. **Compare a Row vs Column Query**
-
-First you need a dataset! Search one and load that dataset in both (postgres and clickhouse) of the database.
-
-Then compare them by running the same query.
-
-What’s the time difference? Record your findings!
-
----
-
 #### 4. **Draw It Out!**
 
 On paper, draw a mini-table with 5 students and 4 columns (name, age, mobile, GPA).
