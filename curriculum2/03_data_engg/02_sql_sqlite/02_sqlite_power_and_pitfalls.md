@@ -161,7 +161,9 @@ Follow the steps below like a mini project:
 This kind of slowdown is a common point for many real-world data engineers. SQLite is lightweight and great for small-scale work—but it has limits.
 
 ### Submission guidelines
+
 1. **GitHub Submission:**
+- Create a subdirectory under the `datamonk-internship_projects` repository named `data_eng` on your GitHub account.
 - **Your Task:** <br>Perform all five steps above using both people_small.csv and people_large.csv.
 Your code should include:
 
@@ -171,10 +173,7 @@ Your code should include:
     - Comments or print statements showing observations
 
 - **What to Submit:**<br>
-Push the full project folder to GitHub. This should include:
-
-    - Your .py or .ipynb file
-    - A README (optional, but good practice!)
+    - Push the full project folder to GitHub. This should include:
     - A screenshot of terminal logs showing successful query timings or joins
 
 2. **Screenshot Submission:**

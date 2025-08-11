@@ -97,6 +97,7 @@ Here are ideas — **write the SQL yourself and plot**:
 
 ### Submission guidelines
 1. **GitHub Submission:**
+- Create a subdirectory under the `datamonk-internship_projects` repository named `data_eng` on your GitHub account.
    - **Your Task:** Build a simple data visualization project.
    - Push the entire project directory to GitHub.
    - Including the screenshot of each chart.

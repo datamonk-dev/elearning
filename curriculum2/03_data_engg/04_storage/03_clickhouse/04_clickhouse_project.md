@@ -144,6 +144,9 @@ This project combines all exercises with their **proof submission requirements**
 ---
 
 **Final Submission:**
-Collect all screenshots, notes, and push into the github repo and attach the link and in case you face any error upload the error screenshot image in the image upload section.
+
+- Create a subdirectory under the `datamonk-internship_projects` repository named `data_eng` on your GitHub account.
+
+- Collect all screenshots, notes, and push into the github repo and attach the link and in case you face any error upload the error screenshot image in the image upload section.
 
 ---

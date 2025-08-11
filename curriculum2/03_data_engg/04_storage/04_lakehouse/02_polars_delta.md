@@ -230,3 +230,22 @@ This summary reflects all past and present data.
 
 ---
 
+### Submission Guidelines
+
+#### 1. GitHub Submission
+- Create a subdirectory under the `datamonk-internship_projects` repository named `data_eng` on your GitHub account.
+- Push all your **code files** or **notebooks** used for the exercise.
+- Add a **README.md** (or markdown file) with:
+  - Steps you followed for each task.
+  - Observations on performance, time travel, and before/after comparisons.
+- Push the **screenshots** showing:
+  - Appending multiple days of data.
+  - Time travel queries and results.
+  - Filtering by city/day and the performance output.
+  - Before/after overwrite comparison.
+- Commit and push all files to your GitHub repository.
+
+#### 2. Screenshot Submission (Errors)
+- You can also upload the screenshot in the image upload section for review.
+
+
