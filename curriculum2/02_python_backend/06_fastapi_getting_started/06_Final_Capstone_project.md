@@ -1,4 +1,4 @@
-### Your FastAPI Project 
+### Your FastAPI Project
 
 You're about to build a real-world backend API using FastAPI — with authentication, file uploads, database models, and cloud deployment.
 
@@ -201,7 +201,7 @@ Include:
    Your repository should include:
    - Complete source code
 
-   - Please capture and submit a screenshot that displays all the routes you’ve built, along with their corresponding input/output.
+   - Please capture and submit a screenshot of SwaggerUI that displays all the routes you’ve built.
 
 2. **Screenshot Submission:**
    - If you encounter any issues or errors, you can upload a screenshot of the error in the image upload section.

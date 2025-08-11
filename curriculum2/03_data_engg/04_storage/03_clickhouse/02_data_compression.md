@@ -170,7 +170,7 @@ Now insert the same 1 million rows into both, with increasing IDs and timestamps
 ```sql
 INSERT INTO ... SELECT number, now() + number FROM numbers(1000000);
 ```
-(Place both table name in the place "..." one by one)
+(Place both table name in place of "..." one by one)
 
 Then check the size on disk:
 
@@ -188,25 +188,7 @@ Less disk = faster reads = happier you.
 
 ---
 
-### Try This Out!:
-
-Let’s get hands-on and reinforce what you’ve learned.
-
----
-
-#### 1. **Create Two Tables: With and Without Codecs**
-
-Use the example above. Insert 1 million rows and compare their sizes using `system.parts`.
-
----
-
-#### 2. **Guess the Best Codec**
-
-Pick a column type (like timestamps or float values) and *guess* which codec would compress it best. Then test it by creating sample tables with that codec and checking `bytes_on_disk`.
-
----
-
-#### 3. **Read More about Codecs**
+### **More about Codecs**
 
 This is a great official link to bookmark:
 
