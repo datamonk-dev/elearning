@@ -95,7 +95,7 @@ We'll use a clever trick to get free access to these models. We'll use the stand
 
 Think of it like using your TV remote (the `openai` library) to control a different brand of TV box (OpenRouter) because they both speak the same 'language'. This way, you learn the industry-standard library while using free models to start\!
 
-### 🏋️‍♀️ Exercise 3: Build a Mini Q\&A Bot
+### Exercise 3: Build a Mini Q\&A Bot
 
 First, you'll need the official `openai` library.
 
@@ -321,6 +321,34 @@ Incredible work\! In a short time, you've gone from zero to building a fully fun
   * **Connecting to Models:** You know how to use the standard `openai` library to access models from services like OpenRouter.
   * **Adding Interactivity:** You can add buttons and handle file uploads to create a richer user experience.
   * **Building a Themed Bot:** You've seen how to use system prompts to create a bot for a specific topic.
+
+Here are the submission guidelines for your Chainlit project.
+
+***
+
+## Submission Guidelines
+
+### GitHub Submission:
+
+1.  **Create a Directory:** In your main projects repository on GitHub, create a new subdirectory named `chainlit_chatbot_project`.
+
+2.  **Push Your Code:** Add your final `app.py` file to this new directory.
+
+3.  **Add a README File:** Include a simple `README.md` file in the directory. In this file, briefly describe your project and include the command to run it (`chainlit run app.py -w`).
+
+4.  **Push Screenshots:** Create a `screenshots` folder inside your project directory. Add the following screenshots to demonstrate your working application:
+    * A screenshot of your bot answering a general knowledge question.
+    * A screenshot showing the "**Explain Simply**" button after an answer.
+    * A screenshot of your bot summarizing an uploaded `.txt` file.
+    * A screenshot of the Finance FAQ Bot answering a question (e.g., "What is inflation?").
+
+5.  **Push to GitHub:** Push all the above files and folders (`app.py`, `README.md`, and the `screenshots` folder) to your GitHub repository.
+
+***
+
+### Screenshot Submission (for Errors):
+
+* If you encounter any issues or errors that you cannot solve, you can upload a screenshot of the error message and your relevant code in the image upload section for assistance.
 
 ### Where to Go From Here
 
