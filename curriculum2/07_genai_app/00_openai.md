@@ -256,7 +256,7 @@ Compare this to plain text—it’s neat, structured, and ready for your program
 
 * [OpenAI API Docs](https://platform.openai.com/docs/)
 * [OpenRouter Docs](https://openrouter.ai/docs)
-* [Beginner’s Guide to APIs](https://www.freecodecamp.org/news/what-is-an-api-in-english-please/)
+* [Beginner’s Guide to APIs](https://www.geeksforgeeks.org/software-testing/what-is-an-api/)
 
 ---
 
