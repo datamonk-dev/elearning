@@ -1,4 +1,7 @@
-Hello there, future GenAI pioneer\! Welcome to a really exciting topic: **Function Calling**.
+
+-----
+
+Welcome to a really exciting topic: **Function Calling**.
 
 If you've ever wondered how you can get a smart AI like a chatbot to *do things* in the real world—like fetching live data, sending an email, or booking a ticket—you're in the right place. This is where the magic happens, and trust me, it's easier to understand than you might think\!
 
@@ -99,23 +102,58 @@ Let's break down the most important part: the `tools` definition.
 ```python
 # main.py
 
+# ahaaaa first import the api call function!
+# and the get weather too
+import json
+import time
+
 tools = [
     {
         "type": "function",
         "function": {
             "name": "get_weather",
-            "description": "Get the weather of the city",
+            "description": "Get the weather of the city ",
             "parameters": {
                 "type": "object",
                 "properties": {
                     "city": {"type": "string", "description": "Name of the city"},
-                    # ... other parameters
+                    # other parameters
                 },
                 "required": ["city"]
             }
         }
     }
 ]
+
+
+if __name__ == "__main__":
+  message = input("You: ")
+  input_list = [{"role": "user", "content": message}]
+  result = call_api(input_list, tools)
+
+import time, json
+
+for choice in result.choices:
+    tool_calls = choice.message.tool_calls
+    if tool_calls:
+        for tool_call in tool_calls:
+            args = json.loads(tool_call.function.arguments)
+
+            tool_result = {"Details": get_weather(args["city"])}
+
+            input_list.append({
+            "role": "function",
+            "name": tool_call.function.name,
+            "content": json.dumps(tool_result)
+        })
+
+
+        final_output = call_api(input_list)
+        print("Manjulika: ", final_output.choices[0].message.content) # or you can give any name to your model i prefer her!!
+
+    else:
+        print("Manjulika:", choice.message.content)
+
 ```
 
 This is the "user manual" we give to the AI for our `get_weather` tool. It’s written in a structured way (JSON schema) that the AI can understand perfectly.

@@ -31,6 +31,30 @@ Before your code can talk to OpenAI’s servers, it needs an **API key**. Think 
 
 ## Step 2: Your First Text Generation
 
+Setup the environment
+
+```bash
+pip install virtualenv
+```
+
+Now create a virtual environment
+
+```bash
+virtualenv venv
+```
+
+Activate the environment
+
+```bash
+source venv/bin/activate
+```
+
+Now install Openai
+
+```bash
+pip install openai
+```
+
 Here’s a simple Python script to generate text using OpenRouter:
 
 ```python
