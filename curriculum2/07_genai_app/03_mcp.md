@@ -47,7 +47,7 @@ You might have heard of "function calling" in the context of AI. Here's how MCP 
 *   **Classic Function Calling:** This is like giving the AI a specific, predefined function it can call. It's powerful but can be a bit rigid, often requiring you to hardcode the tools in advance. It’s like giving someone a single screwdriver for a job.
 *   **MCP:** MCP provides a more flexible and standardized framework. It's like giving the AI a full toolbox. The AI can dynamically discover what tools are available and how to use them. This makes it much more scalable and allows for more complex, multi-step tasks.
 
-👉 **Analogy:** Function calling is like a direct phone line to one specific person. MCP is like a universal switchboard that can connect you to anyone in the building.
+ **Analogy:** Function calling is like a direct phone line to one specific person. MCP is like a universal switchboard that can connect you to anyone in the building.
 
 ---
 
@@ -105,7 +105,7 @@ By understanding these three paths, you can see that MCP gives you the power to 
 
 ---
 
-### **7. Hands-On Project: An AI-Powered To-Do App **
+### **7. Hands-On Project: An AI-Powered To-Do App**
 
 Enough theory—let's get our hands dirty and **build something real!** We're going to create a to-do application where you can use plain English to ask your AI to:
 
@@ -300,6 +300,8 @@ This is the moment of truth. Go to the chat section in LM Studio, select the mod
 
 You'll see the AI think for a moment, recognize that it needs to use a tool, and then call your MCP server to perform the action. The AI will then give you a natural language response confirming that the task is done. Behind the scenes, it's all happening through your Python code and your SQLite database! 🪄
 
+Now, open your `.db` file using `sqlite3` and query the `todos` table—you'll be amazed to see the data appearing in your database.
+
 ---
 
 ### **Troubleshooting Tips**
@@ -307,10 +309,11 @@ You'll see the AI think for a moment, recognize that it needs to use a tool, and
 *   **`ModuleNotFoundError`:** If you see an error like `no module named 'mcp'`, it's likely that your virtual environment isn't active. Make sure you see `(.venv)` in your terminal prompt.
 *   **Server Won't Start:** Double-check that the `uv add "mcp[cli]"` command completed successfully.
 *   **LM Studio Connection Issues:** Ensure the `workingDirectory` path in your `mcp.json` file is the correct and absolute path to your project folder.
+*   **Show Logs:** If you want to read the full error message click on the show logs butoon in the right sidebar.
 
 ---
 
-### ** Wrap-Up**
+### **Wrap-Up**
 
 Congratulations! You've just taken a huge step in your generative AI journey. In this lesson, you learned:
 
