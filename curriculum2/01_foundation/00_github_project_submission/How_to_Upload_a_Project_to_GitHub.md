@@ -151,51 +151,51 @@ So, what happens when you make changes to your project and want to update the fi
 SSH keys enable secure communication with GitHub and eliminate the need to enter your password every time.
 
 1. Generate an SSH Key Pair
-Open your Terminal and run:
+   
+   Open your Terminal and run:
 
    ```bash
    ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
-   Press Enter to accept the default save location (/home/yourusername/.ssh/id_rsa).
    ```
 
-   Optionally, enter a passphrase or just press Enter to skip.
+   - Press Enter to accept the default save location (`/home/yourusername/.ssh/id_rsa`).
+   - Optionally, enter a passphrase or just press Enter to skip.
 
 2. Add Your SSH Key to the SSH Agent
-Start the SSH agent:
+
+   Start the SSH agent:
 
    ```bash
    eval "$(ssh-agent -s)"
-   Add your key to the agent:
    ```
+
+   Add your key to the agent:
 
    ```bash
    ssh-add ~/.ssh/id_rsa
-   Use the default path unless you specified another.
    ```
 
-3. Copy Your Public Key
-Copy your public key to the clipboard:
+   Use the default path unless you specified another.
+
+3. Copy Your Public Key to the Clipboard:
 
    ```bash
    cat ~/.ssh/id_rsa.pub
-   Select and copy the entire output text.
    ```
+
+   - Select and copy the entire output text.
 
 4. Add Your SSH Key to GitHub
    - Log in to your GitHub account and open **Settings**.
-
    - In the left sidebar, click **SSH and GPG keys**.
-
    - Click **New SSH key**.
-
    - Enter a title describing your device (example: “Linux Laptop”).
-
    - Paste your public key in the Key field.
-
    - Click **Add SSH key**.
 
 5. Verify Connection
-Type the following in Terminal:
+
+   Type the following in Terminal:
 
    ```bash
    ssh -T git@github.com
