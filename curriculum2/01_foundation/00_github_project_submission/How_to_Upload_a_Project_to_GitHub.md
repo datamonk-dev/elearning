@@ -77,77 +77,7 @@ This is the easiest way to get your files up on GitHub, perfect for your first t
 
 Your project is now online and safely stored on GitHub! You can send the link to anyone, and they'll be able to see your code.
 
-
-### Step 6: Upload Files Using the Command Line (The Developer's Way)
-
-The website upload is great for a one-time thing. But for projects you'll be updating regularly, using the command line is much more efficient. This might feel a little intimidating at first, but trust me, it will "click" once you do it a couple of times and you'll feel like a real pro!
-
-1. Open your Terminal (Linux) or Command Prompt/Git Bash (Windows).
-
-2. Navigate to your project folder on your computer. Use the cd (change directory) command.
-   ```bash
-   cd path/to/your/project
-   ```
-
-3. Initialize Git: Tell Git to start tracking this folder.
-   ```bash
-   git init
-   ```
-   You'll see a message saying "Initialized empty Git repository." This creates a hidden .git folder where all the tracking magic happens.
-
-4. Add Your Files: Tell Git which files you want to include in your next "snapshot." The dot . means "all files in this folder."
-   ```bash
-   git add .
-   ```
-
-5. Commit Your Files: Save your snapshot. The -m flag lets you write your commit message right in the command.
-   ```bash
-   git commit -m "Initial commit"
-   ```
-
-6. Link to Your GitHub Repo: Now, we need to tell your local Git project where its online home is on GitHub.
-   - First, let's make sure your main branch is called main, which is the new standard.
-     ```bash
-     git branch -M main
-     ```
-   - Next, grab the URL from your GitHub repository page (it should end in .git) and use this command. This command tells Git, "Hey, I'm giving the nickname 'origin' to this URL."
-     ```bash
-     git remote add origin https://github.com/your-username/my-first-project.git
-     ```
-     (Don't forget to replace your-username and my-first-project with your actual info!)
-
-7. Push Your Code: Finally, send your committed files up to GitHub!
-   ```bash
-   git push -u origin main
-   ```
-   The -u origin main part sets it up so that in the future, you can just type git push.
-
-### Step 7: Confirm Your Upload
-
-Head back to your repository's URL on GitHub (e.g., https://github.com/your-username/my-first-project) and refresh the page. You should see all of your project files there, safe and sound.
-
-Congratulations, you did it!
-
-### Step 8: How to Update Your Project Later
-
-So, what happens when you make changes to your project and want to update the files on GitHub? It's just three simple commands. This is the workflow you'll use all the time.
-
-1. Add the changes:
-   ```bash
-   git add .
-   ```
-
-2. Commit the changes with a descriptive message:
-   ```bash
-   git commit -m "Added a new feature"
-   ```
-
-3. Push the changes to GitHub:
-   ```bash
-   git push origin (branch name)
-   ```
-   
-### Step 9: Create and Add SSH Keys to GitHub
+### Step 6: Create and Add SSH Keys to GitHub
 SSH keys enable secure communication with GitHub and eliminate the need to enter your password every time.
 
 1. Generate an SSH Key Pair
@@ -202,6 +132,74 @@ SSH keys enable secure communication with GitHub and eliminate the need to enter
    ```
 
    - You should see a success message such as “Hi username! You’ve successfully authenticated...”.
-   
+
+### Step 7: Upload Files Using the Command Line (The Developer's Way)
+
+The website upload is great for a one-time thing. But for projects you'll be updating regularly, using the command line is much more efficient. This might feel a little intimidating at first, but trust me, it will "click" once you do it a couple of times and you'll feel like a real pro!
+
+1. Open your Terminal (Linux) or Command Prompt/Git Bash (Windows).
+
+2. Navigate to your project folder on your computer. Use the cd (change directory) command.
+   ```bash
+   cd path/to/your/project
+   ```
+
+3. Initialize Git: Tell Git to start tracking this folder.
+   ```bash
+   git init
+   ```
+   You'll see a message saying "Initialized empty Git repository." This creates a hidden .git folder where all the tracking magic happens.
+
+4. Add Your Files: Tell Git which files you want to include in your next "snapshot." The dot . means "all files in this folder."
+   ```bash
+   git add .
+   ```
+
+5. Commit Your Files: Save your snapshot. The -m flag lets you write your commit message right in the command.
+   ```bash
+   git commit -m "Initial commit"
+   ```
+
+6. Link to Your GitHub Repo: Now, we need to tell your local Git project where its online home is on GitHub.
+   - First, let's make sure your main branch is called main, which is the new standard.
+     ```bash
+     git branch -M main
+     ```
+   - Next, grab the URL from your GitHub repository page (it should end in .git) and use this command. This command tells Git, "Hey, I'm giving the nickname 'origin' to this URL."
+     ```bash
+     git remote add origin https://github.com/your-username/my-first-project.git
+     ```
+     (Don't forget to replace your-username and my-first-project with your actual info!)
+
+7. Push Your Code: Finally, send your committed files up to GitHub!
+   ```bash
+   git push -u origin main
+   ```
+   The -u origin main part sets it up so that in the future, you can just type git push.
+
+### Step 8: Confirm Your Upload
+
+Head back to your repository's URL on GitHub (e.g., https://github.com/your-username/my-first-project) and refresh the page. You should see all of your project files there, safe and sound.
+
+Congratulations, you did it!
+
+### Step 9: How to Update Your Project Later
+
+So, what happens when you make changes to your project and want to update the files on GitHub? It's just three simple commands. This is the workflow you'll use all the time.
+
+1. Add the changes:
+   ```bash
+   git add .
+   ```
+
+2. Commit the changes with a descriptive message:
+   ```bash
+   git commit -m "Added a new feature"
+   ```
+
+3. Push the changes to GitHub:
+   ```bash
+   git push origin (branch name)
+   ```
 
 And that's it! You now have the fundamental skills to use Git and GitHub for any project. It's a huge step forward in your developer journey, and you should be proud.
