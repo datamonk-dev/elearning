@@ -8,25 +8,14 @@ First things first, let's clear up a common point of confusion. You'll hear "Git
 
 **GitHub = A Cloud Drive and Clubhouse for Your Code.** GitHub is a website where you can store your Git projects. Think of it like Google Drive, but specially designed for code. It keeps your projects safe in the cloud and, more importantly, lets you collaborate with other developers, showcase your work, and contribute to amazing open-source projects.
 
-So, you'll use Git on your computer to manage your project's history, and GitHub online to store that project and share it. You need both!
-
-**[Insert Image Placeholder: GitHub Logo & Example Dashboard]**
+So, you'll use Git on your computer to manage your project's history, and GitHub online to store that project and share it. You need both! 
+<img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="GitHub Logo" width="30"/>
 
 ### Step 2: Install Git on Your Computer
 
 Before we can do anything else, you need to install the Git tool on your computer. Don't worry, it's a straightforward process.
 
-### For Windows:
-
-Head over to the official Git website: https://git-scm.com/downloads.
-
-The download for the latest version should start automatically. Once it's done, run the installer.
-
-The installer will ask you a bunch of questions. For now, the default settings are perfectly fine for most users. Just click "Next" through the prompts to complete the installation.
-
-### For Linux (Ubuntu):
-
-If you're using Ubuntu, you can install Git with a couple of simple commands in your terminal.
+you can install Git with a couple of simple commands in your terminal.
 
 First, it's always a good idea to update your package list:
 
@@ -157,5 +146,62 @@ So, what happens when you make changes to your project and want to update the fi
    ```bash
    git push origin (branch name)
    ```
+   
+### Step 9: Create and Add SSH Keys to GitHub
+SSH keys enable secure communication with GitHub and eliminate the need to enter your password every time.
+
+1. Generate an SSH Key Pair
+Open your Terminal and run:
+
+   ```bash
+   ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
+   Press Enter to accept the default save location (/home/yourusername/.ssh/id_rsa).
+   ```
+
+   Optionally, enter a passphrase or just press Enter to skip.
+
+2. Add Your SSH Key to the SSH Agent
+Start the SSH agent:
+
+   ```bash
+   eval "$(ssh-agent -s)"
+   Add your key to the agent:
+   ```
+
+   ```bash
+   ssh-add ~/.ssh/id_rsa
+   Use the default path unless you specified another.
+   ```
+
+3. Copy Your Public Key
+Copy your public key to the clipboard:
+
+   ```bash
+   cat ~/.ssh/id_rsa.pub
+   Select and copy the entire output text.
+   ```
+
+4. Add Your SSH Key to GitHub
+   - Log in to your GitHub account and open **Settings**.
+
+   - In the left sidebar, click **SSH and GPG keys**.
+
+   - Click **New SSH key**.
+
+   - Enter a title describing your device (example: “Linux Laptop”).
+
+   - Paste your public key in the Key field.
+
+   - Click **Add SSH key**.
+
+5. Verify Connection
+Type the following in Terminal:
+
+   ```bash
+   ssh -T git@github.com
+   ```
+
+   - You should see a success message such as “Hi username! You’ve successfully authenticated...”.
+   
 
 And that's it! You now have the fundamental skills to use Git and GitHub for any project. It's a huge step forward in your developer journey, and you should be proud.
