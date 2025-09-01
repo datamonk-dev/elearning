@@ -19,18 +19,18 @@ You **must** use:
 ### Requirements
 
 #### Create `Bank_v1` class
-* **Class attributes**:
+- **Class attributes**:
 
   - Bank name
   - Rate of interest
   - Branch name
-* **Instance attributes** (set via `__init__`):
+- **Instance attributes** (set via `__init__`):
 
   - Customer name
   - Customer age
   - Account number
   - Balance
-* **Methods**:
+- **Methods**:
 
   - `deposit(amount)` → adds money to balance
   - `customer_det()` → Prints customer details
@@ -40,13 +40,13 @@ You **must** use:
 ---
 
 #### Create `Bank_v2` class
-* **Inherit** from `Bank_v1`
-* Add:
+- **Inherit** from `Bank_v1`
+- Add:
 
   - New **branch name**
   - Bank mobile number
   - Customer PIN (extra parameter in `__init__`)
-* **Override**:
+- **Override**:
 
   - `customer_det()` → Call parent’s version, then also print PIN
   - `bank_det()` → Call parent’s version, then also print bank mobile number
@@ -54,8 +54,8 @@ You **must** use:
 ---
 
 #### Demonstration
-* Create **one object** of `Bank_v2`
-* Call:
+- Create **one object** of `Bank_v2`
+- Call:
 
   - `customer_det()`
   - `bank_det()`
