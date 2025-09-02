@@ -18,11 +18,11 @@ Let’s begin.
 
 ## Step 1: Create Your OpenAI Account & API Key
 
-Before your code can talk to OpenAI’s servers, it needs an **API key**. Think of it like a Wi-Fi password—without it, you can’t connect.
+Before your code can talk to OpenRouter's servers, it needs an **API key**. Think of it like a Wi-Fi password—without it, you can’t connect.
 
-1. Go to [OpenAI’s website](https://platform.openai.com/) and sign up.
-2. In the dashboard, head to **API Keys**.
-3. Click **Create new secret key**.
+1. Go to **[OpenRouter](https://openrouter.ai/)** and sign up.
+2. In the search bar search for model named openai/gpt-4o, and then head to **API Keys**.
+3. Click **Create new API Key**.
 4. Copy and save it somewhere safe (don’t share it publicly—treat it like your ATM PIN ).
 
  As openai is not free we are using **[OpenRouter](https://openrouter.ai/)**, which acts as a gateway to OpenAI and other models. It’s a nice option if you want flexibility or cheaper pricing.
@@ -63,7 +63,7 @@ from openai import OpenAI
 # Step 1: Initialize the client with OpenRouter base URL + your key
 client = OpenAI(
   base_url="https://openrouter.ai/api/v1",
-  api_key="<OPENROUTER_API_KEY>",
+  api_key="<OPENROUTER_API_KEY>", # it will be good if you use .env for all your secrets
 )
 
 # Step 2: Send a request

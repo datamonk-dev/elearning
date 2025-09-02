@@ -86,7 +86,8 @@ def call_api(messages, tools=None):
     completion = client.chat.completions.create(
         model="openai/gpt-3.5-turbo-0613", # We're using a specific GPT model
         tools=tools,
-        messages=messages
+        messages=messages,
+        max_tokens=3000  #if you are facing the limited token issue you can add this limit too!!
     )
     return completion
 ```
@@ -149,7 +150,7 @@ for choice in result.choices:
 
 
         final_output = call_api(input_list)
-        print("Manjulika: ", final_output.choices[0].message.content) # or you can give any name to your model i prefer her!!
+        print("Manjulika: ", final_output.choices[0].message.content) # or you can give any name to your model I prefer her!!
 
     else:
         print("Manjulika:", choice.message.content)
