@@ -198,40 +198,6 @@ async def add_todo(title: str, description: str = ""):
     conn.close()
     return {"id": todo_id, "title": title, "status": "pending"}
 
-@mcp.tool()
-async def list_todos(status: str = None):
-    """Lists all todos, optionally filtered by status."""
-    conn = sqlite3.connect("todos.db")
-    conn.row_factory = sqlite3.Row
-    cursor = conn.cursor()
-    if status:
-        cursor.execute("SELECT * FROM todos WHERE status = ?", (status,))
-    else:
-        cursor.execute("SELECT * FROM todos")
-    rows = cursor.fetchall()
-    conn.close()
-    return [dict(row) for row in rows]
-
-@mcp.tool()
-async def update_todo_status(todo_id: int, status: str):
-    """Updates the status of a specific todo."""
-    now = datetime.now().isoformat()
-    conn = sqlite3.connect("todos.db")
-    cursor = conn.cursor()
-    cursor.execute("UPDATE todos SET status = ?, updated_at = ? WHERE id = ?", (status, now, todo_id))
-    conn.commit()
-    conn.close()
-    return {"id": todo_id, "status": status, "message": "Todo updated successfully"}
-
-@mcp.tool()
-async def delete_todo(todo_id: int):
-    """Deletes a todo from the database by its ID."""
-    conn = sqlite3.connect("todos.db")
-    cursor = conn.cursor()
-    cursor.execute("DELETE FROM todos WHERE id = ?", (todo_id,))
-    conn.commit()
-    conn.close()
-    return {"deleted_id": todo_id, "message": "Todo deleted successfully"}
 
 # --- Run the Server ---
 if __name__ == "__main__":
@@ -241,9 +207,9 @@ if __name__ == "__main__":
 
  This code gives your AI the power to:
 *   Add new to-dos.
-*   List existing to-dos.
-*   Update the status of a to-do.
-*   Delete a to-do.
+*   List existing to-dos is your task to do.
+*   Update the status of a to-do is your task to do.
+*   Delete a to-do is your task to do.
 
 ---
 
@@ -255,7 +221,7 @@ if __name__ == "__main__":
 uv run main.py
 ```
 
-If everything is set up correctly, your MCP server is now running and waiting for an AI to connect to it. How cool is that? 🎉
+If everything is set up correctly, your MCP server is now running and waiting for an AI to connect to it so do not worry if nothing is shown in the terminal. How cool is that?
 
 ---
 
@@ -264,26 +230,32 @@ If everything is set up correctly, your MCP server is now running and waiting fo
 For this step, we'll use **LM Studio**, a fantastic desktop application that lets you run LLMs on your own computer.
 
 1.  **Install LM Studio** from [lmstudio.ai](https://lmstudio.ai/).
-2.  Inside LM Studio, download a model. A smaller, instruction-tuned model like **Gemma 2B Instruct** is a great place to start.
-3.  Now, we need to tell LM Studio about our new MCP server. You can do this by editing the `mcp.json` configuration file.
-    *   In LM Studio, go to the "Program" tab (the `>plug_` icon) on the right-hand sidebar.
+2.  Next, click the search icon in the sidebar and find the model you want to download.
+3.  Inside LM Studio, download a model. A smaller, instruction-tuned model like **Gemma 2B Instruct** is a great place to start.
+4.  Now, we need to tell LM Studio about our new MCP server. You can do this by editing the `mcp.json` configuration file.
+    *   In LM Studio, go to the "Program" tab (the `plug` icon) under the text area where you type your question from there you can add mcp.
     *   Click on **Edit mcp.json**.
     *   Add the following configuration, making sure to replace `"path/of/main.py"` with the **absolute path** to the `mcp-server` folder you created.
 
 ```json
 {
   "mcpServers": {
-    "todo_manager": {
+    "filesystem": {
       "command": "uv",
       "args": [
+        "--directory",
+        "/your/path/to/main.py",
         "run",
         "main.py"
-      ],
-      "workingDirectory": "path/of/main.py"
+      ]
     }
   }
 }
 ```
+
+5. In the right sidebar, you'll see three tabs: **Context**, **Model**, and **Program**. Click on **Program**, then enable the MCP server you configured.
+6. Next, verify that the `add_todo` tool is available and enabled so you can use it in your AI commands.
+
 
 Save the file, and LM Studio will automatically detect and start your server!
 
@@ -294,11 +266,8 @@ Save the file, and LM Studio will automatically detect and start your server!
 This is the moment of truth. Go to the chat section in LM Studio, select the model you downloaded, and start giving it commands in natural language. Try things like:
 
 *   **"Add a to-do for my dentist appointment tomorrow."**
-*   **"Can you list all of my pending to-dos?"**
-*   **"Please mark to-do with ID 1 as 'completed'."**
-*   **"Delete the to-do with ID 2."**
 
-You'll see the AI think for a moment, recognize that it needs to use a tool, and then call your MCP server to perform the action. The AI will then give you a natural language response confirming that the task is done. Behind the scenes, it's all happening through your Python code and your SQLite database! 🪄
+You'll see the AI think for a moment, recognize that it needs to use a tool, and then call your MCP server to perform the action. The AI will then give you a natural language response confirming that the task is done. Behind the scenes, it's all happening through your Python code and your SQLite database! 
 
 Now, open your `.db` file using `sqlite3` and query the `todos` table—you'll be amazed to see the data appearing in your database.
 
