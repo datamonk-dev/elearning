@@ -14,11 +14,11 @@ Don't worry if some of these terms are new. We'll walk through it all, one step 
 
 -----
 
-## 1\. Environment Setup: Getting Your Workshop Ready\!
+### Environment Setup: Getting Your Workshop Ready\!
 
 Every great project starts with setting up your workspace. Think of this as gathering your tools and materials before you start building.
 
-### Install the Necessary Packages
+#### Install the Necessary Packages
 
 First, we need to install a few Python libraries. Open your terminal or command prompt and run this command:
 
@@ -34,7 +34,7 @@ Let's quickly break down what you're installing:
 
 We'll also need a way to store our data. For this, we'll use Python's built-in `sqlite3`, so no extra installation is needed\!
 
-### Configure Your API Key
+#### Configure Your API Key
 
 To use a powerful model, we need an API key. Think of it as a secret password that proves to the AI service that it's you. We'll use **OpenRouter**, which is like a universal remote for many different AI models.
 
@@ -42,11 +42,11 @@ To use a powerful model, we need an API key. Think of it as a secret password th
 
 -----
 
-## 1\. Your First LangChain Program: Let's Write Some Code\!
+### 1\. Your First LangChain Program: Let's Write Some Code\!
 
 Alright, your workshop is ready. Now, let's build something\! We'll write a Python script that asks an AI for a fun fact.
 
-### (a) Import Your Tools
+#### (a) Import Your Tools
 
 Create a new Python file (e.g., `first_app.py`). The first thing we do in any script is import the tools we need.
 
@@ -60,7 +60,7 @@ from langchain_core.messages import HumanMessage
   * `init_chat_model`: A super convenient function from LangChain to set up our connection to the AI model.
   * `HumanMessage`: This is how we format our prompt to the AI, as if a human is speaking.
 
-### (b) Initialize the LLM (The "Brain")
+#### (b) Initialize the LLM (The "Brain")
 
 Next, we need to load our API key and tell LangChain which AI model we want to use. We'll use `gpt-4o-mini` via OpenRouter, a great model that is fast and free on their platform.
 
@@ -77,7 +77,7 @@ model = init_chat_model(
 
 Here, `init_chat_model` is setting up the connection. We're pointing it to OpenRouter's URL and securely giving it our API key. You now have a `model` object in your code that is a direct line to a powerful AI\!
 
-### (c) Make a Simple Call (Let's Ask a Question\!)
+#### (c) Make a Simple Call (Let's Ask a Question\!)
 
 Now for the fun part\! Let's ask our model a question and see what it says.
 
@@ -101,11 +101,11 @@ Congratulations\! You've just built your first LangChain application. You succes
 
 -----
 
-## 2\. Storing the Response: Don't Forget What You've Learned\!
+### 2\. Storing the Response: Don't Forget What You've Learned\!
 
 Getting a response is great, but what if you want to save it? Storing AI generations is incredibly useful for keeping a history, analyzing outputs, or even training other models later on.
 
-### Option 1: Store in SQLite3 (The Digital Notebook )
+#### Option 1: Store in SQLite3 (The Digital Notebook )
 
 SQLite is a simple, file-based database that comes with Python. It's perfect for beginners. Let's save our space fact.
 
@@ -151,7 +151,7 @@ This part will be the project
 
 -----
 
-## 3\. Wrap-Up & What's Next?
+### 3\. Wrap-Up & What's Next?
 
 Amazing work today\! Take a moment to appreciate what you've accomplished. You have:
 

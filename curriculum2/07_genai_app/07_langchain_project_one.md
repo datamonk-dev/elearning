@@ -62,22 +62,22 @@ Once the download is complete, you should have a file named `gemma-3-1b-it-IQ4_N
 
 Now for the fun part! Let's wake up our AI brain. We'll use the `LlamaCpp` library, which is specifically designed to run these `.gguf` models.
 
-> `LlamaCpp` was created by a clever developer who didn’t want to deal with heavy libraries just to run a model. So, they built LlamaCpp — a lightweight way to run LLMs directly in C++!
+> `LlamaCpp` was created by a clever developer who didn’t want to deal with heavy libraries just to run a model. So, they built LlamaCpp — a lightweight way to run LLMs directly in C++ amazing right!!
 
-Create a new Python file (e.g., `app.py`) and add this code:
+Create a new Python file (e.g., `app.py`):
 
 ```python
 from langchain_community.llms import LlamaCpp
 
 # Point to the model file you downloaded
-model_path = "gemma-3-1b-it-IQ4_NL.gguf"
+model_path = "write the model file name here"
 
 # Load the LLM
 llm = LlamaCpp(
     model_path=model_path,
     n_ctx=2048,          # Context window size
     max_tokens=512,      # Max tokens to generate
-    seed=42,             # For reproducible results
+    seed=42,             # For reproducible results, means ask one question 10 time answer will be somewhat similar.
     verbose=False        # Set to True to see model details
 )
 
@@ -88,7 +88,7 @@ Let’s quickly break down those parameters:
 *   `model_path`: This simply tells LangChain where to find our downloaded Gemma file.
 *   `n_ctx` (Context Size): This is the model's "short-term memory." It defines how much text (your query + retrieved data) it can consider at once. 2048 tokens is a good starting point.
 *   `max_tokens`: This limits how long the generated answer can be.
-*   `seed`: This make sure that you should get the same result for the same     question.
+*   `seed`: This make sure that you should get the same result for the same question.
 
 
 This is a huge milestone! You've just loaded a powerful language model that's ready for your commands.
@@ -101,7 +101,7 @@ LLMs don't understand tables, rows, and columns directly. They understand *text*
 
 > You probably already have the stocks.csv file from a previous lesson. If not… well, maybe staying focused this time wouldn’t be such a bad idea.
 
-Now, let's use the `pandas` library to read this file and convert each row into a clean text snippet. Add this function to your Python script:
+Now, let's use the `pandas` library to read this file and convert each row into a clean text snippet.
 
 ```python
 import pandas as pd
@@ -116,8 +116,7 @@ def ingest_stocks_csv_to_text(csv_path="stocks.csv"):
     print(f" Loaded {len(texts)} company descriptions.")
     return texts
 
-# Run the function to get our texts
-stock_texts = ingest_stocks_csv_to_text()
+# Here run the function to get our texts and store it in variable.
 ```
 
 Great! We now have our financial data ready as a list of plain text descriptions.
@@ -128,9 +127,7 @@ Great! We now have our financial data ready as a list of plain text descriptions
 
 This next step is where the magic really begins. We need a way to search our `stock_texts` for the most relevant company to answer a user's question. We do this using **embeddings**.
 
-We'll use a popular open-source model called `gte-small` to create these embeddings.
-
-Add this code to your script:
+We'll use a popular open-source model called `gte-small` to create these embeddings do you remember about embeddings if not then whose fault is this?
 
 ```python
 from langchain_community.embeddings import HuggingFaceEmbeddings
@@ -161,8 +158,8 @@ from langchain_community.vectorstores import Chroma
 
 # Create the vector database from our text documents
 db = Chroma.from_texts(
-    texts=stock_texts,
-    embedding=embedding_model
+    texts= # here will come the stock text that you had stored in a variable.
+    embedding= # here will come the model which will do the embedding.
 )
 
 print(" Vector database created and data stored successfully!")
@@ -211,7 +208,7 @@ rag_chain = RetrievalQA.from_chain_type(
     chain_type_kwargs={"prompt": prompt}
 )
 
-print("✅ RAG chain created and ready to answer questions!")
+print("3RAG chain created and ready to answer questions!")
 ```
 And that's it! Our entire RAG pipeline is now complete.
 
@@ -235,9 +232,9 @@ while True:
 ```
 
 Run your Python script (`python app.py`). You can now ask questions like:
-*   "Which company makes smartphones and computers?"
-*   "What does Tesla do?"
-*   "Tell me about cloud computing services."
+*   "Which company should I invest in?"
+*   "Which companies are making a loss?"
+*   "Tell me about HDFC's status."
 
 You'll notice that the answers are grounded in the `stocks.csv` file. The model isn't just making things up; it's using the data you provided.
 
@@ -260,3 +257,17 @@ Congratulations! You have successfully built a complete, end-to-end RAG applicat
 *   **Experiment with Prompts:** Modify the prompt template to ask the model to perform different tasks, like summarizing a company's business in one sentence.
 *   **Try Other Models:** Explore other `.gguf` models available on [Hugging Face](https://huggingface.co/models?search=gguf).
 
+### Submission Guidelines
+
+#### GitHub Submission
+
+  * **Your Task:** Take the screenshots of the chats of the three question given above.
+  * **Project Upload:** Push the **entire project directory** and **screenshots** to your GitHub repository.
+  * **README File (Optional but Recommended):** Add a short `README.md` explaining what your bot does and how to run it.
+
+#### Screenshot Submission
+
+  * If your bot runs successfully → upload the **screenshot of conversation logs** with your GitHub repo link.
+  * If you face issues or errors → upload a **screenshot of the error logs** in the image upload section instead.
+
+-----
