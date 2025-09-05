@@ -311,7 +311,7 @@ You now have a working AI assistant that can manage your tasks for you. This is 
 
 ### GitHub Submission
 
-  * **Your Task:** Take the screenshots of the model you have used in the LMstudio and the data locally saved in the sqlite database.
+  * **Your Task:** Take the screenshots of the model you have used in the LMstudio, the conversation between you and the model and the data locally saved in the sqlite database.
   * **Project Upload:** Push the **entire project directory** and **screenshots** to your GitHub repository.
   * **README File (Optional but Recommended):** Add a short `README.md` explaining what your bot does and how to run it.
 

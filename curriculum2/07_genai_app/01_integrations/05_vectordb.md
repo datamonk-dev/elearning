@@ -35,7 +35,6 @@ Before we dive in, let’s get your environment ready:
 # Recommended: Python 3.9+
 python3 -m venv venv
 source venv/bin/activate   # (Linux/Mac)
-venv\Scripts\activate      # (Windows)
 
 # Install dependencies
 pip install pandas chromadb
