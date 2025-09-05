@@ -131,14 +131,7 @@ To make this as smooth as possible, we'll use a modern package manager called `u
     uv init
     ```
 
-3.  **Create and activate a virtual environment:**
-    ```bash
-    uv venv
-    source .venv/bin/activate  # On Windows, use: .venv\Scripts\activate
-    ```
-    (Don't worry, this just creates a clean, isolated space for our project's dependencies.)
-
-4.  **Install the necessary libraries:**
+3.  **Install the necessary libraries:**
     ```bash
     uv add "mcp[cli]" httpx python-dotenv
     ```
