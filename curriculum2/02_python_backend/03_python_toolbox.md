@@ -9,7 +9,7 @@ Think of libraries like apps on your phone. You wouldn’t build a calendar app 
 
 Similarly, Python libraries give you pre-written code to make your life easier. These are collections of functions and classes that you can use to solve common problems — things like reading files, working with dates, or even building websites!
 
-Python gves you two main types of libraries:
+Python gives you two main types of libraries:
 
 >**Standard Libraries** – Already packed with Python.
 
@@ -43,14 +43,14 @@ print(os.getcwd())
 **Real-life use case:** Making folders, renaming files, checking if a file exists — like a mini file explorer inside your code.
 
 Components :
-| Componets | Description |
-|------------------------|-------------|
-| [`os.paths`](https://docs.python.org/3/library/os.path.html)              | Handles file path operations (joining, splitting, etc.). Platform-independent. |
-| [`os.sys`](https://docs.python.org/3/library/sys.html)               | Access to interpreter variables and system-specific parameters (actually from `sys`, but used via `os`). |
-| [`os.environ`](https://docs.python.org/3/library/os.html#os.environ)           | Mapping object representing the string environment (like `os.environ['HOME']`). |
-| [`os.errno`](https://docs.python.org/3/library/errno.html)             | Error codes returned by OS-level operations (actually from `errno`, but often used with `os`). |
-| [`os.stat`](https://docs.python.org/3/library/os.html#os.stat)             | Used to get file metadata like size, permissions, last modified time, etc. |
 
+| Components | Description |
+|-----------|-------------|
+| [`os.path`](https://docs.python.org/3/library/os.path.html)              | Handles file path operations (joining, splitting, etc.). Platform-independent. |
+| [`os.environ`](https://docs.python.org/3/library/os.html#os.environ)           | Mapping object representing the string environment (like `os.environ['HOME']`). |
+| [`os.stat`](https://docs.python.org/3/library/os.html#os.stat)             | Used to get file metadata like size, permissions, last modified time, etc. |
+| [`os.getenv()`](https://docs.python.org/3/library/os.html#os.getenv)             | Fetches the value of an environment variable safely (with optional default). |
+| [`os.mkdir()`](https://docs.python.org/3/library/os.html#os.mkdir)             | Creates a new directory at the given path. |
 
 
  [re – Regular Expressions](https://www.w3schools.com/python/python_regex.asp)
@@ -90,9 +90,9 @@ print(response.status)
 ```
 **Real-life use case:** Downloading web pages or data from APIs.
 
-Componets :
+Components :
 
-| Componets            | Purpose / Description |
+| Components            | Purpose / Description |
 |----------------------|------------------------|
 | `urllib.request`     | For opening and reading URLs (like HTTP GET/POST requests). |
 | `urllib.parse`       | For parsing URLs into components or building query strings. |
@@ -113,7 +113,7 @@ class TestStuff(unittest.TestCase):
 ```
 **Real-life use case:** Building confidence that your code changes won’t introduce bugs. Think of it as a safety net.
 
-Componets :
+Components :
 
 | Components                                                                             | Description |
 |----------------------------------------------------------------------------------------|-------------|
@@ -138,7 +138,7 @@ print(sys.argv)  # Command-line args
 ```
 **Real-life use case:** Writing scripts that take inputs from users or run differently on different machines.
 
-Componets :
+Components :
 
 | Components                                                                             | Description |
 |----------------------------------------------------------------------------------------|-------------|
@@ -171,7 +171,7 @@ asyncio.run(hello())
 
 Components :
 
-| Componets                                                                 | Description |
+| Components                                                                 | Description |
 |----------------------------------------------------------------------------------------|-------------|
 | [`asyncio.coroutines`](https://docs.python.org/3/library/asyncio-task.html#coroutines) | Defines `coroutine` behavior and usage with `async`/`await`. |
 | [`asyncio.tasks`](https://docs.python.org/3/library/asyncio-task.html)                 | Tools to create, run, and manage tasks (`asyncio.create_task()`, etc.). |
@@ -217,7 +217,7 @@ print(data['name'])
 ```
 **Real-life use case:** Reading/writing data from/to web APIs or files.
 
-Componets :
+Components :
 
 | Components                                                | Description |
 |-----------------------------------------------------------|-------------|
@@ -239,7 +239,7 @@ print(datetime.now())
 ```
 **Real-life use case:** Timestamps, date comparisons, logs, reminders.
 
-Componets :
+Components :
 
 | Components                                                       | Description |
 |------------------------------------------------------------------|-------------|
@@ -281,7 +281,7 @@ Stuff like caching, decorators, and more — all in one functional toolbox. The 
 ```python
 from functools import lru_cache
 
-@lru_cache
+@lru_cache()
 def slow_func(x):
     return x * 2
 ```
@@ -289,7 +289,7 @@ def slow_func(x):
 
 Components :
 
-| Componets                                                                            | Description |
+| Components                                                                            | Description |
 |------------------------------------------------------------------------|-------------|
 | [`functools.lru_cache`](https://docs.python.org/3/library/functools.html#functools.lru_cache)       | Decorator that caches function results to speed up repeated calls. |
 | [`functools.wraps`](https://docs.python.org/3/library/functools.html#functools.wraps)               | Helps decorators preserve the original function’s metadata. |
