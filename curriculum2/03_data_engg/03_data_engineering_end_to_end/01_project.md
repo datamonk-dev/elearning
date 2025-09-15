@@ -177,7 +177,7 @@ Here are **8 questions**— 4 we’ll guide you through, and 4 you’ll try your
 3. **Most common weather conditions across all cities**
 4. **Avg Max Temperature in Major Indian Metros**
 
-📘 See the code and outputs in the visulization.ipynb in this directory:
+📘 Explore the code and outputs in this notebook: [visualization.ipynb](https://github.com/aryansamaria/dataset/blob/main/visualization.ipynb)
 
 
 ---
