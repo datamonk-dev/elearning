@@ -33,7 +33,7 @@ Your directory structure now looks like:
 internals/
 ├── marvel.txt
 └── docs/
-    └── jarvis.txt
+    └── secret.txt
 ```
 
 ---
