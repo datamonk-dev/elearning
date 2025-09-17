@@ -1,4 +1,4 @@
-# Course: Langfuse with LangChain – Observability for AI Apps
+# Langfuse with LangChain – Observability for AI Apps
 
 **Lesson: Making Your RAG App Observable with Langfuse**
 
@@ -44,7 +44,7 @@ LANGFUSE_SECRET_KEY=your_secret_key
 LANGFUSE_HOST=https://cloud.langfuse.com
 ```
 
-> ✅ You can find your keys in your Langfuse dashboard under *Project Settings → API Keys*.
+> You can find your keys in your Langfuse dashboard under *Project Settings → API Keys*.
 
 ---
 
@@ -63,7 +63,7 @@ llm = LlamaCpp(
     seed=42,
     verbose=False
 )
-print("✅ Gemma model loaded successfully!")
+print("Gemma model loaded successfully!")
 ```
 
 ---
@@ -82,7 +82,7 @@ def ingest_stocks_csv_to_text(csv_path="stocks.csv"):
     for _, row in stock_data.iterrows():
         doc_text = f"Company: {row['company']}\nBusiness: {row['description']}"
         texts.append(doc_text)
-    print(f"✅ Loaded {len(texts)} company descriptions.")
+    print(f"Loaded {len(texts)} company descriptions.")
     return texts
 ```
 
@@ -102,7 +102,7 @@ db = Chroma.from_texts(
     texts=ingest_stocks_csv_to_text(),
     embedding=embedding_model
 )
-print("✅ Vector database created and stored successfully!")
+print("Vector database created and stored successfully!")
 ```
 
 ---
@@ -134,14 +134,14 @@ rag_chain = RetrievalQA.from_chain_type(
     chain_type_kwargs={"prompt": prompt}
 )
 
-print("✅ RAG chain created!")
+print("RAG chain created!")
 ```
 
 ---
 
 ### **7. Integrating Langfuse: Observability Superpowers**
 
-Here’s where the magic happens ✨
+Here’s where the magic happens 
 
 ```python
 from langfuse import Langfuse, get_client
@@ -181,16 +181,16 @@ langfuse.flush()
 ```
 
 Run your app and open [Langfuse Dashboard](https://cloud.langfuse.com).
-You’ll see traces, inputs, outputs, and performance data! 🎉
+You’ll see traces, inputs, outputs, and performance data! 
 
 ---
 
 ### **9. Wrap-Up & Next Steps**
 
 You’ve just:
-✅ Made your RAG app observable with Langfuse
-✅ Learned how to log prompts, responses, and retriever outputs
-✅ Gained a dashboard to debug and improve your AI
+- Made your RAG app observable with Langfuse
+- Learned how to log prompts, responses, and retriever outputs
+- Gained a dashboard to debug and improve your AI
 
 **Where to Go from Here:**
 
