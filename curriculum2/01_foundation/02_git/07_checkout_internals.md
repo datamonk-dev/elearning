@@ -33,7 +33,7 @@ Your directory structure now looks like:
 internals/
 ├── marvel.txt
 └── docs/
-    └── jarvis.txt
+    └── secret.txt
 ```
 
 ---
@@ -52,7 +52,7 @@ Let’s now look at the **blob hashes** (file content objects):
 git hash-object marvel.txt
 # e.g., => e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
 
-git hash-object docs/jarvis.txt
+git hash-object docs/secret.txt
 # e.g., => 9daeafb9864cf43055ae93beb0afd6c7d144bfa4
 ```
 
