@@ -58,7 +58,7 @@ Conditionals are the key to building powerful, resilient playbooks that can hand
 
 To dive deeper, explore the official [Ansible documentation on Conditionals](https://docs.ansible.com/ansible/latest/playbook_guide/playbooks_conditionals.html).
 
-# Exercise: The Cross-Platform Specialist 
+### Exercise: The Cross-Platform Specialist 
 
 It's time to put your skills to the test with a real-world scenario! Different servers run different operating systems, but your automation should be smart enough to handle them all.
 

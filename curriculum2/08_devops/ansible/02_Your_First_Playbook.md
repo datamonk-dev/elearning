@@ -68,7 +68,7 @@ A playbook is a YAML file where you list your tasks. It's like a recipe, with ea
 Don't worry about running this just yet. The key takeaway is: **Inventory says WHERE, Playbook says WHAT**.
 
 
-## Your Box of Tools (Common Modules)
+### Your Box of Tools (Common Modules)
 
 Modules are the tools Ansible uses to get things done. There's a module for almost everything. You don't need to know them all, just the most common ones.
 
@@ -83,7 +83,7 @@ Think of them like kitchen utensils: you have a knife for chopping, a whisk for 
 
 Take a look on these modules: [Ansible Built-in Modules](https://docs.ansible.com/ansible/latest/collections/ansible/builtin/add_host_module.html)
 
-## Writing Your First Recipe
+### Writing Your First Recipe
 
 Time to get our hands dirty! Let's write a simple playbook that actually does something.
 
@@ -110,7 +110,7 @@ First, create your `inventory.ini` file as we did above. Then, create a new file
         dest: /tmp/my-first-ansible-project/welcome.txt # The full path for the new file.
 ```
 
-### Let's Run It!
+## Let's Run It!
 
 ```bash
 # --ask-become-pass will prompt for your sudo/admin password.

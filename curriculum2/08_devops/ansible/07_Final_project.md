@@ -1,7 +1,7 @@
 # Ansible Role Task: Create a User Management Role
 
 
-## Task Overview
+### Task Overview
 
 **Goal**: Create a simple role that manages users on Linux servers - creates users, sets up their home directories, and deploys a welcome message.
 
@@ -122,13 +122,13 @@ ansible-playbook -i inventory.ini user-management.yml
 ls -la /home/ansible_student/
 cat /home/ansible_student/README.txt
 ```
-# Submission guidelines
+### Submission guidelines
 
-## 1. GitHub Submission:
+1. **GitHub Submission:**
    * Github repository containing all the ansible files.
    * Within `devops`, create a md file name `ansible_final_project`.
    * Push the screenshot of the output generated after running the playbook with the md or text file of your answer.
    * Push all changes to your GitHub repository.
 
-## 2. Screenshot Submission:
+2. **Screenshot Submission:**
    * If you encounter any issues or errors, you can upload a screenshot of the error in the image upload section.

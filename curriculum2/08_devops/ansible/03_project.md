@@ -58,7 +58,7 @@ With this setup, Nginx will only be restarted if the `my-nginx.conf` file was ac
 
 Learn more about Handlers: [Handlers Official Documentation](https://docs.ansible.com/ansible/latest/playbook_guide/playbooks_handlers.html)
 
-# Exercise: Enable Port 80 Using Firewalld
+### Exercise: Enable Port 80 Using Firewalld
 
 ## Task for You:
 
@@ -85,13 +85,13 @@ Learn more about Handlers: [Handlers Official Documentation](https://docs.ansibl
    ```
    You should see `80/tcp` in the output.
 
-# Submission guidelines
+### Submission guidelines
 
-## 1. GitHub Submission:
+1. **GitHub Submission:**
    * Github repository containing all the ansible files.
    * Within `devops`, create a md file name `ansible_firewall_project`.
    * Push the screenshot of the output generated after running the playbook with the md or text file of your answer.
    * Push all changes to your GitHub repository.
 
-## 2. Screenshot Submission:
+2. **Screenshot Submission:**
    * If you encounter any issues or errors, you can upload a screenshot of the error in the image upload section.
