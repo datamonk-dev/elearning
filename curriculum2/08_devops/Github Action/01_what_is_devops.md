@@ -1,6 +1,6 @@
 # DevOps Lifecycle - Complete Student Guide
 
-## What is DevOps?
+### What is DevOps?
 
 DevOps is like a bridge that connects two important teams:
 - **Developers** (Dev) - who write code
@@ -8,9 +8,9 @@ DevOps is like a bridge that connects two important teams:
 
 Think of it like a restaurant: developers are the chefs creating recipes, and operations are the restaurant managers making sure food reaches customers quickly and safely.
 
-## The 7 Stages of DevOps Lifecycle
+### The 7 Stages of DevOps Lifecycle
 
-### 1. PLAN 📋
+## 1. PLAN 
 
 **What happens here?**
 This is where teams decide what to build, like making a blueprint before building a house.
@@ -34,7 +34,7 @@ Planning to add a "forgot password" feature to a website - defining how it shoul
 
 ---
 
-### 2. CODE 💻
+## 2. CODE 
 
 **What happens here?**
 Developers write the actual code based on the plan, like writers creating a story from an outline.
@@ -58,7 +58,7 @@ A developer writes Python code for the "forgot password" feature, saves it to Gi
 
 ---
 
-### 3. BUILD 🔨
+## 3. BUILD 
 
 **What happens here?**
 The written code gets compiled/packaged into something that can run, like turning ingredients into a finished meal.
@@ -82,7 +82,7 @@ When a developer pushes code to GitHub, Jenkins automatically downloads it, comp
 
 ---
 
-### 4. TEST 🧪
+## 4. TEST 
 
 **What happens here?**
 The built application gets thoroughly tested to find bugs before users see it, like quality checking products before they leave the factory.
@@ -106,7 +106,7 @@ Automated tests check if the "forgot password" feature works correctly, loads qu
 
 ---
 
-### 5. RELEASE 📦
+## 5. RELEASE 
 
 **What happens here?**
 The tested application gets prepared for deployment, like packaging a product for shipping.
@@ -130,7 +130,7 @@ The release manager prepares the "forgot password" feature for deployment to pro
 
 ---
 
-### 6. DEPLOY 🚀
+## 6. DEPLOY 
 
 **What happens here?**
 The application gets installed on production servers where real users can access it, like opening a new store to customers.
@@ -154,7 +154,7 @@ The "forgot password" feature gets deployed to production servers using Kubernet
 
 ---
 
-### 7. OPERATE & MONITOR 👀
+## 7. OPERATE & MONITOR 
 
 **What happens here?**
 The application runs in production while teams monitor its health and performance, like a doctor continuously checking a patient's vital signs.
@@ -178,7 +178,7 @@ Teams monitor how many users are using the "forgot password" feature, how fast i
 
 ---
 
-## How It All Connects (The DevOps Loop)
+### How It All Connects (The DevOps Loop)
 
 ```
 PLAN → CODE → BUILD → TEST → RELEASE → DEPLOY → OPERATE/MONITOR
@@ -188,38 +188,38 @@ PLAN → CODE → BUILD → TEST → RELEASE → DEPLOY → OPERATE/MONITOR
 
 The cycle is continuous! Feedback from monitoring helps improve the next planning phase.
 
-## Key DevOps Principles
+### Key DevOps Principles
 
-### 1. **Automation**
+## 1. **Automation**
 - Automate repetitive tasks
 - Reduce human errors
 - Speed up processes
 
-### 2. **Collaboration**
+## 2. **Collaboration**
 - Break down silos between teams
 - Shared responsibility
 - Open communication
 
-### 3. **Continuous Integration/Continuous Deployment (CI/CD)**
+## 3. **Continuous Integration/Continuous Deployment (CI/CD)**
 - Frequent code integration
 - Automated testing
 - Rapid deployment
 
-### 4. **Monitoring and Feedback**
+## 4. **Monitoring and Feedback**
 - Continuous monitoring
 - Quick feedback loops
 - Data-driven decisions
 
-## Popular DevOps Tool Combinations
+### Popular DevOps Tool Combinations
 
-### Small Projects:
+## Small Projects:
 - **Plan**: Trello
 - **Code**: GitHub
 - **Build/Test**: GitHub Actions
 - **Deploy**: Heroku
 - **Monitor**: Basic server logs
 
-### Enterprise Projects:
+## Enterprise Projects:
 - **Plan**: Jira + Confluence
 - **Code**: GitLab
 - **Build**: Jenkins
@@ -235,27 +235,27 @@ The cycle is continuous! Feedback from monitoring helps improve the next plannin
 4. **Higher Reliability** - Monitoring prevents major issues
 5. **Cost Efficiency** - Automation reduces manual work
 
-## Getting Started as a Student
+### Getting Started as a Student
 
-### Phase 1 - Foundation (Month 1-2)
+## Phase 1 - Foundation
 - Learn Git and GitHub basics
 - Understand Linux command line
 - Practice with Docker containers
 - Set up a simple CI/CD pipeline
 
-### Phase 2 - Tools (Month 3-4)
+## Phase 2 - Tools 
 - Explore Jenkins for automation
 - Learn basic monitoring with Prometheus
 - Practice Infrastructure as Code with Terraform
 - Try container orchestration with Kubernetes
 
-### Phase 3 - Projects (Month 5-6)
+## Phase 3 - Projects 
 - Build a complete DevOps pipeline
 - Deploy a web application end-to-end
 - Set up monitoring and alerting
 - Practice incident response
 
-## Common Interview Questions
+### Common Interview Questions
 
 1. **What is DevOps?**
    - It's a culture and practice that brings development and operations teams together to deliver software faster and more reliably.

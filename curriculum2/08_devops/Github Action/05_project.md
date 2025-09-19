@@ -1,47 +1,47 @@
 # Complete Guide to GitHub Super-Linter
 
-#
 
-## What is GitHub Super-Linter?
+
+### What is GitHub Super-Linter?
 
 GitHub Super-Linter is a comprehensive, containerized linting solution that runs as a GitHub Action. It's designed to help maintain code quality by automatically checking your code against various style guides, best practices, and potential issues across multiple programming languages.
 
-### Key Features:
+## Key Features:
 - **Multi-language support**: Works with 40+ programming languages and file formats
 - **Containerized**: Runs in a Docker container for consistent results
 - **Easy integration**: Simple to add to any GitHub repository
 - **Comprehensive**: Includes multiple linters for each supported language
 - **Customizable**: Flexible configuration options to suit your project needs
 
-## Why Use Super-Linter?
+### Why Use Super-Linter?
 
-### 1. **Code Quality Assurance**
+## 1. **Code Quality Assurance**
 Super-Linter helps maintain consistent code quality across your entire project by:
 - Catching syntax errors before they reach production
 - Enforcing coding standards and style guidelines
 - Identifying potential security vulnerabilities
 - Detecting code smells and anti-patterns
 
-### 2. **Team Collaboration**
+## 2. **Team Collaboration**
 When working in teams, Super-Linter ensures:
 - All team members follow the same coding standards
 - Code reviews focus on logic rather than style issues
 - New team members learn project conventions automatically
 - Consistent formatting across different development environments
 
-### 3. **Automated Quality Checks**
+## 3. **Automated Quality Checks**
 - **Continuous Integration**: Runs automatically on every push and pull request
 - **Early Detection**: Catches issues before they're merged into main branches
 - **Time Saving**: Reduces manual code review time
 - **Consistency**: Applies the same rules every time, without human error
 
-### 4. **Educational Benefits for Students**
+## 4. **Educational Benefits for Students**
 - Learn industry-standard coding practices
 - Understand different linting tools and their purposes
 - Get immediate feedback on code quality
 - Build good coding habits early
 
-## How Super-Linter Works
+### How Super-Linter Works
 
 Super-Linter operates through the following process:
 
@@ -63,7 +63,7 @@ Code Analysis → Linting → Report → Status Update
 
 Super-Linter supports an extensive range of languages and tools:
 
-### Programming Languages:
+## Programming Languages:
 - **Python**: pylint, flake8, black
 - **JavaScript/TypeScript**: ESLint, Prettier
 - **Java**: checkstyle
@@ -74,7 +74,7 @@ Super-Linter supports an extensive range of languages and tools:
 - **Rust**: clippy
 - **And many more...**
 
-### Configuration Files:
+## Configuration Files:
 - **YAML**: yamllint
 - **JSON**: jsonlint
 - **XML**: xmllint
@@ -82,14 +82,14 @@ Super-Linter supports an extensive range of languages and tools:
 - **Terraform**: tflint
 - **Kubernetes**: kubeval
 
-### Documentation:
+## Documentation:
 - **Markdown**: markdownlint
 - **HTML**: HTMLHint
 - **CSS**: stylelint
 
-## Setting Up Super-Linter
+### Setting Up Super-Linter
 
-### Step 1: Create the Workflow Directory
+## Step 1: Create the Workflow Directory
 In your repository, create the following directory structure:
 ```
 .github/
@@ -97,7 +97,7 @@ In your repository, create the following directory structure:
     └── super-linter.yml
 ```
 
-### Step 2: Basic Workflow Configuration
+## Step 2: Basic Workflow Configuration
 Create a file named `super-linter.yml` in the workflows directory:
 
 ```yaml
@@ -130,11 +130,11 @@ jobs:
           VALIDATE_CHECKOV: false
 ```
 
-## Configuration Options
+### Configuration Options
 
 Super-Linter offers numerous configuration options through environment variables:
 
-### Essential Configuration:
+## Essential Configuration:
 ```yaml
 env:
   # GitHub token for API access
@@ -150,7 +150,7 @@ env:
   DISABLE_ERRORS: false
 ```
 
-### Language-Specific Controls:
+## Language-Specific Controls:
 ```yaml
 env:
   # Enable/disable specific linters
@@ -164,7 +164,7 @@ env:
   VALIDATE_HTML: false
 ```
 
-### Advanced Options:
+## Advanced Options:
 ```yaml
 env:
   # Custom linting rules directory
@@ -184,7 +184,7 @@ env:
 
 Here's a complete example showing Super-Linter in action with a Python project:
 
-### Project Structure:
+## Project Structure:
 ```
 my-python-project/
 ├── .github/
@@ -196,7 +196,7 @@ my-python-project/
 └── README.md
 ```
 
-### 1. Workflow File (`.github/workflows/super-linter.yml`):
+## 1. Workflow File (`.github/workflows/super-linter.yml`):
 ```yaml
 ---
 name: Code Quality Check
@@ -238,7 +238,7 @@ jobs:
           VALIDATE_ALL_CODEBASE: false
 ```
 
-### 2. Sample Python Code (`src/hello.py`):
+## 2. Sample Python Code (`src/hello.py`):
 ```python
 """Simple script that prints a greeting message."""
 
@@ -259,7 +259,7 @@ if __name__ == "__main__":
     print(f"Sum: {result}")
 ```
 
-### 3. Linter Configuration (`.github/linters/.python-lint`):
+## 3. Linter Configuration (`.github/linters/.python-lint`):
 ```ini
 [MESSAGES CONTROL]
 disable=missing-module-docstring,
@@ -270,21 +270,21 @@ disable=missing-module-docstring,
 max-line-length=88
 ```
 
-## Understanding Linting Results
+### Understanding Linting Results
 
 When Super-Linter runs, you'll see results in several places:
 
-### 1. GitHub Actions Tab
+## 1. GitHub Actions Tab
 - Green checkmark: All linters passed
 - Red X: One or more linters found issues
 - Yellow circle: Linting in progress
 
-### 2. Pull Request Checks
+## 2. Pull Request Checks
 - Detailed status for each linter
 - Links to full logs
 - File-specific annotations
 
-### 3. Common Issues and Solutions:
+## 3. Common Issues and Solutions:
 
 **Python Issues:**
 ```python
@@ -324,7 +324,7 @@ services:
 
 ## Best Practices
 
-### 1. Start Gradually
+## 1. Start Gradually
 ```yaml
 env:
   # Begin with essential linters only
@@ -336,14 +336,14 @@ env:
   VALIDATE_JAVASCRIPT: false  # Enable later
 ```
 
-### 2. Use Branch Protection
+## 2. Use Branch Protection
 Configure branch protection rules to require Super-Linter to pass:
 - Go to Settings → Branches
 - Add rule for main/master branch
 - Require status checks to pass
 - Select "Super-Linter" checks
 
-### 3. Custom Configuration Files
+## 3. Custom Configuration Files
 Create `.github/linters/` directory with custom rules:
 ```
 .github/linters/
@@ -353,7 +353,7 @@ Create `.github/linters/` directory with custom rules:
 └── .yamllint.yml      # YAML rules
 ```
 
-### 4. Ignore Files When Necessary
+## 4. Ignore Files When Necessary
 Create `.gitignore` patterns or use `FILTER_REGEX_EXCLUDE`:
 ```yaml
 env:
@@ -384,7 +384,7 @@ env:
    - Implement file filtering
    - Run only necessary linters
 
-### Debugging Tips:
+## Debugging Tips:
 ```yaml
 env:
   # Enable debug mode
@@ -396,7 +396,7 @@ env:
   # Disable all others temporarily
 ```
 
-## Conclusion
+### Conclusion
 
 GitHub Super-Linter is a powerful tool that helps maintain code quality, enforce standards, and improve collaboration in software projects. By integrating it into your GitHub workflow, you can:
 
@@ -408,17 +408,17 @@ GitHub Super-Linter is a powerful tool that helps maintain code quality, enforce
 
 Start with a basic configuration and gradually add more linters as your team becomes comfortable with the tool. Remember, the goal is to improve code quality while maintaining developer productivity and happiness.
 
-# 🧩 Student Project: "Lint Your Code Like a Pro!"
+### Project: "Lint Your Code Like a Pro!"
 
-## 🎯 Problem Statement
+# Problem Statement
 
 Your task is to **create a Python project with linting enabled** and configure a **GitHub Actions workflow** to automatically check code quality.  
 
-You will intentionally write **badly formatted code**, fix it using **linters**, and make the **CI pipeline pass ✅**.
+You will intentionally write **badly formatted code**, fix it using **linters**, and make the **CI pipeline pass **.
 
 ---
 
-## 📝 Requirements
+## Requirements
 
 ### 1. Create a Python Script (`app.py`) with Issues
 
@@ -443,7 +443,7 @@ First, install popular Python linters and formatters:
 
 pip install pylint flake8 black isort
 ```
-#### 3. Set Up GitHub Actions Super-Linter
+## 3. Set Up GitHub Actions Super-Linter
 
 Create a workflow file at .github/workflows/super-linter.yml
 
@@ -453,3 +453,25 @@ gh release, deploy to gh pages, github pages action
 
 how to use then and build project using them
 ```
+
+### Submission Guidelines
+
+1. **GitHub Submission:**
+    * Create a **GitHub repository** containing your Python project.
+    * Inside the repository, include:
+
+      * `app.py` with **intentionally bad code** (before linting).
+      * A cleaned-up version of `app.py` after applying **linters** and **formatters**.
+      * A `.github/workflows/super-linter.yml` file to enable GitHub’s **Super-Linter**.
+      * A `requirements.txt` (if needed for local linting tools).
+    * Ensure the GitHub Actions workflow runs successfully and passes after you fix linting errors.
+    * Push all changes to your GitHub repository.
+
+2. **Screenshot Submission:**
+
+    * Take a screenshot of:
+
+      * The **failing workflow run** (before fixing issues).
+      * The **successful workflow run** (after fixing issues).
+    * Upload these screenshots in the submission portal under the image upload section.
+    * If errors persist, include screenshots of the linter errors along with a short note on how you debugged them.

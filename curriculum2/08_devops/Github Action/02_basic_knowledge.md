@@ -4,7 +4,7 @@
 
 ---
 
-## GitHub Basics: The Foundation
+### GitHub Basics: The Foundation
 
 GitHub is a powerful platform for developers to work together on code. Think of it as a **shared workspace** for your programming projects, with built-in tools to track changes and manage collaboration. Before you dive into complex workflows, it's essential to understand the core concepts.
 
@@ -12,14 +12,14 @@ GitHub is a powerful platform for developers to work together on code. Think of 
 
 ## Core Components
 
-### 📁 Repository (Repo)
+## Repository (Repo)
 This is the **central hub** of your project. A repository is essentially a folder that contains:
 - All your project's files (code, documentation, images, configuration files)
 - The entire history of every change made to the project
 
 When you start a new project on GitHub, you create a new repository.
 
-### 🌿 Branch
+## Branch
 Imagine you're working on a new feature for your project, but you don't want to mess up the main, working version of your code. This is where branches come in. 
 
 A **branch** is a separate, isolated copy of your project where you can:
@@ -34,7 +34,7 @@ A **branch** is a separate, isolated copy of your project where you can:
 
 You create new branches for new work, and only merge them back into main when they are ready.
 
-### 💾 Commit
+## Commit
 A **commit** is a snapshot of your code at a specific point in time. It's like saving your work in a video game. 
 
 Each commit includes:
@@ -48,7 +48,7 @@ Commits are the building blocks of your project's history. By making small, freq
 
 ## Collaborative Workflow
 
-### 🔄 Pull Request (PR)
+## Pull Request (PR)
 This is the **core of collaboration** on GitHub. A Pull Request is a formal request to merge your changes (from a branch you've been working on) into another branch (usually the main branch).
 
 **When you open a PR:**
@@ -60,14 +60,14 @@ This is the **core of collaboration** on GitHub. A Pull Request is a formal requ
 
 This process ensures that code is reviewed and approved before it becomes part of the main project.
 
-### 🤝 Merge
+## Merge
 **Merging** is the act of combining the changes from one branch into another. Once a Pull Request is approved, you "merge" the changes from your feature branch into the main branch. This makes your new code a permanent part of the project's official history.
 
 ---
 
 ## Getting and Sharing Code
 
-### 🍴 Fork
+## Fork
 **Forking** is a way to create a personal copy of someone else's repository. When you fork a project, you get your own version of it under your GitHub account.
 
 **Benefits of forking:**
@@ -77,7 +77,7 @@ This process ensures that code is reviewed and approved before it becomes part o
 
 **Workflow:** Fork → Make changes → Submit Pull Request to original repo
 
-### 📥 Clone
+## Clone
 **Cloning** is the process of downloading a repository from GitHub to your local computer.
 
 **What you get when you clone:**
@@ -92,7 +92,7 @@ This process ensures that code is reviewed and approved before it becomes part o
 
 ## Documentation
 
-### 📖 README
+## README
 A **README file** (usually named `README.md`) is a crucial part of any repository. It's a markdown file that serves as the project's homepage.
 
 **Typical README contents:**
@@ -103,7 +103,7 @@ A **README file** (usually named `README.md`) is a crucial part of any repositor
 - Information about contributors
 - License information
 
-> **💡 Pro Tip:** A well-written README is often the first impression of your project. Make it count!
+> **Pro Tip:** A well-written README is often the first impression of your project. Make it count!
 
 ---
 
@@ -114,9 +114,9 @@ A **README file** (usually named `README.md`) is a crucial part of any repositor
 GitHub Actions is a powerful tool integrated directly into GitHub that allows you to **automate your software development workflows**. Think of it as a way to have a robot do the repetitive, manual tasks for you!
 
 **Common automation tasks:**
-- 🧪 Testing your code every time you make a change
-- 🏗️ Building your application to prepare it for release
-- 🚀 Deploying your code to a server
+- Testing your code every time you make a change
+- Building your application to prepare it for release
+- Deploying your code to a server
 
 ---
 

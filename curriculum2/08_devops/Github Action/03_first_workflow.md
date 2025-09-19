@@ -6,7 +6,7 @@
 
 ## Where Your Workflow File Lives
 
-⚠️ **IMPORTANT:** To have GitHub recognize and run your workflow, you must save the file in a very specific location inside your repository:
+**IMPORTANT:** To have GitHub recognize and run your workflow, you must save the file in a very specific location inside your repository:
 
 ```
 .github/workflows/greetings.yml
@@ -16,15 +16,15 @@
 - The file name (`greetings.yml`) can be anything you like
 - The `.github/workflows/` directory structure is **mandatory**
 
-> 💡 **Think of it like this:** GitHub has a special "mailbox" where it looks for automation instructions. If you don't put your file in the right mailbox, GitHub won't find it!
+> **Think of it like this:** GitHub has a special "mailbox" where it looks for automation instructions. If you don't put your file in the right mailbox, GitHub won't find it!
 
 ---
 
-## Your First Workflow (Step by Step)
+### Your First Workflow (Step by Step)
 
 Let's break down a simple workflow file and understand what each part does:
 
-### Complete Example
+## Complete Example
 
 ```yaml
 name: Greetings
@@ -88,48 +88,48 @@ steps:
 
 ---
 
-## What Happens When You Push
+### What Happens When You Push
 
 Here's the **step-by-step process** when you push code:
 
-1. 🚀 **You push commits** to your GitHub repository
-2. 🔍 **GitHub detects** the `on: push` trigger in your workflow file
-3. 🖥️ **GitHub starts** a fresh Ubuntu virtual machine (the runner)
-4. ▶️ **The runner executes** your command: `echo "hello kease hi!"`
-5. 📝 **The text appears** in the log output
-6. ✅ **Job marked as success** (because `echo` command succeeded)
+1.  **You push commits** to your GitHub repository
+2.  **GitHub detects** the `on: push` trigger in your workflow file
+3.  **GitHub starts** a fresh Ubuntu virtual machine (the runner)
+4.  **The runner executes** your command: `echo "hello kease hi!"`
+5.  **The text appears** in the log output
+6.  **Job marked as success** (because `echo` command succeeded)
 
-> 📌 **Note:** This simple workflow doesn't use your repository's files. If you need access to your code (for testing, building, etc.), you'll need to add `actions/checkout@v4` step first.
+> **Note:** This simple workflow doesn't use your repository's files. If you need access to your code (for testing, building, etc.), you'll need to add `actions/checkout@v4` step first.
 
 ---
 
-## How to See Your Workflow in Action
+### How to See Your Workflow in Action
 
 Follow these steps to view your workflow results:
 
-### Step 1: Navigate to Actions
+## Step 1: Navigate to Actions
 1. Go to your repository on GitHub
 2. Click the **"Actions"** tab (next to Code, Issues, Pull requests)
 
-### Step 2: Find Your Workflow Run
+## Step 2: Find Your Workflow Run
 3. Click on the latest workflow run (it will be called **"Greetings"**)
 4. You'll see a list of all your workflow runs
 
-### Step 3: View Job Details
+## Step 3: View Job Details
 5. Click on the **"greet"** job
 6. You'll see all the steps in that job
 
-### Step 4: See the Output
+## Step 4: See the Output
 7. Expand the **"greet user"** step
 8. You'll see the line `hello kease hi!` in the log output
 
-🎉 **Congratulations!** You've successfully run your first GitHub Action!
+**Congratulations!** You've successfully run your first GitHub Action!
 
 ---
 
 ## YAML Tips & Common Mistakes
 
-### ⚠️ Common Gotchas for Beginners
+### Common Gotchas for Beginners
 
 #### 1. **Indentation Matters**
 - YAML uses **spaces** (not tabs) for indentation
@@ -137,12 +137,12 @@ Follow these steps to view your workflow results:
 - Wrong indentation = broken workflow
 
 ```yaml
-# ❌ WRONG (inconsistent indentation)
+#  WRONG (inconsistent indentation)
 jobs:
 greet:
   runs-on: ubuntu-latest
 
-# ✅ CORRECT (consistent 2-space indentation)
+# CORRECT (consistent 2-space indentation)
 jobs:
   greet:
     runs-on: ubuntu-latest
@@ -161,7 +161,7 @@ run: echo 'hello world'
 run: echo "Hello ${{ github.actor }}"
 ```
 
-### 🎯 Useful Trigger Variations
+###  Useful Trigger Variations
 
 #### Run Only on Main Branch
 ```yaml
@@ -193,7 +193,7 @@ on:
 
 Once you're comfortable with the basics, try these improvements:
 
-### 1. 📁 **Access Your Repository Files**
+## 1.  **Access Your Repository Files**
 Add this step to download your code to the runner:
 
 ```yaml
@@ -205,7 +205,7 @@ steps:
     run: ls -la
 ```
 
-### 2. 🌐 **Run on Multiple Operating Systems**
+## 2.  **Run on Multiple Operating Systems**
 Test your code on different operating systems:
 
 ```yaml
@@ -221,7 +221,7 @@ jobs:
         run: echo "Hello from ${{ matrix.os }}!"
 ```
 
-### 3. 🔧 **Use Environment Variables**
+## 3.  **Use Environment Variables**
 ```yaml
 steps:
   - name: "Use variables"
@@ -231,7 +231,7 @@ steps:
     run: echo "$GREETING, $NAME!"
 ```
 
-### 4. 📦 **Install Dependencies**
+## 4.  **Install Dependencies**
 For a Node.js project:
 
 ```yaml
@@ -251,7 +251,7 @@ steps:
 
 ---
 
-## 🎓 Quick Review
+## Quick Review
 
 **Remember the key concepts:**
 - **Workflow files** must be in `.github/workflows/` folder
@@ -264,7 +264,7 @@ steps:
 
 ---
 
-## 🚀 Next Steps
+###  Next Steps
 
 1. Create your first workflow with the basic example
 2. Watch it run in the Actions tab
