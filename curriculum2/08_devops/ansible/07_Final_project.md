@@ -1,6 +1,5 @@
 # Ansible Role Task: Create a User Management Role
 
-This is a beginner-friendly task to learn Ansible roles using only 3 files. Perfect for getting started!
 
 ## Task Overview
 
