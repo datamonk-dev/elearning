@@ -12,7 +12,7 @@ For now, the local CLI is all you need to master, but keep HCP Terraform in mind
 
 **Deep Dive into HCP Terraform:** [HCP Terraform](https://developer.hashicorp.com/terraform/tutorials/cloud-get-started/cloud-sign-up)
 
-## Knowledge Check
+### Knowledge Check
 
 1. What command do you run to see what Terraform will do *before* making any changes?
 2. What is the name of the file Terraform uses to keep track of the resources it manages?
@@ -20,7 +20,7 @@ For now, the local CLI is all you need to master, but keep HCP Terraform in mind
 4. What is the purpose of a "provider" in a Terraform configuration?
 5. Which command safely removes all the infrastructure managed by your current configuration?
 
-## Additional Resources to Deep Dive In
+### Additional Resources to Deep Dive In
 
 Congratulations on completing the first part of your journey! You've learned the core concepts and the fundamental commands. To keep the momentum going, here are some great places to continue your learning:
 
