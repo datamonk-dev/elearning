@@ -9,7 +9,7 @@ Think of it this way:
 
 ---
 
-## What is Langfuse?
+### What is Langfuse?
 
 **What it means**
 Langfuse is like **Google Analytics or a black box recorder** for your AI applications. It tracks every request, tool call, input, and output so you can see exactly what your AI is doing.
@@ -29,7 +29,7 @@ Without Langfuse, your MCP server is a “black box.” If something goes wrong,
 
 ---
 
-## Why Integrate Langfuse with MCP?
+### Why Integrate Langfuse with MCP?
 
 **The Problem**
 Your MCP server runs fine, but you can’t answer questions like:
@@ -53,7 +53,7 @@ Write down 3 questions you’d love to answer about your AI’s behavior (e.g., 
 
 ---
 
-## Setting Up Langfuse
+### Setting Up Langfuse
 
 **Step 1: Install Dependencies**
 Inside your MCP project, run:
@@ -93,7 +93,7 @@ Purposely misspell your `.env` key (e.g., `LANGFUSE_SECREY_KEY`). See what error
 
 ---
 
-## Wrapping MCP Tools with Langfuse
+### Wrapping MCP Tools with Langfuse
 
 We’ll use a **decorator** to track every tool call automatically.
 
@@ -123,7 +123,7 @@ Add a **new MCP tool** called `clear_all_todos()` and wrap it with Langfuse trac
 
 ---
 
-## Running and Testing
+### Running and Testing
 
 **Step 1: Run MCP Server**
 
@@ -153,7 +153,7 @@ Run 5–10 commands in LM Studio. Then, open Langfuse and answer:
 
 ---
 
-## Debugging and Troubleshooting
+### Debugging and Troubleshooting
 
 **Common Issues**
 
@@ -169,7 +169,7 @@ Purposely break your `update_todo_status` tool (e.g., wrong SQL). Run it, then c
 
 ---
 
-## Experiment and Extend 
+### Experiment and Extend 
 
 Now that you’ve got MCP + Langfuse working, try these ideas:
 
@@ -184,7 +184,7 @@ Build a **new MCP tool** (your choice: weather, notes, calculator, etc.), integr
 2. The Langfuse dashboard showing tracked calls.
 
 ---
-
+ 
 ## Wrap-Up
 
 Congrats! You’ve learned how to:
@@ -197,7 +197,7 @@ This is a **huge leap**: now you don’t just give your AI tools — you also wa
 
 ---
 
-## 📖 Further Learning
+## Further Learning
 
 * [Langfuse Docs](https://langfuse.com/docs)
 * [Model Context Protocol](https://modelcontextprotocol.io)
@@ -205,14 +205,13 @@ This is a **huge leap**: now you don’t just give your AI tools — you also wa
 * [SQLite Docs](https://sqlite.org/docs.html)
 
 
-## Submission Guidelines
-### GitHub Submission:
+### Submission Guidelines
+1. **GitHub Submission:**
+    - Update your existing project directory with the new main.py and .env files.
+    - Push the updated project to your GitHub repository.
 
-- Update your existing project directory with the new main.py and .env files.
-- Push the updated project to your GitHub repository.
+2. **Screenshot Submission:**
 
-### Screenshot Submission:
-
-- Take a screenshot of a conversation in LM Studio where you use at least two of your todos tools (e.g., add_todo and list_todos).
-- Take a screenshot of the corresponding trace in your Langfuse dashboard.
-- Upload both screenshots to the provided section and include the link to your GitHub repository.
+    - Take a screenshot of a conversation in LM Studio where you use at least two of your todos tools (e.g., add_todo and list_todos).
+    - Take a screenshot of the corresponding trace in your Langfuse dashboard.
+    - Upload both screenshots to the provided section and include the link to your GitHub repository.
