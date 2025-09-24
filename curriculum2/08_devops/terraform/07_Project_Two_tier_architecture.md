@@ -65,7 +65,7 @@ This is a huge step! Once you're done, you'll have a resilient, multi-server app
 
 ## 1. GitHub Submission:
    * Github repository containing all the terraform files.
-   * Within `devops`, create a md file name `ansible_final_project`.
+   * Within `devops`, create a md file name `terraform_final_project`.
    * Push the screenshot of the output generated after running the terraform apply command with the md or text file of your answer.
    * Push all changes to your GitHub repository.
 
