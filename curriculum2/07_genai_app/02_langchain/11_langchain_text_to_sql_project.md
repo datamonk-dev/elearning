@@ -36,6 +36,8 @@ SQLDatabaseChain → Executes Query
          |
          v
   Returns Results (Human Readable)
+         |
+        Streamlit(for UI)
 ```
 
 ## 4. Core Components
@@ -44,8 +46,9 @@ SQLDatabaseChain → Executes Query
 * **LangChain SQL Tools:**
   * `SQLDatabase` – Reads schema, introspects tables
   * `SQLDatabaseChain` – Combines an LLM with the database
-* **LLM** → Generates SQL queries from natural language
+* **LLM** → Generates SQL queries from natural language 
 * **Application Layer** → CLI / Streamlit / FastAPI interface
+* **Streamlit**->can use streamlit graph and charts components(Read from documentation)
 
 ### Your Task
 ```
