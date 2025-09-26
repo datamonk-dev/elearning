@@ -37,6 +37,11 @@ A `StateGraph` is like a blueprint that defines:
 
 Think of it as a flowchart that your chatbot follows!
 
+**Key Benefits:**
+- **Memory persistence** - Your bot remembers conversation context across multiple interactions
+- **Complex workflows** - Handle multi-step processes like booking appointments or troubleshooting
+- **Dynamic routing** - Intelligently decide which action to take next based on user input and current state
+
 ---
 
 ## 📊 Step 3: Create the State Schema
@@ -246,4 +251,16 @@ while True:
 ```
 Now You Have to put everything together into a clean, structured, fully working chatbot file using LangGraph.
 ``` 
+### Submission Guidelines
+
+#### GitHub Submission
+
+  * **Your Task:** Take the screenshots of the chats of the three question(Your Choice).
+  * **Project Upload:** Push the **entire project directory** and **screenshots** to your GitHub repository.
+  * **README File (Optional but Recommended):** Add a short `README.md` explaining what your bot does and how to run it.
+
+#### Screenshot Submission
+
+  * If your bot runs successfully → upload the **screenshot of conversation logs** with your GitHub repo link.
+  * If you face issues or errors → upload a **screenshot of the error logs** in the image upload section instead.
 
