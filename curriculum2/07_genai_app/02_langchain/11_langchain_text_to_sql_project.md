@@ -44,8 +44,8 @@ SQLDatabaseChain → Executes Query
 
 * **Database** → The source of truth (SQLite, PostgreSQL, MySQL)
 * **LangChain SQL Tools:**
-  * `SQLDatabase` – Reads schema, introspects tables
-  * `SQLDatabaseChain` – Combines an LLM with the database
+  * `SQLDatabase` – Reads schema, introspects tables(https://python.langchain.com/docs/integrations/tools/sql_database/)
+  * `SQLDatabaseChain` – Combines an LLM with the database(https://python.langchain.com/api_reference/experimental/sql/langchain_experimental.sql.base.SQLDatabaseChain.html)
 * **LLM** → Generates SQL queries from natural language 
 * **Vector Database**→Use Vector Embeddings for efficient search in sql query(Optional).
 * **Application Layer** → CLI / Streamlit / FastAPI interface
