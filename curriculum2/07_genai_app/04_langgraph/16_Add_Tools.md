@@ -1,8 +1,8 @@
 # Building a Smart Chatbot with Web Search Using LangGraph
 
-## What Are We Building?
+### What Are We Building?
 
-Imagine you're building a chatbot that can answer questions. But what if someone asks about something the AI doesn't know? That's where **tools** come in! We're going to teach our chatbot to use a web search tool when it needs more information.
+We are building a chatbot using tools. Do you have a question in mind? What are tools? Please refer to the previous modules.
 
 ---
 
@@ -29,20 +29,10 @@ pip install -U langchain-tavily
 
 ---
 
-### Step 2: Set Up Your API Key
-
-Get your API key from Tavily's website and set it up:
-
-```python
-import os
-os.environ["TAVILY_API_KEY"] = "your-key-here"
-```
-
-**Why?** This is like a password that lets you use the search tool.
 
 ---
 
-### Step 3: Create the Search Tool
+### Step 2: Create the Search Tool
 
 ```python
 from langchain_tavily import TavilySearch
@@ -57,7 +47,7 @@ tools = [tool]
 
 ---
 
-### Step 4: Connect Your AI Model
+### Step 3: Connect Your AI Model
 
 ```python
 from langchain_openai import ChatOpenAI
@@ -79,7 +69,7 @@ llm_with_tools = llm.bind_tools(tools)
 
 ---
 
-### Step 5: Create the State (Memory)
+### Step 4: Create the State (Memory)
 
 ```python
 from typing import Annotated
@@ -94,7 +84,7 @@ class State(TypedDict):
 
 ---
 
-### Step 6: Build the Graph (Brain Flow)
+### Step 5: Build the Graph (Brain Flow)
 
 #### What's a Graph?
 A graph is like a flowchart showing how the chatbot thinks:
@@ -119,7 +109,7 @@ graph_builder = StateGraph(State)
 
 ---
 
-### Step 7: Create the Chatbot Node
+### Step 6: Create the Chatbot Node
 
 ```python
 def chatbot(state: State):
@@ -132,7 +122,7 @@ graph_builder.add_node("chatbot", chatbot)
 
 ---
 
-### Step 8: Create the Tools Node
+### Step 7: Create the Tools Node
 
 Instead of writing it from scratch, we use a prebuilt one:
 
@@ -150,7 +140,7 @@ graph_builder.add_node("tools", tool_node)
 
 ---
 
-### Step 9: Create the Routing Logic (Decision Maker)
+### Step 8: Create the Routing Logic (Decision Maker)
 
 ```python
 def route_tools(state: State):
@@ -173,7 +163,7 @@ graph_builder.add_conditional_edges("chatbot", route_tools)
 
 ---
 
-### Step 10: Connect Everything
+### Step 9: Connect Everything
 
 ```python
 # Start at chatbot
@@ -194,7 +184,7 @@ graph = graph_builder.compile()
 
 ---
 
-### Step 11: Chat with Your Bot
+### Step 10: Chat with Your Bot
 
 ```python
 while True:
@@ -309,3 +299,4 @@ while True:
     last_message = response["messages"][-1]
     print(f"Bot: {last_message.content}")
 ```
+“Congratulations! You have successfully built a tool-enabled chatbot using LangGraph,  leveraging external tools to answer user queries intelligently.”

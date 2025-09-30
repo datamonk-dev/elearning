@@ -1,6 +1,6 @@
-# 🤖 Multi-Tool AI Chatbot Challenge
+# Multi-Tool AI Chatbot Challenge
 
-## 📋 What Are We Building?
+###  What Are We Building?
 
 Imagine you have one smart assistant that can:
 - **Search the internet** when you ask factual questions
@@ -12,7 +12,7 @@ Your job is to build this multi-talented chatbot using LangGraph!
 
 ---
 
-## 🎯 Project Objective
+### Project Objective
 
 **Build an AI personal assistant** that can:
 1. Understand what the user is asking
@@ -21,35 +21,35 @@ Your job is to build this multi-talented chatbot using LangGraph!
 4. Give a helpful response back to the user
 
 Think of it like a smart receptionist who knows when to:
-- Look something up online 📱
-- Use a calculator 🔢
-- Write and run code 💻
-- Just answer from their own knowledge 🧠
+- Look something up online 
+- Use a calculator 
+- Write and run code 
+- Just answer from their own knowledge 
 
 ---
 
-## 🛠️ Required Tools (Minimum 3)
+###  Required Tools (Minimum 3)(You can Your Own)
 
-### 1. **TavilySearch** 🌐
+## 1. **TavilySearch** 
 - **Purpose**: Search the web for factual information
 - **When to use**: User asks "Who is...", "What is...", "When did...", etc.
 - **Example**: "Who is the CEO of Tesla?"
 
-### 2. **Calculator** 🧮
+## 2. **Calculator** 
 - **Purpose**: Solve mathematical expressions
 - **When to use**: User needs arithmetic, percentages, or calculations
 - **Example**: "What is 23 * 7 + 15?"
 
-### 3. **Python REPL** 🐍
+## 3. **Python REPL** 
 - **Purpose**: Execute Python code snippets
 - **When to use**: User wants to run code or do complex programming tasks
 - **Example**: "Run this code: print(5**3)"
 
 ---
 
-## 📝 Technical Requirements
+### Technical Requirements
 
-### Part 1: Setup the Core Components
+#### Part 1: Setup the Core Components
 
 #### 1.1 Choose Your AI Brain
 ```python
@@ -139,7 +139,7 @@ The chatbot should remember previous messages in the conversation, so it can hav
 
 ---
 
-## 🎬 Example Scenarios
+##  Example Scenarios
 
 ### Scenario 1: Web Search Needed
 ```
@@ -191,6 +191,17 @@ Behind the scenes:
 
 Output: Hello! I'm doing well, thank you for asking! How can I help you today?
 ```
+### Submission Guidelines
 
+#### GitHub Submission
+
+  * **Your Task:** Take the screenshots of the chats of the three question(Your Choice).
+  * **Project Upload:** Push the **entire project directory** and **screenshots** to your GitHub repository.
+  * **README File (Optional but Recommended):** Add a short `README.md` explaining what your bot does and how to run it.
+
+#### Screenshot Submission
+
+  * If your bot runs successfully → upload the **screenshot of conversation logs** with your GitHub repo link.
+  * If you face issues or errors → upload a **screenshot of the error logs** in the image upload section instead.
 ---
 
