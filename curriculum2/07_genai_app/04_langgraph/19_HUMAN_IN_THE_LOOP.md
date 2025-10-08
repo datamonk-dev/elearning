@@ -7,7 +7,7 @@ Human-in-the-loop (HITL) is a design pattern where AI agents can pause execution
 - **Reliability**: AI agents can make mistakes and may need human verification
 - **Safety**: Critical actions should require human approval
 - **Quality**: Complex decisions benefit from human judgment
-
+ 
 ### Key Concepts
 
 ### The `interrupt()` Function
