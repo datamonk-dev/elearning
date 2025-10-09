@@ -12,7 +12,7 @@
 
 -----
 
-## Project Overview: Building a Data-Aware App
+### Project Overview: Building a Data-Aware App
 
 **The Problem Solved:** The LLM's knowledge is limited to its training data. A RAG system provides real-time, domain-specific context. Our **FAQ Assistant** will use a local knowledge base to answer questions, and LangSmith will allow us to audit the context it uses.
 
@@ -22,7 +22,7 @@ $$\text{User Question} \xrightarrow{\text{Retriever}} \text{Relevant Context} \x
 
 -----
 
-## Step 1: Initializing Your Project Environment 
+### Step 1: Initializing Your Project Environment 
 
 As a professional, your first step is always to isolate dependencies and secure your keys.
 
@@ -51,7 +51,7 @@ As a professional, your first step is always to isolate dependencies and secure 
 
 -----
 
-## Step 2: Establish the Knowledge Base (Corpus) 
+### Step 2: Establish the Knowledge Base (Corpus) 
 
 We need a small body of domain-specific text for the RAG system to work against.
 
@@ -67,7 +67,7 @@ Tracing is essential to find and fix logic or prompt errors quickly by seeing th
 
 -----
 
-## Step 3: Writing the RAG Application Code 
+### Step 3: Writing the RAG Application Code 
 
 Now, we integrate the components: the data loader, the vector store, the LLM, and the RAG chain.
 
@@ -135,7 +135,7 @@ print("===================\n")
 
 -----
 
-## Step 4: Run the Project and Generate Traces 
+### Step 4: Run the Project and Generate Traces 
 
 Execute your file and test it with a relevant question.
 
@@ -157,7 +157,7 @@ LangSmith is used for tracing, debugging, and testing LLM applications in produc
 
 -----
 
-## Step 5: Visualize and Debug in the LangSmith Dashboard 
+### Step 5: Visualize and Debug in the LangSmith Dashboard 
 
 This is the most critical part of the project. Your job is to audit the application's performance.
 
@@ -177,27 +177,23 @@ This is the most critical part of the project. Your job is to audit the applicat
 
 -----
 
-## Deliverables and Evaluation 
 
-### What Students Should Submit
+### Submission Guidelines
 
-Students should compile a short report (or a well-documented GitHub repository) containing the following:
+#### GitHub Submission
 
-| Item | Description |
-| :--- | :--- |
-| **`app.py`** | The complete, working Python RAG code. |
-| **Terminal Output** | A screenshot showing the terminal output of a successful run. |
-| **LangSmith Screenshot 1** | A screenshot of the **LangSmith Trace View** for a run, showing the nested structure of the `RetrievalQA` chain. |
-| **LangSmith Screenshot 2** | A screenshot showing the details of the **Retrieval Run Node** (confirming the correct document was retrieved). |
-| **Reflection Note (Bonus)** | A short note explaining how LangSmith tracing confirms the RAG system **is actually using the knowledge base** and is not just guessing. |
+  * **Your Task:** compile a short report (or a well-documented GitHub repository) containing the following:
 
-### Evaluation Criteria
+    | Item | Description |
+    | :--- | :--- |
+    | **`app.py`** | The complete, working Python RAG code. |
+    | **Terminal Output** | A screenshot showing the terminal output of a successful run. |
+    | **LangSmith Screenshot 1** | A screenshot of the **LangSmith Trace View** for a run, showing the nested structure of the `RetrievalQA` chain. |
+    | **LangSmith Screenshot 2** | A screenshot showing the details of the **Retrieval Run Node** (confirming the correct document was retrieved). |
+    | **Reflection Note (Bonus)** | A short note explaining how LangSmith tracing confirms the RAG system **is actually using the knowledge base** and is not just guessing. |
 
-| Criteria | Description | Points |
-| :--- | :--- | :--- |
-| **Proper Tracing Setup** | `LANGCHAIN_TRACING_V2=true` and `LANGCHAIN_PROJECT` are set correctly. | 20 |
-| **Working RAG Pipeline** | Code successfully reads data, creates a retriever, and answers the question. | 30 |
-| **Correct Use of OpenRouter** | `base_url` is correctly configured to use OpenRouter. | 20 |
-| **Visualization & Debugging Evidence** | Screenshots clearly show the **Retrieval Run** and the nested chain structure in LangSmith. | 20 |
-| **Reflection/Bonus Task** | The note explaining the RAG audit (tracing the retriever). | 10 |
-| **Total** | | **100 Points** |
+
+#### Screenshot Submission
+
+  * If your bot runs successfully → upload the **screenshot of conversation logs** with your GitHub repo link.
+  * If you face issues or errors → upload a **screenshot of the error logs** in the image upload section instead.

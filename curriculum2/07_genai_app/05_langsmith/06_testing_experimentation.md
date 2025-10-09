@@ -12,7 +12,7 @@ We’ll cover:
 
 ---
 
-## Why Testing and Experimentation Matter
+### Why Testing and Experimentation Matter
 
 When you build an AI app, small changes — like switching a model or rewording a prompt — can **drastically affect performance**.  
 LangSmith helps you **measure, compare, and improve** these changes scientifically.
@@ -21,7 +21,7 @@ Instead of guessing, you’ll **experiment** and **visualize results**.
 
 ---
 
-## Example Project Setup
+### Example Project Setup
 
 Let’s create a small example that:
 - Runs two prompt versions on two different models
@@ -30,7 +30,7 @@ Let’s create a small example that:
 
 ---
 
-## Step 1: Prerequisites
+#### Step 1: Prerequisites
 
 Make sure you’ve installed:
 
@@ -48,7 +48,7 @@ LANGCHAIN_TRACING_V2=true
 
 ---
 
-## Step 2: Import Libraries
+#### Step 2: Import Libraries
 
 ```python
 import os
@@ -67,7 +67,7 @@ from langchain.smith import RunEvalConfig, run_on_dataset
 
 ---
 
-## Step 3: Load Environment Variables
+#### Step 3: Load Environment Variables
 
 ```python
 load_dotenv()
@@ -77,7 +77,7 @@ This line loads your `.env` file into the Python environment — so you don’t 
 
 ---
 
-## Step 4: Define Prompt Variants
+#### Step 4: Define Prompt Variants
 
 ```python
 prompt_v1 = PromptTemplate.from_template("Explain {topic} in one simple paragraph.")
@@ -92,7 +92,7 @@ prompt_v2 = PromptTemplate.from_template("Teach me about {topic} as if I’m 10 
 
 ---
 
-## Step 5: Define Model Variants
+#### Step 5: Define Model Variants
 
 ```python
 model_1 = ChatOpenAI(
@@ -118,7 +118,7 @@ model_2 = ChatOpenAI(
 
 ---
 
-## Step 6: Run a Simple Comparison
+#### Step 6: Run a Simple Comparison
 
 ```python
 topics = ["quantum computing", "machine learning", "LangSmith"]
@@ -146,7 +146,7 @@ You can see **how different prompts and models behave**.
 
 ---
 
-## Step 7: Add LangSmith Evaluation (Optional but Powerful)
+#### Step 7: Add LangSmith Evaluation (Optional but Powerful)
 
 LangSmith lets you **log these runs** and **evaluate them** automatically.
 
@@ -174,7 +174,7 @@ run_on_dataset(
 
 ---
 
-## Step 8: Track Cost and Latency in LangGraph
+#### Step 8: Track Cost and Latency in LangGraph
 
 Once you’ve run the experiments:
 
@@ -210,25 +210,6 @@ Once you’ve run the experiments:
 
 ---
 
-## Assignment
-
-### Task:
-
-Create your own experiment where you:
-
-1. Compare **two models** (any OpenRouter models)
-2. Use **two prompt styles**
-3. Log results to **LangSmith**
-4. Analyze results in the dashboard
-
-### Submission:
-
-* `experiment.py` file
-* Screenshot of LangSmith dashboard showing comparison
-* Short note (2–3 lines) about what you observed
-
----
-
 ### Example Observation:
 
 > Mixtral was cheaper but produced longer answers.
@@ -242,9 +223,21 @@ Create your own experiment where you:
 LangSmith isn’t just for tracing — it’s also your **AI lab** for running structured, repeatable, and visual experiments.
 This helps you **improve models faster** and make **data-driven prompt decisions**.
 
-```
 
----
+## Submission Guidelines
 
-Would you like me to make a **follow-up markdown** lesson next for “**Evaluation (Built-in + Human-in-the-Loop)**” in the same easy format and tone?
-```
+#### GitHub Submission
+
+* **Your Task:** Create your own experiment where you:
+
+    1. Compare **two models** (any OpenRouter models)
+    2. Use **two prompt styles**
+    3. Log results to **LangSmith**
+    4. Analyze results in the dashboard
+
+### Submission:
+
+* `experiment.py` file
+* Screenshot of LangSmith dashboard showing comparison
+* Short note (2–3 lines) about what you observed
+* If you face issues or errors → upload a **screenshot of the error logs** in the image upload section instead.

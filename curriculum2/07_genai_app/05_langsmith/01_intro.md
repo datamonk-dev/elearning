@@ -15,7 +15,7 @@ As an experienced architect, I can tell you the questions that keep product mana
 
 ---
 
-## What Exactly is LangSmith? Demystifying the "Control Layer"
+### What Exactly is LangSmith? Demystifying the "Control Layer"
 
 In professional terms, **LangSmith is the observability, testing, and monitoring platform for any application built with Large Language Models.** It provides the **"Control and Observability"** layer that is entirely missing from a local-only LangChain setup.
 
@@ -41,11 +41,11 @@ With LangSmith, your complex LLM orchestration moves from hopeful chaos to perfe
 
 ---
 
-## The Core Pillars of LangSmith: The Value Proposition for an Expert
+### The Core Pillars of LangSmith: The Value Proposition for an Expert
 
 The transition to a LangSmith mindset means embracing three critical areas that cover the **full LLM application development lifecycle.**
 
-### A. Observability & Debugging: Turning Black Boxes into Clear Glass
+#### A. Observability & Debugging: Turning Black Boxes into Clear Glass
 
 This is the immediate, life-saving feature for any developer. When your chain fails in production, you can't be guessing.
 
@@ -57,7 +57,7 @@ This is the immediate, life-saving feature for any developer. When your chain fa
     You see all these steps clearly, with their respective inputs, outputs, and exact latency. This feature alone can cut debugging time from hours to minutes.
 * **Live Monitoring Dashboard:** Go beyond individual traces. Monitor key health metrics over time: *Average Latency, Success Rates, Total Token Usage*. You get an instant snapshot of your application's health.
 
-### B. Testing & Evaluation: Proving Your Application is Reliable
+#### B. Testing & Evaluation: Proving Your Application is Reliable
 
 Prototypes don't need tests; production systems demand them. LangSmith provides the quantitative framework for proving your work.
 
@@ -65,7 +65,7 @@ Prototypes don't need tests; production systems demand them. LangSmith provides 
 * **Automated Evaluation (The Scientific Method):** The magic here is using *evaluator LLMs* or custom scoring functions to automatically grade your chain's responses against your ground truth. You can evaluate on metrics like **Correctness, Helpful-ness, Safety (Harmlessness), and Adherence to Style**.
 * **A/B Testing & Comparison:** This is where you become a scientist. Easily run your testing dataset against two competing chain versions (e.g., Prompt V1 vs. Prompt V2, or Model A vs. Model B) and let LangSmith provide the **quantifiable evidence** (e.g., "V2 has a 12% higher 'Correctness' score").
 
-### C. Prompt & Chain Management: Scaling the Architecture
+#### C. Prompt & Chain Management: Scaling the Architecture
 
 As your application grows, the sprawl of configuration files and prompt templates becomes an unmanageable liability.
 
@@ -74,7 +74,7 @@ As your application grows, the sprawl of configuration files and prompt template
 
 ---
 
-## LangSmith and LangChain: A Symbiotic Relationship
+### LangSmith and LangChain: A Symbiotic Relationship
 
 While you *can* use LangSmith with other LLM frameworks, its power is unlocked when integrated with LangChain. This isn't a coincidence; it's by design.
 
@@ -89,7 +89,7 @@ This native understanding structures your data perfectly, mirroring the code you
 
 ---
 
-## Why LangSmith is Non-Negotiable for Any Production LLM App
+### Why LangSmith is Non-Negotiable for Any Production LLM App
 
 The table below summarizes the professional necessity of LangSmith. If you are serious about moving from a proof-of-concept to a reliable product, this is your blueprint:
 
@@ -102,7 +102,7 @@ The table below summarizes the professional necessity of LangSmith. If you are s
 
 ---
 
-## The Big Picture in a Nutshell: DevOps for LLMs
+### The Big Picture in a Nutshell: DevOps for LLMs
 
 If I had to summarize the entire course's premise in a single sentence:
 

@@ -11,7 +11,7 @@ In this lesson. you’ll be able to:
 
 ---
 
-## Step 1: How Tracing Works in LangSmith
+### Step 1: How Tracing Works in LangSmith
 
 When you run a LangChain pipeline with tracing enabled:
 
@@ -33,9 +33,9 @@ LangSmith automatically logs:
 
 ---
 
-## Step 2: Debugging Chains, Agents, and RAG Pipelines
+### Step 2: Debugging Chains, Agents, and RAG Pipelines
 
-### 2.1 Debugging a Simple Chain
+#### 2.1 Debugging a Simple Chain
 
 ```python
 from langchain.schema.runnable import RunnableSequence
@@ -69,7 +69,7 @@ print("Chain Output:", result)
 
 ---
 
-### 2.2 Debugging Agents
+#### 2.2 Debugging Agents
 
 Agents make decisions dynamically — choosing which tool to call next.
 LangSmith traces **every action**:
@@ -105,7 +105,7 @@ LangSmith captures:
 
 ---
 
-### 2.3 Debugging RAG Pipelines
+#### 2.3 Debugging RAG Pipelines
 
 For **Retrieval-Augmented Generation (RAG)** pipelines:
 
@@ -144,7 +144,7 @@ LangSmith logs:
 
 ---
 
-## Step 3: Visualizing Inputs, Outputs, and Intermediate Steps
+### Step 3: Visualizing Inputs, Outputs, and Intermediate Steps
 
 Open the **LangGraph dashboard** for any run. You’ll see:
 
@@ -163,7 +163,7 @@ Click any node to inspect:
 
 ---
 
-## Step 4: Identifying and Fixing Errors
+### Step 4: Identifying and Fixing Errors
 
 LangSmith makes debugging easier:
 
@@ -185,7 +185,7 @@ Then adjust your prompt, parser, or chain configuration accordingly.
 
 ---
 
-## Real-World Applications
+### Real-World Applications
 
 * **Multi-step agents**: Observe reasoning and tool calls
 * **RAG pipelines**: Ensure the retriever is fetching relevant data
@@ -193,15 +193,3 @@ Then adjust your prompt, parser, or chain configuration accordingly.
 * **Team collaboration**: Share traces for joint debugging
 
 ---
-
-## Pro Tips
-
-* Use descriptive project names for easy trace filtering
-* Inspect **every node** in LangGraph when debugging agents
-* Compare multiple runs to spot patterns in errors
-* Start small: debug single chains before tracing larger pipelines
-* Keep your API keys safe, especially when running shared pipelines
-
----
-
-

@@ -211,17 +211,17 @@ Under your project (`evaluation-demo`):
 
 ---
 
-### Assignment
+## Submission Guidelines
 
-#### Task:
+#### GitHub Submission
 
-Create your own **evaluation dataset** with at least 3 examples and:
+* **Your Task:** Create your own **evaluation dataset** with at least 3 examples and:
 
-1. Run built-in QA evaluation
-2. Add one custom “criteria” check
-3. Perform at least one **human evaluation** in the dashboard
+    1. Run built-in QA evaluation
+    2. Add one custom “criteria” check
+    3. Perform at least one **human evaluation** in the dashboard
 
-#### Submission:
+#### Submission
 
 * Python script (`evaluation_demo.py`)
 * Screenshot of your dataset and evaluation results

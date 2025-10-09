@@ -1,4 +1,4 @@
-# Getting Started with LangSmith: From Local Code to Production Traces 
+### Getting Started with LangSmith: From Local Code to Production Traces 
 
 In the last lesson, you learned **what LangSmith is** and **why it’s essential** for tracing and debugging your LangChain applications. It’s the DevOps platform for LLMs.
 
@@ -12,7 +12,7 @@ By the end of this lesson, you'll be able to:
 
 ---
 
-## Step 1: Setting Up Your LangSmith Account 
+### Step 1: Setting Up Your LangSmith Account 
 
 If you haven't yet, you need to establish your account and get your authentication key.
 
@@ -26,7 +26,7 @@ If you haven't yet, you need to establish your account and get your authenticati
 
 ---
 
-## Step 2: Configure Environment Variables (Instrumentation) 
+### Step 2: Configure Environment Variables (Instrumentation) 
 
 This is the crucial step for **instrumentation**—telling your code where and how to send its execution data. LangChain makes this seamless through environment variables.
 
@@ -53,7 +53,7 @@ load_dotenv()
 
 -----
 
-## Step 3: Install Dependencies and Log Your First Trace 
+### Step 3: Install Dependencies and Log Your First Trace 
 
 Inside your virtual environment, install the necessary libraries:
 
@@ -107,7 +107,7 @@ python trace_example.py
 
 -----
 
-## Step 4: Explore the LangSmith Trace View 
+### Step 4: Explore the LangSmith Trace View 
 
 Head back to **smith.langchain.com** and navigate to your **`my-first-langsmith-project`**. Click on the latest run.
 
@@ -126,7 +126,7 @@ This visualization helps you trace exactly how your application "thinks" — ste
 
 -----
 
-## Step 5: Trace a Slightly Bigger Example (Multi-Step Flow) 
+### Step 5: Trace a Slightly Bigger Example (Multi-Step Flow) 
 
 Let's introduce a custom preprocessing step. In a real RAG application, this might be a function that cleans the retrieved context or formats user input.
 
@@ -161,7 +161,7 @@ Each node is now a fully inspectable run, showing the transition of data between
 
 -----
 
-## Step 6: Understand Your Traces at a Glance 
+### Step 6: Understand Your Traces at a Glance 
 
 By inspecting the details of this multi-step trace, notice these critical elements:
 
@@ -172,7 +172,7 @@ By inspecting the details of this multi-step trace, notice these critical elemen
 
 -----
 
-## Real-World Applications: Where LangSmith Shines 
+### Real-World Applications: Where LangSmith Shines 
 
 | Scenario            | Why Tracing Helps (The Production Value)                                       |
 | :------------------ | :----------------------------------------------------------------------------- |
