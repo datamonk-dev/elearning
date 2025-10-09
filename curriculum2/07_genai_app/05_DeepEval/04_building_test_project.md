@@ -50,16 +50,16 @@ while True:
     print(result)
 ```
 
-**Problem:** How do you know if the answers are good? 🤔
+**Problem:** How do you know if the answers are good? 
 
 ---
 
 ### Part 2: What is DeepEval?
 
 DeepEval is a testing framework that checks:
-- ✅ Is the answer relevant?
-- ✅ Is it faithful to the context?
-- ✅ Is it hallucinating (making things up)?
+- Is the answer relevant?
+- Is it faithful to the context?
+- Is it hallucinating (making things up)?
 
 ---
 
@@ -171,9 +171,9 @@ Create LLMTestCase with question, answer, expected output, context
            ↓
 Run 3 metrics (Relevancy, Faithfulness, Hallucination)
            ↓
-Get scores: ✅ Relevancy: 0.95 | ✅ Faithfulness: 0.88 | ✅ Hallucination: 0.12
+Get scores:  Relevancy: 0.95 |  Faithfulness: 0.88 |  Hallucination: 0.12
            ↓
-All passed! 🎉
+All passed! 
 ```
 
 ---
@@ -183,9 +183,9 @@ All passed! 🎉
 
 ## Summary
 
-**Before:** Chatbot → Answer → Hope it's good 🤞
+**Before:** Chatbot → Answer → Hope it's good 
 
-**After:** Chatbot → Answer → Test with metrics → Know it's good ✅
+**After:** Chatbot → Answer → Test with metrics → Know it's good 
 
 The transformation is simple: wrap your chatbot output in `LLMTestCase` and let DeepEval grade it automatically!
 ### Goal

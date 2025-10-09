@@ -15,22 +15,22 @@ from deepeval import evaluate
 from deepeval.test_case import LLMTestCase
 from deepeval.metrics import AnswerRelevancyMetric
 
-# 1️⃣ Load OpenRouter API key
+# 1 Load OpenRouter API key
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv("OPENROUTER_API_KEY")
 os.environ["OPENAI_BASE_URL"] = "https://openrouter.ai/api/v1"
 
-# 2️⃣ Define test case
+# 2 Define test case
 test_case = LLMTestCase(
     input="What is the capital of France?",
     actual_output="Paris is the capital of France.",
     expected_output="Paris"
 )
 
-# 3️⃣ Define metric
+# 3 Define metric
 metric = AnswerRelevancyMetric(threshold=0.7, model="gpt-4o-mini")
 
-# 4️⃣ Run evaluation
+# 4 Run evaluation
 evaluate([test_case], metrics=[metric])
 ```
 
@@ -55,22 +55,22 @@ from deepeval import evaluate
 from deepeval.test_case import LLMTestCase
 from deepeval.metrics import HallucinationMetric
 
-# 1️⃣ Load OpenRouter
+# 1️Load OpenRouter
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv("OPENROUTER_API_KEY")
 os.environ["OPENAI_BASE_URL"] = "https://openrouter.ai/api/v1"
 
-# 2️⃣ Define test case with context
+# 2 Define test case with context
 test_case = LLMTestCase(
     input="Who wrote 'Hamlet'?",
     actual_output="Hamlet was written by Shakespeare.",
     context=["William Shakespeare wrote Hamlet, Macbeth, and Othello."]
 )
 
-# 3️⃣ Define metric
+# 3 Define metric
 metric = HallucinationMetric(threshold=0.5, model="gpt-4o-mini")
 
-# 4️⃣ Run evaluation
+# 4 Run evaluation
 evaluate([test_case], metrics=[metric])
 ```
 
@@ -95,22 +95,22 @@ from deepeval import evaluate
 from deepeval.test_case import LLMTestCase
 from deepeval.metrics import FaithfulnessMetric
 
-# 1️⃣ Load OpenRouter
+# 1 Load OpenRouter
 load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv("OPENROUTER_API_KEY")
 os.environ["OPENAI_BASE_URL"] = "https://openrouter.ai/api/v1"
 
-# 2️⃣ Define test case
+# 2 Define test case
 test_case = LLMTestCase(
     input="What time does the library open?",
     actual_output="The library opens at 8 AM on weekdays.",
     retrieval_context=["The library opens at 8 AM from Monday to Friday."]
 )
 
-# 3️⃣ Define metric
+# 3 Define metric
 metric = FaithfulnessMetric(threshold=0.7, model="gpt-4o-mini")
 
-# 4️⃣ Run evaluation
+# 4 Run evaluation
 evaluate([test_case], metrics=[metric])
 ```
 
@@ -126,7 +126,7 @@ evaluate([test_case], metrics=[metric])
 
 ## Summary
 
-✅ These four projects cover the following key metrics:
+ These four projects cover the following key metrics:
 
 - **Answer Relevancy / Accuracy**
 - **Hallucination Detection**

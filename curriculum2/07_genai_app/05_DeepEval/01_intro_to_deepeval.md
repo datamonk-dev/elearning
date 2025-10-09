@@ -28,14 +28,14 @@ When you build with LangChain, your app often:
 ```bash
 pip install deepeval
 ```
-# 🧠 DeepEval — Core Evaluation Metrics Guide
+#  DeepEval — Core Evaluation Metrics Guide
 
 DeepEval is an open-source evaluation framework for LLMs that helps you **automatically test model outputs** for **accuracy**, **relevance**, **faithfulness**, **coherence**, and **hallucination detection**.  
 It can also be extended with **custom metrics** to measure tone, politeness, or domain-specific behavior.
 
 ---
 
-## 🧩 Basic Structure
+## Basic Structure
 
 The core process in DeepEval involves:
 
@@ -43,7 +43,7 @@ The core process in DeepEval involves:
 2. Defining one or more **metrics**
 3. Running the test using `assert_test()`
 
-### 🧾 Example
+###  Example
 
 ```python
 from deepeval import assert_test
