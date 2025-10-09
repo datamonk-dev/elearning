@@ -224,7 +224,7 @@ LangSmith isn’t just for tracing — it’s also your **AI lab** for running s
 This helps you **improve models faster** and make **data-driven prompt decisions**.
 
 
-## Submission Guidelines
+### Submission Guidelines
 
 #### GitHub Submission
 
@@ -235,7 +235,7 @@ This helps you **improve models faster** and make **data-driven prompt decisions
     3. Log results to **LangSmith**
     4. Analyze results in the dashboard
 
-### Submission:
+#### Submission:
 
 * `experiment.py` file
 * Screenshot of LangSmith dashboard showing comparison
