@@ -1,281 +1,231 @@
 # Evaluation in LangSmith
 
-### (Built-in Evaluation, Human-in-the-Loop, and Datasets)
+## Objective
 
-You’ve built and traced LLM applications with LangSmith — now it’s time to **evaluate** them.
+In this lesson, you’ll learn how to **evaluate LLM applications** in LangSmith using both **automated tools** and **human feedback**.
 
-Just like you test your code to see if it works correctly, **evaluation** in LangSmith helps you **measure the quality** of your AI’s responses.
-
-By the end of this lesson, you’ll know how to:
-
-* Use **LangSmith’s built-in evaluation features**
-* Perform **Human-in-the-Loop (HITL)** reviews
-* Create and run **evaluation datasets** to test your LLM apps automatically
+🔹 Built-in evaluation features  
+🔹 Human-in-the-Loop (HITL) evaluation  
+🔹 Creating and running evaluation datasets  
 
 ---
 
-## Step 1: Why Evaluation Matters
+### Why Evaluation Matters
 
-Imagine you built an LLM app that answers questions about company policies.
-You want to know:
+When you build an LLM-powered app, you need to know **how good your responses are** — not just that the code runs.
 
-* Are the answers **accurate**?
-* Are they **clear** and **on-topic**?
-* Do they **follow your style guidelines**?
+Evaluation helps you:
+- Detect poor or inconsistent outputs  
+- Measure **accuracy**, **clarity**, or **helpfulness**  
+- Compare different prompt or model versions objectively  
 
-That’s where LangSmith’s **evaluation tools** come in.
-They help you **quantify** how well your app is performing — using both **AI evaluators** and **human feedback**.
-
----
-
-## Step 2: Understanding the Evaluation Flow
-
-When you evaluate an app in LangSmith, the process looks like this:
-
-```
-Your LLM App → Predictions → LangSmith Evaluator → Score or Feedback
-```
-
-There are **two types of evaluators**:
-
-1. **Automatic Evaluators** (AI-based)
-2. **Human Evaluators** (you or your team)
-
-Let’s break each down.
+LangSmith makes this process **automatic, visual, and repeatable**.
 
 ---
 
-## Step 3: Built-In (Automatic) Evaluation
-
-LangSmith comes with **built-in evaluators** that can automatically compare your app’s outputs against **reference answers** or **desired behavior**.
-
-Here’s the basic idea:
-
-| Evaluator Type           | What It Checks                                               | Example                                           |
-| ------------------------ | ------------------------------------------------------------ | ------------------------------------------------- |
-| **Exact Match**          | Whether the model output exactly matches the expected answer | Useful for factual Q&A                            |
-| **LLM-based Evaluation** | Uses another LLM to “grade” the response                     | Checks clarity, helpfulness, tone, etc.           |
-| **Embedding Similarity** | Measures how *semantically similar* two responses are        | Great when exact words differ but meaning is same |
-
----
-
-### Example: Using Built-in Evaluation with OpenRouter
-
-Let’s say you built a small question-answering app.
-You want to check how often it gets the right answer.
+### Step 1: Setup and Imports
 
 ```python
 import os
 from dotenv import load_dotenv
-from langsmith import Client
-
-load_dotenv()
-
-# Initialize LangSmith client
-client = Client(api_key=os.getenv("LANGCHAIN_API_KEY"))
-
-# Example predictions and ground truths
-examples = [
-    {
-        "input": "What is LangSmith?",
-        "expected_output": "LangSmith is a platform for tracing and debugging LLM apps.",
-        "predicted_output": "LangSmith helps developers trace and debug large language model applications."
-    },
-    {
-        "input": "What is OpenRouter?",
-        "expected_output": "OpenRouter is a unified API that provides access to multiple AI models.",
-        "predicted_output": "OpenRouter lets users access models like GPT or Claude through a single API."
-    }
-]
-
-# Evaluate using LLM-based similarity
-results = client.evaluate(
-    examples=examples,
-    evaluators=["criteria:semantic_similarity"]
-)
-
-for r in results:
-    print(r)
-```
-
-Here’s what happens:
-
-- Each `input` is sent to your app
-- LangSmith compares the `predicted_output` vs `expected_output`
-- It uses **semantic similarity** (via an LLM) to score each response
-
-You’ll get scores like:
-
-```
-Example 1 → Similarity: 0.93
-Example 2 → Similarity: 0.88
-```
-
-> These scores help you **quantify accuracy** — without manually reading every result.
-
----
-
-## Step 4: Human-in-the-Loop (HITL) Evaluation
-
-Sometimes, **AI evaluation isn’t enough**.
-You might need humans to review outputs for:
-
-* Tone (too formal/informal)
-* Ethical issues or bias
-* Factual correctness in sensitive topics
-
-LangSmith supports **Human-in-the-Loop evaluation**, where you or your teammates can:
-
-1. Open the LangSmith dashboard
-2. View model inputs and outputs
-3. Manually assign ratings or comments
-
----
-
-### Example HITL Flow
-
-1. Run your app on a batch of test prompts (e.g., 100 questions).
-
-2. Go to your **LangSmith project dashboard** → “Runs.”
-
-3. Click on any run → “Evaluate.”
-
-4. Choose a **Human Evaluator** template like:
-
-   * Correct / Incorrect
-   * Helpful / Unhelpful
-   * Rate 1–5 for clarity
-
-5. You can assign evaluators (teammates) and track their progress.
-
-> HITL is especially powerful when you need **qualitative judgments** — things AI scoring can’t yet do well.
-
----
-
-## Step 5: Creating and Running Evaluation Datasets
-
-Let’s say you want to test your FAQ app on 10 common questions every time you update it.
-You can create a **LangSmith dataset** for that.
-
-### Create a Dataset (in code)
-
-```python
-from langsmith import Client
-
-client = Client()
-
-dataset = client.create_dataset("FAQ Test Set")
-
-examples = [
-    ("What is LangSmith?", "LangSmith is a platform for tracing and debugging LLM applications."),
-    ("What does OpenRouter do?", "OpenRouter gives access to various AI models via one API."),
-    ("What can LangGraph show you?", "It shows the execution flow of chains and agents visually."),
-]
-
-for input_text, expected_output in examples:
-    client.create_example(
-        inputs={"question": input_text},
-        outputs={"answer": expected_output},
-        dataset_id=dataset.id
-    )
-
-print("Dataset created successfully!")
-```
-
----
-
-### Run the Evaluation on a Model (Using OpenRouter)
-
-Once your dataset exists, you can evaluate any model or chain:
-
-```python
-from langsmith.evaluation import evaluate
 from langchain_openai import ChatOpenAI
-from langchain.prompts import PromptTemplate
+from langchain.smith import RunEvalConfig, run_on_dataset
+```
 
+**Explanation:**
+
+* `ChatOpenAI` → connects to OpenRouter models.
+* `RunEvalConfig` → defines what kind of evaluation you want (built-in or custom).
+* `run_on_dataset` → runs your evaluation tests automatically and logs them to LangSmith.
+
+---
+
+### Step 2: Environment Setup
+
+```python
+load_dotenv()
+```
+
+and in your `.env` file:
+
+```bash
+OPENROUTER_API_KEY=your_openrouter_key
+LANGCHAIN_API_KEY=your_langsmith_key
+LANGCHAIN_PROJECT=evaluation-demo
+LANGCHAIN_TRACING_V2=true
+```
+
+This connects your runs to LangSmith and ensures your experiments are traced properly.
+
+---
+
+### Step 3: Create a Model to Evaluate
+
+```python
 llm = ChatOpenAI(
     model="gpt-4o-mini",
     api_key=os.getenv("OPENROUTER_API_KEY"),
     base_url="https://openrouter.ai/api/v1",
-)
-
-prompt = PromptTemplate.from_template("Answer the question: {question}")
-
-def predict(example):
-    return llm.invoke(prompt.format(question=example.inputs["question"])).content
-
-evaluate(
-    client=client,
-    dataset_name="FAQ Test Set",
-    evaluation_name="FAQ Model Evaluation",
-    predict_fn=predict,
-    evaluators=["criteria:semantic_similarity"]
+    temperature=0
 )
 ```
 
-- LangSmith runs your app on all dataset examples
-- Compares model responses vs ground truth
-- Stores scores and metrics in the dashboard
-
-Now you can view overall performance trends — e.g., “Average similarity = 0.91”.
+This defines a model using **OpenRouter**.
+You can switch to any other model (like Mixtral, Claude, or Gemini) for comparison later.
 
 ---
 
-## Step 6: Viewing and Understanding Evaluation Results
+### Step 4: Create an Evaluation Dataset
 
-In your LangSmith dashboard:
+LangSmith allows you to **create datasets** that contain example inputs and expected outputs.
+You can do this:
 
-* Go to **Projects → Evaluations**
-* Open your evaluation run
-* You’ll see:
+1. In the **LangSmith UI** → “Datasets” → “Create new dataset”
+2. Or via Python code:
 
-  * **Input questions**
-  * **Predicted vs expected outputs**
-  * **Evaluator scores**
-  * **Error logs (if any)**
+```python
+from langchain.smith import Client
+client = Client()
 
-> This gives you a full “report card” for your model’s performance.
+dataset = client.create_dataset(
+    dataset_name="evaluation-dataset",
+    description="Small dataset for evaluating LLM explanations."
+)
 
----
+client.create_examples(
+    inputs=[{"topic": "quantum computing"}, {"topic": "machine learning"}],
+    outputs=[{"expected": "A simple explanation about quantum computing."},
+             {"expected": "A simple explanation about machine learning."}],
+    dataset_id=dataset.id
+)
+```
 
-## Step 7: Combine Human and Automatic Evaluation
+**Explanation:**
 
-Best practice in real-world AI apps:
-
-* Use **automatic evaluation** for quick feedback (hundreds of test cases)
-* Use **HITL evaluation** for quality assurance on key cases
-
-This hybrid approach ensures:
-- Accuracy
-- Consistency
-- Human oversight
-
----
-
-## Summary
-
-| Concept                    | Description                                        |
-| -------------------------- | -------------------------------------------------- |
-| **Built-in Evaluation**    | Automatic scoring using LLMs or metrics            |
-| **Human-in-the-Loop**      | Manual review and rating by humans                 |
-| **Datasets**               | Collections of examples for consistent testing     |
-| **OpenRouter + LangSmith** | Perfect combo for low-cost evaluation with tracing |
+* You create a **dataset** that has inputs (questions or topics)
+  and expected outputs (ideal answers).
+* LangSmith uses this to **compare model outputs vs. ground truth**.
 
 ---
 
-## Mini Assignment
+### Step 5: Define Built-in Evaluation Configuration
 
-**Goal:**
-Evaluate your FAQ Assistant (from the last project) on 5–10 sample questions.
+LangSmith provides **built-in evaluators** such as:
 
-**Tasks:**
+* `"qa"` → checks if answers match expected outputs
+* `"criteria"` → uses specific quality measures you define
 
-1. Create a dataset named `FAQ Eval Set`
-2. Add example question-answer pairs
-3. Write an `evaluate.py` script (like above)
-4. Run automatic evaluation
-5. Take a screenshot of the LangSmith results dashboard
+Example:
 
-**Bonus:** Add Human-in-the-Loop scoring for 3 examples.
+```python
+eval_config = RunEvalConfig(
+    evaluators=["qa", "criteria"],
+    criteria={
+        "helpfulness": "Is the answer clear and helpful?",
+        "conciseness": "Is it short but complete?"
+    }
+)
+```
+
+**Explanation:**
+
+* `qa` automatically measures similarity to your expected answer.
+* `criteria` adds your **custom qualitative checks** (like helpfulness).
 
 ---
+
+### Step 6: Run the Evaluation
+
+```python
+run_on_dataset(
+    client=None,  # uses your default LangSmith connection
+    dataset_name="evaluation-dataset",
+    llm_or_chain_factory=lambda: llm,
+    evaluation=eval_config,
+)
+```
+
+**Explanation:**
+
+* `run_on_dataset` automatically:
+
+  * Takes each example in your dataset
+  * Runs it through your LLM or chain
+  * Compares output with expected answer
+  * Logs metrics to LangSmith
+
+After running this, open your **LangSmith Dashboard → Datasets → evaluation-dataset**
+You’ll see performance scores for each example.
+
+---
+
+### Step 7: Human-in-the-Loop (HITL) Evaluation
+
+Automated scores are useful — but sometimes **humans know best**.
+
+You can use **Human-in-the-Loop (HITL)** evaluation for subjective checks:
+
+* Which answer sounds more natural?
+* Which is more polite or creative?
+
+In LangSmith:
+
+1. Go to **Evaluations → Add Evaluation → Human**
+2. Choose dataset or model runs
+3. Assign evaluators (yourself, teammates, or testers)
+4. Label outputs manually (like / or score 1–5)
+
+**Benefits:**
+
+* Adds **qualitative human judgment**
+* Helps tune prompts for real-world preferences
+* Used for **A/B testing** between models or prompt versions
+
+---
+
+### Step 8: View Results in LangSmith Dashboard
+
+Head to:
+[https://smith.langchain.com](https://smith.langchain.com)
+
+Under your project (`evaluation-demo`):
+
+* Click **Evaluations**
+* Select **evaluation-dataset**
+* Explore:
+
+  * Built-in QA scores
+  * Criteria scores (helpfulness, conciseness)
+  * Human evaluations (if added)
+  * Compare performance between different model versions
+
+---
+
+## Example Output Summary
+
+| Metric      | GPT-4o-mini | Mixtral | Notes                                 |
+| ----------- | ----------- | ------- | ------------------------------------- |
+| Helpfulness | 9/10        | 8/10    | GPT-4o-mini gave simpler examples     |
+| Conciseness | 8/10        | 7/10    | Mixtral gave longer answers           |
+| QA Match    | 0.92        | 0.88    | GPT-4o-mini closer to expected output |
+
+---
+
+### Assignment
+
+#### Task:
+
+Create your own **evaluation dataset** with at least 3 examples and:
+
+1. Run built-in QA evaluation
+2. Add one custom “criteria” check
+3. Perform at least one **human evaluation** in the dashboard
+
+#### Submission:
+
+* Python script (`evaluation_demo.py`)
+* Screenshot of your dataset and evaluation results
+* Short note summarizing which model performed better and why
+
+---
+
