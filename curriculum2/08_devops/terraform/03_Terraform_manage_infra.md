@@ -22,7 +22,7 @@ Now, run `terraform plan` again. You'll see an output that says "Plan: 0 to add,
 
 Finally, run `terraform apply` and confirm. Terraform will update the bucket's permissions for you.
 
-## Your Turn! Exercise 2: Change a Resource
+## Your Turn! Exercise 1: Change a Resource
 
 Go back to your `main.tf` file and add a `tags` block to your S3 bucket resource. Then run `terraform plan` and `terraform apply` to see the changes.
 
@@ -48,7 +48,7 @@ terraform destroy
 
 Terraform will once again show you a plan, but this time it will be a list of all the resources it's going to destroy. It will ask for confirmation before proceeding. Once you type `yes`, Terraform will remove all the resources it knows about.
 
-## Your Turn! Exercise 3: Clean Up
+## Your Turn! Exercise 2: Clean Up
 
 Run the `terraform destroy` command for the bucket you just created. Confirm the action, and then check the AWS console to make sure the bucket is gone.
 

@@ -2,7 +2,7 @@
 
 Welcome to the course! This guide is designed to be your friendly companion on your journey to learning Terraform. We'll start with the big ideas and then get our hands dirty with some practical examples. Don't worry if things feel a bit abstract at first—that's totally normal. Just take it one step at a time, and it will all start to click!
 
-## 1. What is Terraform?
+### 1. What is Terraform?
 
 Imagine you're a chef, and you've written a detailed recipe for a perfect cake. This recipe tells you exactly what ingredients to use, what order to mix them in, and how long to bake it. No matter who follows your recipe, they'll get the same delicious cake.
 
@@ -10,7 +10,7 @@ In the world of software, Terraform is that recipe for your infrastructure. Inst
 
 So, in a nutshell: **Terraform is a tool for building, changing, and versioning infrastructure safely and efficiently.**
 
-## 2. What is Infrastructure as Code (IaC)?
+### 2. What is Infrastructure as Code (IaC)?
 
 This is the foundational concept behind what Terraform does. It's the "why" you'd want to use a tool like this.
 
@@ -24,11 +24,11 @@ Infrastructure as Code, or IaC, changes all that. It treats your infrastructure 
 
 Think of it this way: instead of manually assembling a complex LEGO masterpiece piece by piece, you have a blueprint and a machine that builds it for you perfectly every time.
 
-## 3. Let's Get Set Up! Installing Terraform
+### 3. Let's Get Set Up! Installing Terraform
 
 Before we can start building, we need to install the Terraform CLI (Command Line Interface). Don't worry, it's a breeze!
 
-### Step 3.1: Install Terraform
+**Step 3.1: Install Terraform**
 
 The easiest and most reliable way to install Terraform is to download the binary directly from HashiCorp's official website.
 
@@ -44,7 +44,7 @@ echo "deb [signed-by=/usr/share/keyrings/hashicorp-archive-keyring.gpg] https://
 sudo apt update && sudo apt install terraform
 ```
 
-### Step 3.2: Verify the Installation
+**Step 3.2: Verify the Installation**
 
 To make sure everything worked, open a new terminal or command prompt and type:
 
@@ -54,7 +54,7 @@ terraform -v
 
 You should see an output that shows the version of Terraform you installed. If you get a "command not found" error, go back and double-check your PATH configuration.
 
-### Step 3.3: Enable Tab Completion
+**Step 3.3: Enable Tab Completion**
 
 This is a little trick that will make your life much easier! It allows you to hit the Tab key to autocomplete Terraform commands. Run the following command in your terminal:
 
