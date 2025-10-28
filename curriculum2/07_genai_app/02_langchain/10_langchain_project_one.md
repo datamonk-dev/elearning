@@ -264,10 +264,10 @@ Congratulations! You have successfully built a complete, end-to-end RAG applicat
   * **Your Task:** Take the screenshots of the chats of the three question given above.
   * **Project Upload:** Push the **entire project directory** and **screenshots** to your GitHub repository.
   * **README File (Optional but Recommended):** Add a short `README.md` explaining what your bot does and how to run it.
+  * If your bot runs successfully → upload the **screenshot of conversation logs** with your GitHub repo link.
 
 #### Screenshot Submission
 
-  * If your bot runs successfully → upload the **screenshot of conversation logs** with your GitHub repo link.
   * If you face issues or errors → upload a **screenshot of the error logs** in the image upload section instead.
 
 -----

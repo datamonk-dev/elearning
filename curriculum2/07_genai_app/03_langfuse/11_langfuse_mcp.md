@@ -209,9 +209,10 @@ This is a **huge leap**: now you don’t just give your AI tools — you also wa
 1. **GitHub Submission:**
     - Update your existing project directory with the new main.py and .env files.
     - Push the updated project to your GitHub repository.
-
-2. **Screenshot Submission:**
-
     - Take a screenshot of a conversation in LM Studio where you use at least two of your todos tools (e.g., add_todo and list_todos).
     - Take a screenshot of the corresponding trace in your Langfuse dashboard.
     - Upload both screenshots to the provided section and include the link to your GitHub repository.
+
+2. **Screenshot Submission:**
+    - If you face issues or errors → upload a **screenshot of the error logs** in the image upload section instead.
+

@@ -202,6 +202,9 @@ You’ve just:
 
 ### **Submission Guidelines**
 
-* **Code Upload:** Push your project (including `.py` files + `.env.example`) to GitHub.
-* **Screenshot Upload:** Share screenshots of Langfuse traces showing your RAG chain execution.
-* If errors occur → submit error logs instead.
+1. **GitHub Submission:**
+    - Push your project (including `.py` files + `.env.example`) to GitHub.
+    - Share screenshots of Langfuse traces showing your RAG chain execution.
+
+2. **Screenshot Submission:**
+    - If you face issues or errors → upload a **screenshot of the error logs** in the image upload section instead.
