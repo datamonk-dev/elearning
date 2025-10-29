@@ -36,7 +36,7 @@ pip install langchain langchain_community chromadb llama-cpp-python pandas langf
 
 #### **Step 2: Add environment variables**
 
-Create a `.env` file in your project folder:
+Make sure you have `.env` file in your project folder:
 
 ```bash
 LANGFUSE_PUBLIC_KEY=your_public_key
